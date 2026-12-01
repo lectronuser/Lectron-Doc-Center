@@ -1,0 +1,18 @@
+site_name: Technical Manual
+site_description: Jetson & Raspberry Pi engineering documentation
+# Base URL of the published site. Must stay stable: external pages link here.
+site_url: https://lectronuser.github.io/Lectron-Doc-Center/
+
+theme:
+  name: material
+  language: en
+
+# Report broken or suspicious links; `make build` (--strict) turns these into errors.
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Home: index.md

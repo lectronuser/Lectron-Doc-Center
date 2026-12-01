@@ -8,6 +8,17 @@ FPV flight controllers, GPS, ESC and power modules.
 Firmware binaries are published on the
 [Releases](https://github.com/lectronuser/Lectron-Doc-Center/releases) page.
 
+## Quick start
+
+Requires Python 3 with the `venv` module and GNU Make.
+
+```bash
+make serve   # live preview on http://127.0.0.1:8000
+make build   # strict build into site/
+```
+
+Run `make` to list all available targets.
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
