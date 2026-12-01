@@ -116,7 +116,6 @@ Lower the top case over the board stack, aligning the connector cutouts with the
 
 ![Top case assembly](../../images/autopilot/jetson/assembly_12.png)
 
-
 Flip the assembly over and fasten the top case to the bottom case using the four supplied **M2.5×25 mm screws** through the holes at each corner as shown.
 
 ![Fasten top and bottom case with M2.5×25 mm screws](../../images/autopilot/jetson/assembly_13.png)

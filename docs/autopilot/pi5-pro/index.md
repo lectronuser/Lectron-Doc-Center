@@ -23,7 +23,7 @@ Bringing both onto one integrated board simplifies system integration, reduces c
 | USB                         | 2 × USB 3.0 Type-C, Micro USB 2.0 (host) |
 | Ethernet                    | 1 × 8-Pin, 1 Gbps |
 | GPIO                        | 6-Pin |
-| HDMI Output                 | Mini HDMI | 
+| HDMI Output                 | Mini HDMI |
 | I2C                         | 2 -> I2C1 / I2C3 |
 | UART                        | 1 -> UART2 |
 | SPI                         | CAN      -> SPI1_CS0 |
@@ -41,7 +41,7 @@ Bringing both onto one integrated board simplifies system integration, reduces c
 | Power Distribution   | Onboard regulated |
 | FMU Processor        | STM32H753IIK6 (32-bit Arm® Cortex®-M7, 480MHz, 2MB flash memory, 1MB RAM) |
 | IO Processor         | STM32F103 (32 Bit Arm® Cortex®-M3, 72MHz, 64KB SRAM) |
-| FMU Status LEDs          | 3x LEDs (Red, Green, Blue) | 
+| FMU Status LEDs          | 3x LEDs (Red, Green, Blue) |
 | IO Status LEDs          | 3x LEDs (Blue, Amber, Green) |
 | Cooling              | No active cooling |
 | TELEM                | TELEM1 (UART7) |

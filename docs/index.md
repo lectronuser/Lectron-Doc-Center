@@ -4,6 +4,8 @@ hide:
   - toc
 ---
 
+<!-- The page title (h1) lives inside the hero block, so MD041 is off here -->
+<!-- pyml disable md041-->
 <div class="section section--hero" markdown>
 
 <p class="eyebrow">Lectron · Doc Center</p>
@@ -26,7 +28,6 @@ This documentation covers the technical specifications, pinouts, block diagrams,
 </div>
 
 </div>
-
 
 <div id="autopilots" class="section section--products" markdown>
 
@@ -57,7 +58,6 @@ This documentation covers the technical specifications, pinouts, block diagrams,
 
     [:octicons-arrow-right-24: Overview](autopilot/jetson/index.md)
 
-
 </div>
 
 </div>
@@ -75,7 +75,7 @@ This documentation covers the technical specifications, pinouts, block diagrams,
     Compact, lightweight FPV flight controller for racing and freestyle builds.
 
     [:octicons-arrow-right-24: Overview](flight-controller/h7-fpv.md)
-    
+
 -   :material-quadcopter:{ .lg .middle } **H7 FPV Pro**
 
     ---
@@ -89,7 +89,7 @@ This documentation covers the technical specifications, pinouts, block diagrams,
     ---
 
     High channel count flight controller with 14 PWM outputs and 3 × CAN.
-    
+
     [:octicons-arrow-right-24: Overview](flight-controller/h7-matrix.md)
 
 </div>
@@ -289,4 +289,3 @@ This documentation covers the technical specifications, pinouts, block diagrams,
 | **Ethernet**              | FMU 100 Mbps                                                      | FMU 100 Mbps                                                      | -                                                                 | -                                                                 |
 
 </div>
-

@@ -50,6 +50,7 @@ sudo apt install rpicam-apps
 ## **HailoRT Installation (From Source)**
 
 ### **PCIe Driver**
+
 Download `hailort-pcie-driver-<version>.deb` from the Hailo Developer Zone.
 
 !!! note "Info"
@@ -160,6 +161,7 @@ Pre-compiled HEF model files for various tasks are available at the [Hailo Model
 ## **GStreamer Pipeline Examples**
 
 ### **Object Detection**
+
 Real-time YOLOv5 object detection with bounding-box overlay, displayed locally:
 
 ```bash
@@ -178,6 +180,7 @@ gst-launch-1.0 \
 ```
 
 ### **Dual Camera Pipeline (Object Detection)**
+
 Running inference on two CSI cameras simultaneously using the Hailo-8 round-robin scheduler:
 
 ```bash
@@ -212,6 +215,7 @@ gst-launch-1.0 \
     When using `scheduling-algorithm=1` (round-robin), do **not** set `is-active=true`. Both properties are mutually exclusive. Camera names can be obtained from `libcamera-hello --list-cameras` or `gst-device-monitor-1.0 Video | grep name`.
 
 ### **Stream over UDP**
+
 **Sender (on the board):**
 
 ```bash
@@ -242,6 +246,7 @@ gst-launch-1.0 \
     When using a dual camera, add the part after `videoconvert` to the second camera pipeline after changing the port.
 
 ### **File Input**
+
 First download the provided sample video:
 
 ```bash

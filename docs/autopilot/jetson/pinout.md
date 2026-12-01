@@ -38,6 +38,7 @@ In every pinout table below, **Pin 1** is the first row. Use the image below to 
 ## **FMU Connectors**
 
 ### **Telemetry 1**
+
 Primary telemetry serial port with flow control (UART7)  (**BM06B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -50,6 +51,7 @@ Primary telemetry serial port with flow control (UART7)  (**BM06B-GHS**).
 | 6 | GROUND | GND |
 
 ### **Telemetry 2**
+
 Secondary telemetry serial port with flow control (UART5)  (**BM06B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -62,6 +64,7 @@ Secondary telemetry serial port with flow control (UART5)  (**BM06B-GHS**).
 | 6 | GROUND | GND |
 
 ### **Telemetry 3**
+
 Tertiary telemetry serial port with flow control (USART2)  (**BM06B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -74,6 +77,7 @@ Tertiary telemetry serial port with flow control (USART2)  (**BM06B-GHS**).
 | 6 | GROUND | GND |
 
 ### **CAN**
+
 Primary CAN bus for the flight controller  (**BM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -84,6 +88,7 @@ Primary CAN bus for the flight controller  (**BM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **FMU Debug**
+
 SWD + serial debug for the FMU processor  (**SM10B-SRSS**).
 
 | Pin | Signal | Voltage |
@@ -100,6 +105,7 @@ SWD + serial debug for the FMU processor  (**SM10B-SRSS**).
 | 10 | GROUND | GND |
 
 ### **IO Debug**
+
 SWD + serial debug for the IO co-processor  (**SM10B-SRSS**).
 
 | Pin | Signal | Voltage |
@@ -116,6 +122,7 @@ SWD + serial debug for the IO co-processor  (**SM10B-SRSS**).
 | 10 | GROUND | GND |
 
 ### **GPS-1 (FULL)**
+
 Full GPS port with safety switch, LED and buzzer outputs  (**BM10B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -132,6 +139,7 @@ Full GPS port with safety switch, LED and buzzer outputs  (**BM10B-GHS**).
 | 10 | GROUND | GND |
 
 ### **GPS-2 (BASIC)**
+
 Secondary GPS port (serial + I2C only)  (**BM06B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -144,6 +152,7 @@ Secondary GPS port (serial + I2C only)  (**BM06B-GHS**).
 | 6 | GROUND | GND |
 
 ### **SBUS**
+
 RC receiver input (PPM/SBUS) with RSSI feedback  (**BM05B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -158,6 +167,7 @@ RC receiver input (PPM/SBUS) with RSSI feedback  (**BM05B-GHS**).
     The Lectron Jetson Autopilot product doesn't support DSM.
 
 ### **FMU USB**
+
 USB 2.0 Type-C for firmware flashing and MAVLink over USB  (**USB 2.0 Type-C**).
 
 | Pin | Signal | Voltage |
@@ -165,6 +175,7 @@ USB 2.0 Type-C for firmware flashing and MAVLink over USB  (**USB 2.0 Type-C**).
 | - | - | 5V |
 
 ### **IO PWM (MAIN)**
+
 Main PWM outputs driven by the IO co-processor  (**BM10B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -181,6 +192,7 @@ Main PWM outputs driven by the IO co-processor  (**BM10B-GHS**).
 | 10 | GROUND | GND |
 
 ### **FMU PWM (AUX)**
+
 Auxiliary PWM outputs driven directly by the FMU  (**BM10B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -199,8 +211,8 @@ Auxiliary PWM outputs driven directly by the FMU  (**BM10B-GHS**).
 !!! warning
     Do not apply servo sense voltage above 16V.
 
-
 ### **I2C3**
+
 I2C3 peripheral bus  (**BM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -211,6 +223,7 @@ I2C3 peripheral bus  (**BM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **UART4**
+
 UART4 peripheral port  (**BM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -221,6 +234,7 @@ UART4 peripheral port  (**BM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **External Power Sensor Input**
+
 External power module / battery monitoring (I2C1)  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -235,6 +249,7 @@ External power module / battery monitoring (I2C1)  (**SM04B-GHS**).
 ## **Jetson Connectors**
 
 ### **Jetson GPIO**
+
 General-purpose I/O header  (**SM10B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -251,6 +266,7 @@ General-purpose I/O header  (**SM10B-GHS**).
 | 10 | GROUND | GND |
 
 ### **Jetson SPI**
+
 SPI0 bus with single chip-select  (**SM06B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -263,6 +279,7 @@ SPI0 bus with single chip-select  (**SM06B-GHS**).
 | 6 | GROUND | GND |
 
 ### **Jetson UART0**
+
 General-purpose serial port  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -273,6 +290,7 @@ General-purpose serial port  (**SM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **Jetson UART1**
+
 General-purpose serial port  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -283,6 +301,7 @@ General-purpose serial port  (**SM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **Jetson UART2 (Debug)**
+
 Serial debug console  (**SM03B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -292,6 +311,7 @@ Serial debug console  (**SM03B-GHS**).
 | 3 | GROUND | GND |
 
 ### **Jetson I2C0**
+
 I2C0 peripheral bus  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -302,6 +322,7 @@ I2C0 peripheral bus  (**SM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **Jetson I2C1**
+
 I2C1 peripheral bus  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -312,6 +333,7 @@ I2C1 peripheral bus  (**SM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **System Ethernet 1**
+
 Differential Ethernet pairs  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -322,6 +344,7 @@ Differential Ethernet pairs  (**SM04B-GHS**).
 | 4 | ETH1 RXN | --- |
 
 ### **System Ethernet 2**
+
 Differential Ethernet pairs  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -332,6 +355,7 @@ Differential Ethernet pairs  (**SM04B-GHS**).
 | 4 | ETH2 RXN | --- |
 
 ### **Jetson CSI-1 - Camera**
+
 15-pin 1mm-pitch FPC carrying CSI port 3 plus camera control  (**15-pin FPC (1mm)**).
 
 | Pin | Signal | Voltage |
@@ -353,6 +377,7 @@ Differential Ethernet pairs  (**SM04B-GHS**).
 | 15 | SYSTEM 3.3V | +3.3V |
 
 ### **Jetson CSI-2 - Camera**
+
 15-pin 1mm-pitch FPC carrying CSI port 0 plus camera control  (**15-pin FPC (1mm)**).
 
 | Pin | Signal | Voltage |
@@ -374,6 +399,7 @@ Differential Ethernet pairs  (**SM04B-GHS**).
 | 15 | SYSTEM 3.3V | +3.3V |
 
 ### **Jetson CAN (SPI Interfaced)**
+
 CAN bus via an MCP2515 controller on SPI0-CS1  (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -384,6 +410,7 @@ CAN bus via an MCP2515 controller on SPI0-CS1  (**SM04B-GHS**).
 | 4 | GROUND | GND |
 
 ### **Jetson Fan 1**
+
 PWM-controlled cooling fan with tachometer feedback  (**SM04B-SRSS**).
 
 | Pin | Signal | Voltage |
@@ -394,6 +421,7 @@ PWM-controlled cooling fan with tachometer feedback  (**SM04B-SRSS**).
 | 4 | JETSON TACHO [^c] | +3.3V |
 
 ### **Jetson Fan 2**
+
 PWM-controlled cooling fan (no tacho)  (**SM04B-SRSS**).
 
 | Pin | Signal | Voltage |
@@ -403,11 +431,11 @@ PWM-controlled cooling fan (no tacho)  (**SM04B-SRSS**).
 | 3 | GROUND | GND |
 | 4 | NC [^d] | --- |
 
-
 !!! note "Shared PWM Signal"
     Both fans are driven by the same PWM source. They cannot be controlled independently.
 
 ### **Jetson USB 3.0**
+
 USB 3.0 Type-C host port  (**USB Type-C**).
 
 | Pin | Signal | Voltage |
@@ -415,6 +443,7 @@ USB 3.0 Type-C host port  (**USB Type-C**).
 | - | - | +5V |
 
 ### **Jetson USB 2.0 (Debug)**
+
 USB 2.0 Mini debug port  (**USB Mini**).
 
 | Pin | Signal | Voltage |
@@ -422,6 +451,7 @@ USB 2.0 Mini debug port  (**USB Mini**).
 | - | - | +5V |
 
 ### **Jetson SD Card**
+
 MicroSD slot  (**TF SD Card**).
 
 | Pin | Signal | Voltage |
@@ -433,6 +463,7 @@ MicroSD slot  (**TF SD Card**).
 ## **System Power**
 
 ### **General 12V Out**
+
 Regulated 12V output stepped down from the main power input, current-limited to 2A - designator `U1` (**SM04B-GHS**).
 
 | Pin | Signal | Voltage |
@@ -443,6 +474,7 @@ Regulated 12V output stepped down from the main power input, current-limited to 
 | 4 | GROUND | GND |
 
 ### **Power Input (XT30)**
+
 Main board power input  (**XT30**).
 
 | Pin | Signal | Voltage |

@@ -1,4 +1,5 @@
 # Networking
+
 On Jetson (Ubuntu-based) systems, networking can be controlled by three different mechanisms:
 
 1. **NetworkManager (NM)**
@@ -12,14 +13,15 @@ On Jetson (Ubuntu-based) systems, networking can be controlled by three differen
     - Misconfigured profiles being ignored
 
 ## **NetworkManager**
+
 The default modern network management system.
 - Location: `/etc/NetworkManager/system-connections/`
 - Requires correct permissions and ownership
 - Handles Ethernet, Wi-Fi, VPN, DHCP, static IP
 - If NM does not manage eth0 → Connection appears as `DEVICE --`
 
-
 ### Creating a Fresh eth0 Profile (Recommended)
+
 ```bash
 # Delete old profile (ignore errors)
 sudo nmcli connection delete eth0
@@ -70,6 +72,7 @@ method=ignore
 ```
 
 ### DHCP Setup
+
 ```bash
     sudo nano /etc/NetworkManager/system-connections/eth0
 ```
@@ -88,14 +91,12 @@ method=auto
 method=ignore
 ```
 
-
-!!! danger "What `DEVICE -` Means (eth0 Not Connecting)"  
+!!! danger "What `DEVICE -` Means (eth0 Not Connecting)"
     This indicates: NetworkManager sees the connection profile but cannot bind it to the actual eth0 interface.
     On Jetson devices, the eth0 interface may be managed by a different legacy configuration mechanism compared to other network interfaces. If `/etc/network/interfaces` contains an old-style configuration entry for **eth0**, NetworkManager will stop managing this interface, causing it to appear as `DEVICE --` in nmcli. To resolve this, comment out or remove the eth0 lines in the interfaces file. Once these entries are disabled, NetworkManager will correctly take control of the eth0 interface, and the connection will function as expected.
 
-
-
 ## **ifupdown**
+
 Legacy networking method. If this file contains:
 
 - Location: `/etc/network/interfaces`
@@ -118,7 +119,7 @@ iface lo inet loopback
 ## **Netplan**
 
 - Installing Netplan (if missing): `sudo apt install netplan.io`
-- Controls which backend manages the network: 
+- Controls which backend manages the network:
     - `renderer: NetworkManager`
     - `renderer: networkd`
 - Location: `/etc/netplan/*.yaml`

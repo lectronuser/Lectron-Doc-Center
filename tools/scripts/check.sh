@@ -38,7 +38,7 @@ whitespace() {
 }
 
 yaml()     { tracked '*.yml' '*.yaml' '.yamllint' | xargs -0 -r "$VENV_DIR/bin/yamllint" --strict; }
-markdown() { tracked '*.md' | xargs -0 -r "$VENV_DIR/bin/pymarkdown" --config .pymarkdown.json scan; }
+markdown() { tracked '*.md' | xargs -0 -r "$VENV_DIR/bin/pymarkdown" --config .pymarkdown.yml scan; }
 shell()    { { tracked '*.sh'; tracked 'tools/hooks/*'; } | xargs -0 -r shellcheck; }
 
 run "Whitespace and line endings" whitespace

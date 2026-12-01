@@ -39,6 +39,7 @@ sudo apt install -y cmake gcc g++ git build-essential
 ```
 
 ### **Enable UART3 on CM5**
+
 The UART3 device (`/dev/ttyAMA3`) is not enabled by default on the Raspberry Pi CM5. It must be activated by adding a device tree overlay to the boot configuration.
 
 Open the boot configuration file:
@@ -77,6 +78,7 @@ The Micro XRCE-DDS Agent runs on the CM5 and bridges the serial UART link to ROS
 The steps below follow the procedure used on this platform. You can also follow the [official PX4 documentation](https://docs.px4.io/main/en/middleware/uxrce_dds#install-standalone-from-source) for the standalone source installation.
 
 ### **Clone and Build**
+
 Set a source directory variable and build from tag `v2.4.2`:
 
 ```bash
@@ -159,6 +161,7 @@ Successful output looks similar to:
 ## **Verifying the Connection**
 
 ### **List Available Topics**
+
 In a new terminal (with ROS 2 sourced), run:
 
 ```bash
@@ -214,6 +217,7 @@ You should see the full set of `/fmu/in/*` and `/fmu/out/*` topics. A verified o
 ```
 
 ### **Echo a Topic**
+
 To verify live data is flowing from the FMU, echo a telemetry topic:
 
 ```bash

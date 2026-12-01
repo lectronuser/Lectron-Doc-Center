@@ -109,27 +109,27 @@ systemctl status ksz8795-init.service
 ls /dev/spidev*
 ```
 
-
 ## **FMU Firmware Installation**
 
 This section contains step-by-step instructions for flashing the bootloader and firmware onto the **FMU IO (F103)** and **FMU MAIN (H753)** chips using **STM32CubeProgrammer**.
 
 !!! danger "Wiring - Before You Start"
-	Before the flashing process, make sure the debug cable and the ST-Link / CubeProgrammer pins are connected correctly:
+    Before the flashing process, make sure the debug cable and the ST-Link / CubeProgrammer pins are connected correctly:
 
-	```text
-	SWDIO   >>> SWDIO
-	SWDCLK  >>> SWDCLK
-	GND     >>> GND
-	NRST    >>> NRST
-	```
+    ```text
+    SWDIO   >>> SWDIO
+    SWDCLK  >>> SWDCLK
+    GND     >>> GND
+    NRST    >>> NRST
+    ```
 
-	The Autopilot board must be powered (via **USB** or **XT30**) before performing these steps.
+    The Autopilot board must be powered (via **USB** or **XT30**) before performing these steps.
 
 !!! note "ArduPilot vs. PX4"
-	The FMU bootloader and FMU firmware files differ depending on the autopilot software (**ArduPilot** or **PX4**). The flashing procedure remains the same - only the target files change.
+    The FMU bootloader and FMU firmware files differ depending on the autopilot software (**ArduPilot** or **PX4**). The flashing procedure remains the same - only the target files change.
 
 ### **Connection Settings**
+
 Select the connection settings on the right-hand panel as shown below, then use the **Connect** button. After connecting, the target chip is shown in the **bottom-right corner** (`STM32F10x` for the IO chip, `STM32H7` for the FMU chip).
 
 ![STM32CubeProgrammer connection settings](../../images/autopilot/common/fmu_cubeprog_connection.jpg)
@@ -190,8 +190,8 @@ This stage installs the **Bootloader** first, followed by the **FMU Firmware**.
 4. Select the provided **FMU Firmware** file.
 5. Check the programming options as shown in the reference image.
 
-	!!! danger "CRITICAL"
-		Uncheck the **Full chip erase** box to prevent wiping the bootloader you just installed.
+    !!! danger "CRITICAL"
+        Uncheck the **Full chip erase** box to prevent wiping the bootloader you just installed.
 
 6. Click **Start Programming** to begin flashing the firmware.
 

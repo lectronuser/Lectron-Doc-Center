@@ -7,6 +7,7 @@ To flash the eMMC on a Raspberry Pi Compute Module, the following components are
 - Raspberry Pi Compute Module with a compatible carrier board
 
 ## CM5 Installation
+
 ### **Set up the Board**
 
 - To **disable eMMC boot** on the Raspberry Pi: Set the **nRPI_BOOT** pin to HIGH using the **8-pin DIP** switch on the board
@@ -17,43 +18,42 @@ To flash the eMMC on a Raspberry Pi Compute Module, the following components are
 
 !!! note "Note"
 
-	The steps below follow the official Raspberry Pi documentation without modification.
-	Reference: [Raspberry Pi - eMMC flashing documentation](https://www.raspberrypi.com/documentation/computers/compute-module.html)
+    The steps below follow the official Raspberry Pi documentation without modification.
+    Reference: [Raspberry Pi - eMMC flashing documentation](https://www.raspberrypi.com/documentation/computers/compute-module.html)
 
 === "Linux"
-	1. Install the rpiboot tool (or build it [from source](https://github.com/raspberrypi/usbboot)): `sudo apt install rpiboot`
-	2. Connect the IO Board to power.
-	3. Run rpiboot:	`sudo rpiboot`
-	4. After a few seconds, the Compute Module will appear as a USB mass storage device.
-		- Check `/dev/` (commonly `/dev/sda` or `/dev/sdb`)
-		- Alternatively, run lsblk and identify the device matching the module’s storage size.
+    1. Install the rpiboot tool (or build it [from source](https://github.com/raspberrypi/usbboot)): `sudo apt install rpiboot`
+    2. Connect the IO Board to power.
+    3. Run rpiboot: `sudo rpiboot`
+    4. After a few seconds, the Compute Module will appear as a USB mass storage device.
+        - Check `/dev/` (commonly `/dev/sda` or `/dev/sdb`)
+        - Alternatively, run lsblk and identify the device matching the module’s storage size.
 
 === "Windows"
-	1. Download the [Windows installer](https://github.com/raspberrypi/usbboot/raw/master/win32/rpiboot_setup.exe) for rpiboot or build it [from source](https://github.com/raspberrypi/usbboot).
-	2. Run the installer. **(Do not close any driver installation windows during setup.)**
-	3. Reboot the system.
-	4. Connect the IO Board to power. Windows will automatically detect the hardware and install required drivers.
-	5. For CM4 and newer devices:
-		- Select **“Raspberry Pi - Mass Storage Gadget - 64-bit”** from the Start Menu.
-		- The eMMC or NVMe device will appear as a USB mass storage device.
-		- A serial debug console is also exposed.
-	6. For CM3 and older devices:
-		- Run **RPiBoot.exe**.
-		- The Compute Module eMMC will appear as a USB mass storage device.
+    1. Download the [Windows installer](https://github.com/raspberrypi/usbboot/raw/master/win32/rpiboot_setup.exe) for rpiboot or build it [from source](https://github.com/raspberrypi/usbboot).
+    2. Run the installer. **(Do not close any driver installation windows during setup.)**
+    3. Reboot the system.
+    4. Connect the IO Board to power. Windows will automatically detect the hardware and install required drivers.
+    5. For CM4 and newer devices:
+        - Select **“Raspberry Pi - Mass Storage Gadget - 64-bit”** from the Start Menu.
+        - The eMMC or NVMe device will appear as a USB mass storage device.
+        - A serial debug console is also exposed.
+    6. For CM3 and older devices:
+        - Run **RPiBoot.exe**.
+        - The Compute Module eMMC will appear as a USB mass storage device.
 
 === "macOS"
-	1. Build rpiboot [from source.](https://github.com/raspberrypi/usbboot)
-	2. Connect the IO Board to power.
-	3. Run the rpiboot executable from the terminal: `rpiboot -d mass-storage-gadget64`
-	4. When prompted with **“The disk you inserted was not readable by this computer.”** Click **Ignore**.
-	5. The Compute Module eMMC will now appear as a USB mass storage device.
+    1. Build rpiboot [from source.](https://github.com/raspberrypi/usbboot)
+    2. Connect the IO Board to power.
+    3. Run the rpiboot executable from the terminal: `rpiboot -d mass-storage-gadget64`
+    4. When prompted with **“The disk you inserted was not readable by this computer.”** Click **Ignore**.
+    5. The Compute Module eMMC will now appear as a USB mass storage device.
 
 !!! tip "rpiboot"
-	The output of the `sudo rpiboot` command should appear as expected.  If it remains stuck at `Waiting for BCM2835/6/7/2711/2712...`, 
-	install **rpiboot** [from source.](https://github.com/raspberrypi/usbboot).
+    The output of the `sudo rpiboot` command should appear as expected.  If it remains stuck at `Waiting for BCM2835/6/7/2711/2712...`,
+    install **rpiboot** [from source.](https://github.com/raspberrypi/usbboot).
 
-	![image](../../images/autopilot/pi5-pro/rpiboot.png)
-
+    ![image](../../images/autopilot/pi5-pro/rpiboot.png)
 
 ### **Raspberry Pi Imager**
 
@@ -79,35 +79,36 @@ To flash the eMMC on a Raspberry Pi Compute Module, the following components are
 ![image](../../images/autopilot/pi5-pro/rpi_img4.png)
 
 !!! danger "Note"
-	- After the installation is completed, make sure to set **pin 3** on the 8-pin DIP switch back to the **LOW** state.
-	- Before performing this step, power off the device.
-	- Disconnect the Micro USB cable.
-	- Set pin 3 of the DIP switch to the **LOW** position.
-	- Finally, reconnect the power supply to restart the system.
+    - After the installation is completed, make sure to set **pin 3** on the 8-pin DIP switch back to the **LOW** state.
+    - Before performing this step, power off the device.
+    - Disconnect the Micro USB cable.
+    - Set pin 3 of the DIP switch to the **LOW** position.
+    - Finally, reconnect the power supply to restart the system.
 
 !!! tip "Info"
-	To minimize the potential impact of Wi-Fi and Bluetooth on compass measurements, it is recommended to disable them during flight and compass calibration.
+    To minimize the potential impact of Wi-Fi and Bluetooth on compass measurements, it is recommended to disable them during flight and compass calibration.
 
 ## **FMU Firmware Installation**
 
 This section contains step-by-step instructions for flashing the bootloader and firmware onto the **FMU IO (F103)** and **FMU MAIN (H753)** chips using **STM32CubeProgrammer**.
 
 !!! danger "Wiring - Before You Start"
-	Before the flashing process, make sure the debug cable and the ST-Link / CubeProgrammer pins are connected correctly:
+    Before the flashing process, make sure the debug cable and the ST-Link / CubeProgrammer pins are connected correctly:
 
-	```text
-	SWDIO   >>> SWDIO
-	SWDCLK  >>> SWDCLK
-	GND     >>> GND
-	NRST    >>> NRST
-	```
+    ```text
+    SWDIO   >>> SWDIO
+    SWDCLK  >>> SWDCLK
+    GND     >>> GND
+    NRST    >>> NRST
+    ```
 
-	The Autopilot board must be powered (via **USB** or **XT30**) before performing these steps.
+    The Autopilot board must be powered (via **USB** or **XT30**) before performing these steps.
 
 !!! note "ArduPilot vs. PX4"
-	The FMU bootloader and FMU firmware files differ depending on the autopilot software (**ArduPilot** or **PX4**). The flashing procedure remains the same - only the target files change.
+    The FMU bootloader and FMU firmware files differ depending on the autopilot software (**ArduPilot** or **PX4**). The flashing procedure remains the same - only the target files change.
 
 ### **Connection Settings**
+
 Select the connection settings on the right-hand panel as shown below, then use the **Connect** button. After connecting, the target chip is shown in the **bottom-right corner** (`STM32F10x` for the IO chip, `STM32H7` for the FMU chip).
 
 ![STM32CubeProgrammer connection settings](../../images/autopilot/common/fmu_cubeprog_connection.jpg)
@@ -168,8 +169,8 @@ This stage installs the **Bootloader** first, followed by the **FMU Firmware**.
 4. Select the provided **FMU Firmware** file.
 5. Check the programming options as shown in the reference image.
 
-	!!! danger "CRITICAL"
-		Uncheck the **Full chip erase** box to prevent wiping the bootloader you just installed.
+    !!! danger "CRITICAL"
+        Uncheck the **Full chip erase** box to prevent wiping the bootloader you just installed.
 
 6. Click **Start Programming** to begin flashing the firmware.
 

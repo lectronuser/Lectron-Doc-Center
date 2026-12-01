@@ -1,5 +1,4 @@
 
-
 # CM5 GPIO
 
 **General Purpose I/O - Hardware & Software Guide**
@@ -17,6 +16,7 @@
 The CM GPIO port is a 10-pin JST GH connector (**SM10B-GHS**) on the Lectron Pi5 Pro Autopilot board. It exposes six general-purpose I/O lines from the Raspberry Pi CM5, a 5 V power supply pin, and a ground reference. Pins 8 and 9 carry UART2 TX/RX and are not covered in this document.
 
 ### **Board Photos**
+
 The image below shows the CM GPIO connector with an LED test harness connected.
 
 ![Full board with LED test harness connected](../../images/autopilot/pi5-pro/gpio_figure_1.png){ width="360" }
@@ -52,6 +52,7 @@ The table below lists all 10 pins of the CM GPIO connector. The six GPIO pins ar
 ## **Linux GPIO Interface**
 
 ### **GPIO Chip**
+
 On Ubuntu 24.04 with the CM5, the main RP1 GPIO controller is exposed as **`gpiochip4`**. This is the chip that controls GPIO22-GPIO27.
 
 ```console
@@ -64,6 +65,7 @@ gpiochip4 [pinctrl-rp1] (54 lines)    <-- this one
 ```
 
 ### **Verify GPIO Lines**
+
 Confirm GPIO22-27 are available and unused:
 
 ```console

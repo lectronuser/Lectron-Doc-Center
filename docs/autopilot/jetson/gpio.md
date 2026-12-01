@@ -4,7 +4,6 @@
 
 ### **Jetson Nano**
 
-
 The Jetson GPIO signals are routed through a bidirectional level shifter before reaching the external GPIO connector. The level shifter translates between the Jetson's **1.8V** I/O domain and the connector-side **3.3V** domain.
 
 | Connector Pin | Signal  | Jetson SODIMM Pin | GPIO Identifier | Sysfs # |
@@ -40,13 +39,13 @@ Same external GPIO connector and level shifter as the Nano variant: the Jetson's
 !!! note "AON GPIO Logic"
     GPIO03 and GPIO05 (marked with *) are on the always-on (AON) controller and have inverted logic - write `0` to drive high, write `1` to drive low.
 
-
 !!! note "Level Shifter"
     GPIO pins on this connector operate at **3.3V**. Do not apply 5V directly to any GPIO pin.
 
 ---
 
 ## **What is `sysfs`?**
+
 Linux exposes hardware interfaces under `/sys` using a special virtual filesystem called sysfs.
 GPIO, PWM, I2C, SPI and other hardware components appear as simple files inside this structure.
 
@@ -138,6 +137,7 @@ GPIO, PWM, I2C, SPI and other hardware components appear as simple files inside 
 - If it belongs to max77620-gpio → The sysfs number is assigned directly by the kernel and the correct calculation is `offset = sysfs_gpio - gpiochip_base   # Example: 509 - 504 = 5`
 
 ## **GPIO Usage**
+
 === "C (libgpiod)"
 
     ```c
@@ -250,7 +250,6 @@ GPIO, PWM, I2C, SPI and other hardware components appear as simple files inside 
         sudo ./gpio_set.sh 228 1
     ```
 
-
 === "Python"
 
     ```python
@@ -299,6 +298,6 @@ GPIO, PWM, I2C, SPI and other hardware components appear as simple files inside 
      Run:
     ```bash
         sudo python3 test_gpio.py
-    ```   
+    ```
 
 ---

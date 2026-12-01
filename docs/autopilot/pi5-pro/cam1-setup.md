@@ -30,6 +30,7 @@ This guide covers how to configure the CAM1 port using the provided `cam1_autode
 | OS | Ubuntu 24.04 |
 
 ### **CAM0 Port (MIPI0)**
+
 The primary camera port uses dedicated CM5 I2C pins and works with standard Raspberry Pi camera overlays out of the box.
 
 | Signal | Pin | RP1 Controller | Linux I2C Bus |
@@ -39,6 +40,7 @@ The primary camera port uses dedicated CM5 I2C pins and works with standard Rasp
 | MIPI0 Data | 1-15 | csi@110000 | - |
 
 ### **CAM1 Port (MIPI1)**
+
 The secondary camera port uses the `ID_SC`/`ID_SD` I2C pins routed through a dedicated RP1 I2C controller. This port requires a custom device tree overlay, which the `cam1_autodetect.sh` script generates automatically.
 
 | Signal | Pin | RP1 Controller | Linux I2C Bus |
@@ -102,6 +104,7 @@ The `cam1_autodetect.sh` script is available from the Lectron GitHub repository.
 ## **Setting Up the CAM1 Port**
 
 ### **Script Usage**
+
 The `cam1_autodetect.sh` script generates, compiles, and installs the correct device tree overlay for any supported camera on the CAM1 port.
 
 | Command | Description |
@@ -112,6 +115,7 @@ The `cam1_autodetect.sh` script generates, compiles, and installs the correct de
 | `sudo ./cam1_autodetect.sh --clean` | Remove all auto-installed overlays |
 
 ### **Step-by-Step Setup**
+
 Follow these steps to configure a camera on the CAM1 port.
 
 **Step 1 - Configure CAM0 (if using dual cameras)**
@@ -167,6 +171,7 @@ rp1-cfe 1f00128000.csi: Using sensor imx708 0-001a for capture
 ```
 
 ### **Switching Cameras**
+
 To replace the camera on the CAM1 port with a different model:
 
 ```bash
@@ -180,6 +185,7 @@ sudo reboot
 ## **Usage Examples**
 
 ### **Quick Test with `rpicam-hello`**
+
 Test individual cameras using the camera index:
 
 ```bash
@@ -200,6 +206,7 @@ rpicam-vid --camera 1 -t 10000 -o cam1_video.h264
 ```
 
 ### **Network Streaming with GStreamer**
+
 Stream video from the CAM1 port over TCP using GStreamer. Replace the `camera-name` path and host IP address with your actual values.
 
 === "Sender - standard camera (IMX708 @ 1280×720)"
@@ -233,6 +240,7 @@ Stream video from the CAM1 port over TCP using GStreamer. Replace the `camera-na
     The `camera-name` path can be found in the output of `rpicam-hello --list-cameras` or `gst-device-monitor-1.0 Video`.
 
 ### **Dual Camera Streaming**
+
 To stream both cameras simultaneously, run two GStreamer pipelines on different ports:
 
 ```bash

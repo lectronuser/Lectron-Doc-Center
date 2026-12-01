@@ -70,6 +70,7 @@ sudo apt-get install librealsense2-dbg
 ```
 
 ### **RealSense ROS 2 Wrapper**
+
 Install the RealSense ROS 2 packages for the Jazzy distribution. This provides both the underlying library bindings and the camera node packages:
 
 ```bash
@@ -85,6 +86,7 @@ sudo apt install ros-jazzy-realsense2*
 ## **Quick Usage**
 
 ### **Launching the Camera Node**
+
 Run the following command to start the RealSense camera node. This configuration enables stereo infrared streams, depth output, point cloud generation, and IMU data:
 
 ```bash
@@ -103,6 +105,7 @@ ros2 run realsense2_camera realsense2_camera_node \
 ```
 
 ### **Parameter Reference**
+
 The table below summarises the key parameters used in the launch command:
 
 | Parameter | Description |
