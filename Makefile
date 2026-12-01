@@ -3,7 +3,7 @@
 SCRIPTS := tools/scripts
 
 .DEFAULT_GOAL := help
-.PHONY: help bootstrap serve build clean distclean
+.PHONY: help bootstrap hooks serve build check clean distclean
 
 help: ## Show available targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  %-10s %s\n", $$1, $$2}'
@@ -11,11 +11,17 @@ help: ## Show available targets
 bootstrap: ## Create .venv and install pinned dependencies
 	@$(SCRIPTS)/bootstrap.sh
 
+hooks: ## Enable the git hooks in tools/hooks/ (once per clone)
+	@$(SCRIPTS)/install-hooks.sh
+
 serve: ## Start the live-reload server on http://127.0.0.1:8000
 	@$(SCRIPTS)/serve.sh
 
 build: ## Build the site into site/ (fails on any warning)
 	@$(SCRIPTS)/build.sh
+
+check: ## Run all linters and file checks (same as CI)
+	@$(SCRIPTS)/check.sh
 
 clean: ## Remove build output
 	@$(SCRIPTS)/clean.sh

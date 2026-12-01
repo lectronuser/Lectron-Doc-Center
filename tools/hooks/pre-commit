@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Block the commit when any quality check fails.
+# Bypass in an emergency with: git commit --no-verify
+set -euo pipefail
+exec "$(git rev-parse --show-toplevel)/tools/scripts/check.sh"

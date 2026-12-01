@@ -1,0 +1,11 @@
+# yamllint configuration: https://yamllint.readthedocs.io
+extends: default
+
+rules:
+  # mkdocs.yml and GitHub workflows conventionally omit the "---" header
+  document-start: disable
+  line-length:
+    max: 120
+  # GitHub Actions uses `on:` as a key; do not treat it as a boolean
+  truthy:
+    check-keys: false

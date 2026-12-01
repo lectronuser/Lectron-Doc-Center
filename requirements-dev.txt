@@ -1,0 +1,5 @@
+# Development-only tools (linters). The site build itself needs only
+# requirements.txt, so deployment can install that file alone.
+-r requirements.txt
+yamllint==1.38.0
+pymarkdownlnt==0.9.42

@@ -1,0 +1,22 @@
+# Allowed <scope> values in "type(scope): subject". One per line.
+# A scope is optional; when given it must be listed here.
+
+# Repository and tooling
+repo
+deps
+tools
+ci
+
+# Site
+theme
+home
+
+# Products
+autopilot
+pi5
+pi5-pro
+jetson
+flight-controller
+gps
+power
+esc

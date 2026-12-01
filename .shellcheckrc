@@ -1,0 +1,4 @@
+# Resolve `source` paths relative to the script itself, so shellcheck
+# follows lib.sh no matter which directory it is run from.
+source-path=SCRIPTDIR
+external-sources=true
