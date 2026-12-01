@@ -1,0 +1,17 @@
+# MkDocs build output
+/site/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Firmware artifacts are distributed via GitHub Releases, never committed
+*.elf
+*.apj
+*.px4
+*.hex
+*.bin
+*.zip

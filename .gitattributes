@@ -1,0 +1,17 @@
+# Normalize line endings: store LF in the repository on every platform
+* text=auto eol=lf
+
+# Shell scripts must keep LF even if checked out on Windows
+*.sh text eol=lf
+
+# Binary assets: no line-ending conversion, no textual diff
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
+*.woff  binary
+*.woff2 binary
+*.ttf  binary
