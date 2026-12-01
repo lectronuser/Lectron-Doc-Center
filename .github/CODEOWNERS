@@ -1,0 +1,11 @@
+# Reviewers requested automatically for pull requests touching these paths.
+# The last matching pattern wins. https://docs.github.com/articles/about-code-owners
+
+# Default owner for everything
+*                       @serkanMzlm
+
+# Build, CI and tooling changes affect every page
+/.github/               @serkanMzlm
+/tools/                 @serkanMzlm
+/mkdocs.yml             @serkanMzlm
+/requirements*.txt      @serkanMzlm

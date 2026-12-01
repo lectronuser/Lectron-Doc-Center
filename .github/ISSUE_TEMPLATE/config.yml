@@ -1,0 +1,9 @@
+# Only structured issues; blank issues are disabled.
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation site
+    url: https://lectronuser.github.io/Lectron-Doc-Center/
+    about: Check the published documentation first.
+  - name: Firmware downloads
+    url: https://github.com/lectronuser/Lectron-Doc-Center/releases
+    about: Firmware binaries are published as release assets.

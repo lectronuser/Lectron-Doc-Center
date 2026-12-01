@@ -19,6 +19,11 @@ make build   # strict build into site/
 
 Run `make` to list all available targets.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, commit message
+rules and checks.
+
 ## License
 
 Licensed under the [MIT License](LICENSE).

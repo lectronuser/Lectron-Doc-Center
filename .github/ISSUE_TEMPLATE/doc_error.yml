@@ -1,0 +1,40 @@
+name: Documentation error
+description: Something on a page is wrong, outdated or broken.
+title: "[Error] "
+labels: [documentation, bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+      description: Link to the page with the problem.
+      placeholder: https://lectronuser.github.io/Lectron-Doc-Center/autopilot/pi5-pro/pinout/
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of problem
+      options:
+        - Wrong technical information (pinout, dimension, spec)
+        - Outdated instructions or commands
+        - Broken link or image
+        - Typo or unclear wording
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What is wrong?
+      description: Quote the text or describe the section.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it say?
+      description: The correct information, and a source if you have one.
