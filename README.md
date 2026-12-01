@@ -13,7 +13,7 @@ Firmware binaries are published on the
 Requires Python 3 with the `venv` module and GNU Make.
 
 ```bash
-make serve   # live preview on http://127.0.0.1:8000
+make serve   # live preview on http://localhost:8000
 make build   # strict build into site/
 ```
 
@@ -26,4 +26,5 @@ rules and checks.
 
 ## License
 
-Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT License](LICENSE). Third-party components and
+their licenses are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
