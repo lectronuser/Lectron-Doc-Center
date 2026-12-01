@@ -32,3 +32,7 @@ plugins:
     enabled: false
   md040:  # code blocks without a language
     enabled: false
+  md029:  # ordered lists that restart at 1 after an image (rendering bug)
+    enabled: false
+  md032:  # list without a blank line renders as a paragraph (jetson/network.md)
+    enabled: false
