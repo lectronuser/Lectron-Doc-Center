@@ -249,7 +249,135 @@ function lectronInitPinout(explorer) {
   explorer.classList.add("is-ready");
 }
 
+/* Home hero: glowing light trails drawn on a canvas behind the content.
+   Each trail head follows a slowly drifting Lissajous curve. The path is a
+   pure function of time, so every frame clears the canvas and redraws each
+   tail from the last TAIL_MS of that curve, fading with age. This is
+   frame-rate independent and leaves no residue. The loop pauses when the
+   hero is off screen or the tab is hidden, and is skipped entirely for
+   users who prefer reduced motion. */
+function lectronInitHeroGlow() {
+  const hero = document.querySelector(".section--hero");
+  if (!hero || hero.querySelector(".hero__glow")) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const canvas = document.createElement("canvas");
+  canvas.className = "hero__glow";
+  canvas.setAttribute("aria-hidden", "true");
+  hero.prepend(canvas);
+  const ctx = canvas.getContext("2d");
+
+  const TAIL_MS = 2600;   // length of a trail in time
+  const SAMPLES = 96;     // points per trail
+  const BUCKETS = 12;     // alpha steps along a trail
+
+  const trails = Array.from({ length: 6 }, (_, i) => ({
+    a: 1 + (i % 3) * 0.5,          // x frequency
+    b: 2 + (i % 2),                // y frequency
+    phase: i * 1.3,
+    speed: 0.00022 + i * 0.00004,  // radians per millisecond
+    width: 1.2 + (i % 3) * 0.6,
+  }));
+
+  let width = 0;
+  let height = 0;
+  let color = "143, 211, 255";
+  let additive = true;
+  let running = false;
+  let frame = 0;
+
+  function readTheme() {
+    const dark = document.body.getAttribute("data-md-color-scheme") !== "default";
+    color = dark ? "143, 211, 255" : "0, 143, 198";
+    additive = dark;  // "lighter" blending only glows on a dark background
+  }
+
+  function resize() {
+    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+    width = hero.clientWidth;
+    height = hero.clientHeight;
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  }
+
+  function point(trail, time) {
+    const t = time * trail.speed + trail.phase;
+    const drift = time * 0.00003;
+    return [
+      width * (0.68 + 0.3 * Math.sin(trail.a * t + drift)),
+      height * (0.5 + 0.42 * Math.sin(trail.b * t + trail.phase)),
+    ];
+  }
+
+  function draw(time) {
+    if (!running) return;
+    ctx.clearRect(0, 0, width, height);
+    ctx.globalCompositeOperation = additive ? "lighter" : "source-over";
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    const scale = additive ? 1 : 0.6;
+
+    for (const trail of trails) {
+      const pts = [];
+      for (let i = 0; i <= SAMPLES; i++) {
+        pts.push(point(trail, time - (TAIL_MS * i) / SAMPLES));
+      }
+      const per = SAMPLES / BUCKETS;
+      for (let bkt = BUCKETS - 1; bkt >= 0; bkt--) {
+        const fade = (1 - bkt / BUCKETS) ** 2;
+        const from = Math.floor(bkt * per);
+        const to = Math.min(SAMPLES, Math.ceil((bkt + 1) * per));
+        for (const [w, alpha] of [[8, 0.05], [2.5, 0.14], [1, 0.8]]) {
+          ctx.strokeStyle = `rgba(${color}, ${alpha * fade * scale})`;
+          ctx.lineWidth = trail.width * w * (0.4 + 0.6 * fade);
+          ctx.beginPath();
+          ctx.moveTo(pts[from][0], pts[from][1]);
+          for (let i = from + 1; i <= to; i++) ctx.lineTo(pts[i][0], pts[i][1]);
+          ctx.stroke();
+        }
+      }
+      // soft glow around the head of the trail
+      const [hx, hy] = pts[0];
+      const glow = ctx.createRadialGradient(hx, hy, 0, hx, hy, trail.width * 14);
+      glow.addColorStop(0, `rgba(${color}, ${0.5 * scale})`);
+      glow.addColorStop(1, `rgba(${color}, 0)`);
+      ctx.fillStyle = glow;
+      ctx.fillRect(hx - trail.width * 14, hy - trail.width * 14, trail.width * 28, trail.width * 28);
+    }
+    frame = requestAnimationFrame(draw);
+  }
+
+  function setRunning(on) {
+    if (on === running) return;
+    running = on;
+    if (on) {
+      frame = requestAnimationFrame(draw);
+    } else {
+      cancelAnimationFrame(frame);
+    }
+  }
+
+  readTheme();
+  resize();
+  new ResizeObserver(resize).observe(hero);
+  new MutationObserver(readTheme).observe(document.body, {
+    attributes: true,
+    attributeFilter: ["data-md-color-scheme"],
+  });
+
+  let visible = true;
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    setRunning(visible && !document.hidden);
+  }).observe(hero);
+  document.addEventListener("visibilitychange", () => {
+    setRunning(visible && !document.hidden);
+  });
+}
+
 function lectronInit() {
+  lectronInitHeroGlow();
   lectronInitSectionReveal();
   lectronRestoreClosedTab();
   lectronUpdateCurrentHeading();

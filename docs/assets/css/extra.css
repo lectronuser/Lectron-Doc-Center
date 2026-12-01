@@ -1716,6 +1716,24 @@ details[open] summary::before {
     var(--lc-card);
 }
 
+/* Animated light trails behind the hero (drawn by lectronInitHeroGlow).
+   The mask keeps the left side, where the text sits, calm and readable. */
+.md-typeset .section--hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.md-typeset .section--hero > .hero__glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 25%, #000 65%);
+  mask-image: linear-gradient(90deg, transparent 25%, #000 65%);
+}
+
 .md-typeset .section--hero .eyebrow::before {
   content: "";
   width: .5rem;
