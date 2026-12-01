@@ -4,6 +4,10 @@ Thanks for improving the Lectron documentation. This guide covers the
 local setup, the rules every change must pass, and how changes reach the
 live site.
 
+Issues and pull requests here are for the documentation. For product
+support, orders or questions about your hardware, use the
+[Lectron contact page](https://lectrontech.com/contact-us/).
+
 ## Setup
 
 Requirements: Python 3 with the `venv` module, GNU Make, git and

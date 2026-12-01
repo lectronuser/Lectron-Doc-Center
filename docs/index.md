@@ -17,6 +17,7 @@ This documentation covers the technical specifications, pinouts, block diagrams,
 <div class="hero__actions" markdown>
 [Get started :octicons-arrow-right-24:](autopilot/pi5-pro/index.md){ .md-button .md-button--primary }
 [Compare products](#comparison){ .md-button }
+[Contact us](https://lectrontech.com/contact-us/){ .md-button }
 </div>
 
 <div class="hero__stats">
@@ -287,5 +288,20 @@ This documentation covers the technical specifications, pinouts, block diagrams,
 | **Dimensions**            | 45 × 85 × 30 mm                                                   | 40 × 40 × 18 mm                                                   | 36 × 36 mm                                                        | 36 × 36 mm                                                        |
 | **Weight**                | 100 g                                                              | 35 g                                                              | 10 g                                                              | 10 g                                                              |
 | **Ethernet**              | FMU 100 Mbps                                                      | FMU 100 Mbps                                                      | -                                                                 | -                                                                 |
+
+</div>
+
+<div id="contact" class="section" markdown>
+
+<p class="section-label"><span>05</span> Contact</p>
+
+### Need help with a Lectron product?
+
+For orders, technical support or questions this documentation does not answer, contact the Lectron team directly.
+
+<div class="hero__actions" markdown>
+[Contact us :octicons-arrow-right-24:](https://lectrontech.com/contact-us/){ .md-button .md-button--primary }
+[Visit lectrontech.com](https://lectrontech.com/){ .md-button }
+</div>
 
 </div>

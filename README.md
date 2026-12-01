@@ -19,6 +19,12 @@ make build   # strict build into site/
 
 Run `make` to list all available targets.
 
+## Support
+
+This repository tracks the documentation itself. For product questions,
+orders or technical support, [contact Lectron](https://lectrontech.com/contact-us/).
+Company and product information: <https://lectrontech.com/>.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, commit message

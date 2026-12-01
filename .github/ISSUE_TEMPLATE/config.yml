@@ -1,6 +1,12 @@
 # Only structured issues; blank issues are disabled.
 blank_issues_enabled: false
 contact_links:
+  - name: Product support and sales
+    url: https://lectrontech.com/contact-us/
+    about: Orders, technical support and product questions go to the Lectron team.
+  - name: Lectron website
+    url: https://lectrontech.com/
+    about: Products and company information.
   - name: Documentation site
     url: https://lectronuser.github.io/Lectron-Doc-Center/
     about: Check the published documentation first.
