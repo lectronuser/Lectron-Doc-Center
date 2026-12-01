@@ -14,7 +14,7 @@ git clone https://github.com/lectronuser/Lectron-Doc-Center.git
 cd Lectron-Doc-Center
 make bootstrap   # create .venv and install pinned tools
 make hooks       # enable the git hooks (once per clone)
-make serve       # live preview on http://127.0.0.1:8000
+make serve       # live preview on http://localhost:8000
 ```
 
 Run `make` to list all targets.
@@ -51,7 +51,7 @@ Examples:
 ```text
 docs(jetson): fix UART pin numbers in the pinout table
 feat(pi5-pro): add Hailo-8 integration guide
-build(deps): bump mkdocs-material to 9.8.3
+build(deps): bump zensical to 0.1.5
 ```
 
 The `commit-msg` hook checks this locally and CI checks every commit of a
@@ -68,14 +68,14 @@ pull request.
 | Markdown | pymarkdown | `.pymarkdown.yml` |
 | Shell scripts | ShellCheck | `.shellcheckrc` |
 
-`make build` builds the site in strict mode: broken links and missing
-pages fail the build.
+`make build` builds the site with [Zensical](https://zensical.org/) in
+strict mode: broken links, anchors, images and assets fail the build.
 
 ## Writing pages
 
 - Pages live under `docs/` in a folder per section and product, e.g.
   `docs/autopilot/pi5-pro/pinout.md`. File names are lowercase kebab-case.
-- Add every new page to `nav` in `mkdocs.yml`.
+- Add every new page to `nav` in `zensical.toml`.
 - Link to other pages with relative `.md` paths so the build can verify
   them, e.g. `[Setup](setup.md)`.
 

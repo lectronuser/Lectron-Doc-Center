@@ -1,0 +1,145 @@
+# Zensical configuration: https://zensical.org/docs/setup/basics/
+
+[project]
+site_name = "Technical Manual"
+site_description = "Jetson & Raspberry Pi engineering documentation"
+# Base URL of the published site. Must stay stable: external pages link here.
+site_url = "https://lectronuser.github.io/Lectron-Doc-Center/"
+copyright = "Copyright &copy; 2026 Lectron"
+
+extra_css = ["assets/css/extra.css"]
+extra_javascript = ["assets/js/extra.js"]
+
+# Pages that are built and reachable by URL but intentionally not in the menu
+not_in_nav = """
+/autopilot/pi5-pro/cm5-pwm.md
+/autopilot/pi5-pro/gpio.md
+/autopilot/pi5-pro/network.md
+"""
+
+nav = [
+  { "Home" = "index.md" },
+  { "Autopilot" = [
+    { "Pi5 Autopilot" = [
+      "autopilot/pi5/index.md",
+      { "Dimension" = "autopilot/pi5/dimension.md" },
+      { "Block Diagram" = "autopilot/pi5/block-diagram.md" },
+      { "Pinout" = "autopilot/pi5/pinout.md" },
+    ] },
+    { "Pi5 Pro Autopilot" = [
+      "autopilot/pi5-pro/index.md",
+      { "Dimension" = "autopilot/pi5-pro/dimension.md" },
+      { "Block Diagram" = "autopilot/pi5-pro/block-diagram.md" },
+      { "Pinout" = "autopilot/pi5-pro/pinout.md" },
+      { "Assembly" = "autopilot/pi5-pro/assembly.md" },
+      { "Initial Installation" = "autopilot/pi5-pro/setup.md" },
+      { "CM5 GPIO" = "autopilot/pi5-pro/cm5-gpio.md" },
+      { "Camera Setup" = "autopilot/pi5-pro/cam1-setup.md" },
+      { "Hailo-8 Integration" = "autopilot/pi5-pro/hailo-setup.md" },
+      { "RealSense Integration" = "autopilot/pi5-pro/realsense-setup.md" },
+      { "FMU ↔ CM5 Communication" = "autopilot/pi5-pro/fmu-cm5-comm.md" },
+    ] },
+    { "Jetson Autopilot" = [
+      "autopilot/jetson/index.md",
+      { "Dimension" = "autopilot/jetson/dimension.md" },
+      { "Block Diagram" = "autopilot/jetson/block-diagram.md" },
+      { "Pinout" = "autopilot/jetson/pinout.md" },
+      { "Assembly" = "autopilot/jetson/assembly.md" },
+      { "Initial Installation" = "autopilot/jetson/setup.md" },
+      { "Commands" = "autopilot/jetson/commands.md" },
+      { "GPIO Control" = "autopilot/jetson/gpio.md" },
+      { "Network" = "autopilot/jetson/network.md" },
+      { "Mavlink UART" = "autopilot/jetson/mavlink-uart.md" },
+      { "Fan Control" = "autopilot/jetson/fan-control.md" },
+    ] },
+  ] },
+  { "Flight Controller" = [
+    "flight-controller/index.md",
+    { "H7 FPV" = "flight-controller/h7-fpv.md" },
+    { "H7 FPV Pro" = "flight-controller/h7-fpv-pro.md" },
+    { "H7 Matrix" = "flight-controller/h7-matrix.md" },
+  ] },
+  { "Peripherals" = [
+    { "GPS" = [
+      "peripherals/gps/index.md",
+      { "F10N GPS" = "peripherals/gps/f10n.md" },
+      { "M10Q GPS" = "peripherals/gps/m10q.md" },
+      { "M10N GPS" = "peripherals/gps/m10n.md" },
+      { "M9N GPS CAN" = "peripherals/gps/m9n-can.md" },
+      { "M9N GPS" = "peripherals/gps/m9n.md" },
+    ] },
+    { "Power Modules" = [
+      "peripherals/power/index.md",
+      { "PMD01" = "peripherals/power/pmd01.md" },
+      { "PMD02" = "peripherals/power/pmd02.md" },
+      { "PMD03" = "peripherals/power/pmd03.md" },
+      { "PDB-300" = "peripherals/power/pdb-300.md" },
+    ] },
+    { "ESC" = [
+      "peripherals/esc/index.md",
+      { "12S 100A Single ESC" = "peripherals/esc/12s-100a-single.md" },
+      { "12S 100A 4in1 ESC" = "peripherals/esc/12s-100a-4in1.md" },
+      { "8S 80A Single ESC" = "peripherals/esc/8s-80a-single.md" },
+      { "8S 80A 4in1 ESC" = "peripherals/esc/8s-80a-4in1.md" },
+      { "6S 60A Single ESC" = "peripherals/esc/6s-60a-single.md" },
+      { "6S 60A 4in1 ESC" = "peripherals/esc/6s-60a-4in1.md" },
+    ] },
+  ] },
+]
+
+[project.theme]
+# "classic" keeps the Material for MkDocs look that overrides/ is built on
+variant = "classic"
+custom_dir = "overrides"
+language = "en"
+favicon = "assets/img/l_white.svg"
+logo = "assets/img/lectron_white.svg"
+# No Google Fonts: loading them sends every visitor's IP address to Google.
+# The system font stack is used instead (see also --lc-font-mono in extra.css).
+font = false
+features = [
+  "announce.dismiss",
+  "content.code.annotate",
+  "content.code.copy",
+  "header.autohide",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.suggest",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "material/weather-sunny"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "material/weather-night"
+toggle.name = "Switch to dark mode"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+footnotes = {}
+md_in_html = {}
+toc = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.inlinehilite = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"

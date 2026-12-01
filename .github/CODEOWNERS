@@ -7,5 +7,5 @@
 # Build, CI and tooling changes affect every page
 /.github/               @serkanMzlm
 /tools/                 @serkanMzlm
-/mkdocs.yml             @serkanMzlm
+/zensical.toml          @serkanMzlm
 /requirements*.txt      @serkanMzlm

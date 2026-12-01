@@ -14,10 +14,10 @@ bootstrap: ## Create .venv and install pinned dependencies
 hooks: ## Enable the git hooks in tools/hooks/ (once per clone)
 	@$(SCRIPTS)/install-hooks.sh
 
-serve: ## Start the live-reload server on http://127.0.0.1:8000
+serve: ## Start the live-reload server on http://localhost:8000
 	@$(SCRIPTS)/serve.sh
 
-build: ## Build the site into site/ (fails on any warning)
+build: ## Build the site into site/ (fails on broken links)
 	@$(SCRIPTS)/build.sh
 
 check: ## Run all linters and file checks (same as CI)
