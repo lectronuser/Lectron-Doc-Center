@@ -5,7 +5,51 @@ site_url: https://lectronuser.github.io/Lectron-Doc-Center/
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
+  favicon: assets/img/l_white.svg
+  logo: assets/img/lectron_white.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - navigation.indexes
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.linked
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - header.autohide
+    - announce.dismiss
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/extra.js
+
+# Appends a content hash (?v=...) to extra_css/extra_javascript URLs
+hooks:
+  - mkdocs_hooks/asset_version.py
 
 # Report broken or suspicious links; `make build` (--strict) turns these into errors.
 validation:
