@@ -55,9 +55,30 @@ nav = [
   ] },
   { "Flight Controller" = [
     "flight-controller/index.md",
-    { "H7 FPV" = "flight-controller/h7-fpv.md" },
-    { "H7 FPV Pro" = "flight-controller/h7-fpv-pro.md" },
-    { "H7 Matrix" = "flight-controller/h7-matrix.md" },
+    { "H7 Core" = [
+      "flight-controller/h7-core/index.md",
+      { "Dimension" = "flight-controller/h7-core/dimension.md" },
+      { "Block Diagram" = "flight-controller/h7-core/block-diagram.md" },
+      { "Pinout" = "flight-controller/h7-core/pinout.md" },
+    ] },
+    { "H7 Matrix" = [
+      "flight-controller/h7-matrix/index.md",
+      { "Dimension" = "flight-controller/h7-matrix/dimension.md" },
+      { "Block Diagram" = "flight-controller/h7-matrix/block-diagram.md" },
+      { "Pinout" = "flight-controller/h7-matrix/pinout.md" },
+    ] },
+    { "H7 FPV Pro" = [
+      "flight-controller/h7-fpv-pro/index.md",
+      { "Dimension" = "flight-controller/h7-fpv-pro/dimension.md" },
+      { "Block Diagram" = "flight-controller/h7-fpv-pro/block-diagram.md" },
+      { "Pinout" = "flight-controller/h7-fpv-pro/pinout.md" },
+    ] },
+    { "H7 FPV" = [
+      "flight-controller/h7-fpv/index.md",
+      { "Dimension" = "flight-controller/h7-fpv/dimension.md" },
+      { "Block Diagram" = "flight-controller/h7-fpv/block-diagram.md" },
+      { "Pinout" = "flight-controller/h7-fpv/pinout.md" },
+    ] },
   ] },
   { "Peripherals" = [
     { "GPS" = [
@@ -86,6 +107,61 @@ nav = [
     ] },
   ] },
 ]
+
+# Old URLs (docs/md/...) keep working: external pages, including the
+# ArduPilot board READMEs, still link to them.
+[project.plugins.redirects.redirect_maps]
+"md/esc/12s-100a-4in1.md" = "peripherals/esc/12s-100a-4in1.md"
+"md/esc/12s-100a-single.md" = "peripherals/esc/12s-100a-single.md"
+"md/esc/6s-60a-4in1.md" = "peripherals/esc/6s-60a-4in1.md"
+"md/esc/6s-60a-single.md" = "peripherals/esc/6s-60a-single.md"
+"md/esc/8s-80a-4in1.md" = "peripherals/esc/8s-80a-4in1.md"
+"md/esc/8s-80a-single.md" = "peripherals/esc/8s-80a-single.md"
+"md/esc/index.md" = "peripherals/esc/index.md"
+"md/flight-controller/index.md" = "flight-controller/index.md"
+"md/gps/f10n.md" = "peripherals/gps/f10n.md"
+"md/gps/index.md" = "peripherals/gps/index.md"
+"md/gps/m10n.md" = "peripherals/gps/m10n.md"
+"md/gps/m10q.md" = "peripherals/gps/m10q.md"
+"md/gps/m9n-can.md" = "peripherals/gps/m9n-can.md"
+"md/gps/m9n.md" = "peripherals/gps/m9n.md"
+"md/h7-fpv-pro/index.md" = "flight-controller/h7-fpv-pro/index.md"
+"md/h7-fpv/index.md" = "flight-controller/h7-fpv/index.md"
+"md/h7-matrix/index.md" = "flight-controller/h7-matrix/index.md"
+"md/jetson/assembly.md" = "autopilot/jetson/assembly.md"
+"md/jetson/block-diagram.md" = "autopilot/jetson/block-diagram.md"
+"md/jetson/commands.md" = "autopilot/jetson/commands.md"
+"md/jetson/dimension.md" = "autopilot/jetson/dimension.md"
+"md/jetson/fan_control.md" = "autopilot/jetson/fan-control.md"
+"md/jetson/gpio.md" = "autopilot/jetson/gpio.md"
+"md/jetson/index.md" = "autopilot/jetson/index.md"
+"md/jetson/mavlink_setup_uart.md" = "autopilot/jetson/mavlink-uart.md"
+"md/jetson/network.md" = "autopilot/jetson/network.md"
+"md/jetson/pinout.md" = "autopilot/jetson/pinout.md"
+"md/jetson/setup.md" = "autopilot/jetson/setup.md"
+"md/pi5-light/block-diagram.md" = "autopilot/pi5/block-diagram.md"
+"md/pi5-light/dimension.md" = "autopilot/pi5/dimension.md"
+"md/pi5-light/index.md" = "autopilot/pi5/index.md"
+"md/pi5-light/pinout.md" = "autopilot/pi5/pinout.md"
+"md/power/index.md" = "peripherals/power/index.md"
+"md/power/pdb-300.md" = "peripherals/power/pdb-300.md"
+"md/power/pmd01.md" = "peripherals/power/pmd01.md"
+"md/power/pmd02.md" = "peripherals/power/pmd02.md"
+"md/power/pmd03.md" = "peripherals/power/pmd03.md"
+"md/raspberry/assembly.md" = "autopilot/pi5-pro/assembly.md"
+"md/raspberry/block-diagram.md" = "autopilot/pi5-pro/block-diagram.md"
+"md/raspberry/cam1-setup.md" = "autopilot/pi5-pro/cam1-setup.md"
+"md/raspberry/cm5-gpio.md" = "autopilot/pi5-pro/cm5-gpio.md"
+"md/raspberry/cm5-pwm.md" = "autopilot/pi5-pro/cm5-pwm.md"
+"md/raspberry/dimension.md" = "autopilot/pi5-pro/dimension.md"
+"md/raspberry/fmu-cm5-comm.md" = "autopilot/pi5-pro/fmu-cm5-comm.md"
+"md/raspberry/gpio.md" = "autopilot/pi5-pro/gpio.md"
+"md/raspberry/hailo-setup.md" = "autopilot/pi5-pro/hailo-setup.md"
+"md/raspberry/index.md" = "autopilot/pi5-pro/index.md"
+"md/raspberry/network.md" = "autopilot/pi5-pro/network.md"
+"md/raspberry/pinout.md" = "autopilot/pi5-pro/pinout.md"
+"md/raspberry/realsense-setup.md" = "autopilot/pi5-pro/realsense-setup.md"
+"md/raspberry/setup.md" = "autopilot/pi5-pro/setup.md"
 
 [project.theme]
 # "classic" keeps the Material for MkDocs look that overrides/ is built on
