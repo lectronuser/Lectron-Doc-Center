@@ -277,11 +277,13 @@ function lectronInitHeroGlow() {
     phase: i * 1.3,
     speed: 0.00022 + i * 0.00004,  // radians per millisecond
     width: 1.2 + (i % 3) * 0.6,
+    accent: i === 2,               // one red trail for contrast
   }));
 
   let width = 0;
   let height = 0;
   let color = "143, 211, 255";
+  let red = "255, 92, 92";
   let additive = true;
   let running = false;
   let frame = 0;
@@ -289,6 +291,7 @@ function lectronInitHeroGlow() {
   function readTheme() {
     const dark = document.body.getAttribute("data-md-color-scheme") !== "default";
     color = dark ? "143, 211, 255" : "0, 143, 198";
+    red = dark ? "255, 92, 92" : "220, 38, 38";
     additive = dark;  // "lighter" blending only glows on a dark background
   }
 
@@ -319,6 +322,7 @@ function lectronInitHeroGlow() {
     const scale = additive ? 1 : 0.6;
 
     for (const trail of trails) {
+      const rgb = trail.accent ? red : color;
       const pts = [];
       for (let i = 0; i <= SAMPLES; i++) {
         pts.push(point(trail, time - (TAIL_MS * i) / SAMPLES));
@@ -329,7 +333,7 @@ function lectronInitHeroGlow() {
         const from = Math.floor(bkt * per);
         const to = Math.min(SAMPLES, Math.ceil((bkt + 1) * per));
         for (const [w, alpha] of [[8, 0.05], [2.5, 0.14], [1, 0.8]]) {
-          ctx.strokeStyle = `rgba(${color}, ${alpha * fade * scale})`;
+          ctx.strokeStyle = `rgba(${rgb}, ${alpha * fade * scale})`;
           ctx.lineWidth = trail.width * w * (0.4 + 0.6 * fade);
           ctx.beginPath();
           ctx.moveTo(pts[from][0], pts[from][1]);
@@ -340,8 +344,8 @@ function lectronInitHeroGlow() {
       // soft glow around the head of the trail
       const [hx, hy] = pts[0];
       const glow = ctx.createRadialGradient(hx, hy, 0, hx, hy, trail.width * 14);
-      glow.addColorStop(0, `rgba(${color}, ${0.5 * scale})`);
-      glow.addColorStop(1, `rgba(${color}, 0)`);
+      glow.addColorStop(0, `rgba(${rgb}, ${0.5 * scale})`);
+      glow.addColorStop(1, `rgba(${rgb}, 0)`);
       ctx.fillStyle = glow;
       ctx.fillRect(hx - trail.width * 14, hy - trail.width * 14, trail.width * 28, trail.width * 28);
     }
