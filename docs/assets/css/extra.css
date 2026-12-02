@@ -153,11 +153,18 @@ html {
 }
 
 @media screen and (min-width: 60em) {
-  /* Material clips the tab bar for horizontal scrolling; let panels overflow */
+  /* The theme clips the tab bar for horizontal scrolling and fades its
+     edges with a mask; both would cut off the dropdown panels hanging
+     below the tabs. On desktop all tabs fit, so neither is needed. */
   .md-tabs,
   .md-tabs__list {
     overflow: visible;
     contain: none;
+  }
+
+  .md-tabs__list {
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 
   .md-tabs__item--dropdown {
