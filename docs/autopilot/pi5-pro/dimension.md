@@ -210,7 +210,7 @@ All dimensions in mm, measured from the bottom-left board corner. Hole spacing i
 | Height incl. module cover | 30.1 mm |
 | Mounting holes | 4 × M3 |
 | Mounting hole spacing | 40.0 × 96.0 mm |
-| Weight | 147.6 g (without CM5 and Hailo) |
+| Weight | 162.4 g (with IMU-01, CM5 Lite and SD cards, without Hailo) |
 
 All dimensions in mm. Hole spacing is centre to centre. Mounting holes are on the bottom face (dashed in the top view); cover, fan and fin outlines are approximate.
 

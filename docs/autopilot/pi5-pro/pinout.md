@@ -35,51 +35,53 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 
 <div class="pin-hotspots" markdown>
 
-![Pi5 Pro Autopilot connectors, front view (1-16, 23)](../../images/autopilot/pi5-pro/connectors_front.png){ .lc-drawing }
+![Pi5 Pro Autopilot connectors, front view (1-17, 25)](../../images/autopilot/pi5-pro/pi5-pro-front.png){ .lc-drawing }
 
 <div class="pin-spots">
-<a class="pin-spot" href="#conn-01" data-conn="01" style="left:18.75%;top:54.15%" aria-label="01 TELEM1" title="01 TELEM1"></a>
-<a class="pin-spot" href="#conn-02" data-conn="02" style="left:26.75%;top:60.62%" aria-label="02 TELEM2" title="02 TELEM2"></a>
-<a class="pin-spot" href="#conn-03" data-conn="03" style="left:34.85%;top:67.30%" aria-label="03 UART/I2C" title="03 UART/I2C"></a>
-<a class="pin-spot" href="#conn-04" data-conn="04" style="left:43.10%;top:73.98%" aria-label="04 GPS2" title="04 GPS2"></a>
-<a class="pin-spot" href="#conn-05" data-conn="05" style="left:11.50%;top:56.96%" aria-label="05 I2C" title="05 I2C"></a>
-<a class="pin-spot" href="#conn-06" data-conn="06" style="left:20.50%;top:64.14%" aria-label="06 CAN" title="06 CAN"></a>
-<a class="pin-spot" href="#conn-07" data-conn="07" style="left:27.75%;top:69.97%" aria-label="07 GPS1" title="07 GPS1"></a>
-<a class="pin-spot" href="#conn-08" data-conn="08" style="left:39.50%;top:79.96%" aria-label="08 PPM/SBUS RC" title="08 PPM/SBUS RC"></a>
-<a class="pin-spot" href="#conn-09" data-conn="09" style="left:8.50%;top:62.80%" aria-label="09 SPI" title="09 SPI"></a>
-<a class="pin-spot" href="#conn-10" data-conn="10" style="left:20.10%;top:71.94%" aria-label="10 I/O PWM OUT" title="10 I/O PWM OUT"></a>
-<a class="pin-spot" href="#conn-11" data-conn="11" style="left:31.80%;top:81.79%" aria-label="11 FMU PWM OUT" title="11 FMU PWM OUT"></a>
-<a class="pin-spot" href="#conn-12" data-conn="12" style="left:23.40%;top:86.50%" aria-label="12 CM CAN" title="12 CM CAN"></a>
-<a class="pin-spot" href="#conn-13" data-conn="13" style="left:43.25%;top:91.07%" aria-label="13 CM SPI / PWM" title="13 CM SPI / PWM"></a>
-<a class="pin-spot" href="#conn-14" data-conn="14" style="left:51.85%;top:84.04%" aria-label="14 CM GPIO / UART" title="14 CM GPIO / UART"></a>
-<a class="pin-spot" href="#conn-15" data-conn="15" style="left:58.60%;top:79.11%" aria-label="15 FAN" title="15 FAN"></a>
-<a class="pin-spot" href="#conn-16" data-conn="16" style="left:60.25%;top:64.35%" aria-label="16 CM I2C" title="16 CM I2C"></a>
-<a class="pin-spot" href="#conn-23" data-conn="23" style="left:49.75%;top:69.41%" aria-label="23 CM SWITCH" title="23 CM SWITCH"></a>
+<a class="pin-spot" href="#conn-01" data-conn="01" style="left:27.85%;top:52.43%" aria-label="01 TELEM1" title="01 TELEM1"></a>
+<a class="pin-spot" href="#conn-02" data-conn="02" style="left:32.95%;top:55.21%" aria-label="02 TELEM2" title="02 TELEM2"></a>
+<a class="pin-spot" href="#conn-03" data-conn="03" style="left:38.25%;top:57.93%" aria-label="03 UART/I2C" title="03 UART/I2C"></a>
+<a class="pin-spot" href="#conn-04" data-conn="04" style="left:43.65%;top:61.04%" aria-label="04 GPS2" title="04 GPS2"></a>
+<a class="pin-spot" href="#conn-05" data-conn="05" style="left:23.50%;top:54.17%" aria-label="05 I2C2" title="05 I2C2"></a>
+<a class="pin-spot" href="#conn-06" data-conn="06" style="left:29.15%;top:56.96%" aria-label="06 CAN 1" title="06 CAN 1"></a>
+<a class="pin-spot" href="#conn-07" data-conn="07" style="left:33.65%;top:59.68%" aria-label="07 GPS1" title="07 GPS1"></a>
+<a class="pin-spot" href="#conn-08" data-conn="08" style="left:41.60%;top:64.27%" aria-label="08 PPM/SBUS RC" title="08 PPM/SBUS RC"></a>
+<a class="pin-spot" href="#conn-09" data-conn="09" style="left:20.90%;top:57.54%" aria-label="09 SPI" title="09 SPI"></a>
+<a class="pin-spot" href="#conn-10" data-conn="10" style="left:29.10%;top:61.42%" aria-label="10 I/O PWM OUT" title="10 I/O PWM OUT"></a>
+<a class="pin-spot" href="#conn-11" data-conn="11" style="left:36.55%;top:65.57%" aria-label="11 FMU PWM OUT" title="11 FMU PWM OUT"></a>
+<a class="pin-spot" href="#conn-12" data-conn="12" style="left:24.05%;top:65.95%" aria-label="12 CAN 2" title="12 CAN 2"></a>
+<a class="pin-spot" href="#conn-13" data-conn="13" style="left:31.75%;top:69.32%" aria-label="13 CM CAN" title="13 CM CAN"></a>
+<a class="pin-spot" href="#conn-14" data-conn="14" style="left:44.30%;top:71.07%" aria-label="14 CM SPI / PWM" title="14 CM SPI / PWM"></a>
+<a class="pin-spot" href="#conn-15" data-conn="15" style="left:49.25%;top:67.38%" aria-label="15 CM GPIO / UART" title="15 CM GPIO / UART"></a>
+<a class="pin-spot" href="#conn-16" data-conn="16" style="left:53.20%;top:64.79%" aria-label="16 CM FAN" title="16 CM FAN"></a>
+<a class="pin-spot" href="#conn-17" data-conn="17" style="left:55.45%;top:58.38%" aria-label="17 CM I2C" title="17 CM I2C"></a>
+<a class="pin-spot" href="#conn-25" data-conn="25" style="left:50.00%;top:59.68%" aria-label="25 CM SWITCH" title="25 CM SWITCH"></a>
 </div>
 
 </div>
 
-<figcaption>Front · connectors 1-16, 23</figcaption>
+<figcaption>Front · connectors 1-17, 25</figcaption>
 </figure>
 
 <figure markdown>
 
 <div class="pin-hotspots" markdown>
 
-![Pi5 Pro Autopilot connectors, back view (17-22)](../../images/autopilot/pi5-pro/connectors_back.png){ .lc-drawing }
+![Pi5 Pro Autopilot connectors, back view (18-24)](../../images/autopilot/pi5-pro/pi5-pro-back.png){ .lc-drawing }
 
 <div class="pin-spots">
-<a class="pin-spot" href="#conn-17" data-conn="17" style="left:54.00%;top:82.89%" aria-label="17 CM ETH" title="17 CM ETH"></a>
-<a class="pin-spot" href="#conn-18" data-conn="18" style="left:63.25%;top:74.64%" aria-label="18 PX4 ETH" title="18 PX4 ETH"></a>
-<a class="pin-spot" href="#conn-19" data-conn="19" style="left:75.65%;top:64.40%" aria-label="19 PWR I2C" title="19 PWR I2C"></a>
-<a class="pin-spot" href="#conn-20" data-conn="20" style="left:86.85%;top:52.71%" aria-label="20 FMU DEBUG" title="20 FMU DEBUG"></a>
-<a class="pin-spot" href="#conn-21" data-conn="21" style="left:94.40%;top:46.22%" aria-label="21 I/O DEBUG" title="21 I/O DEBUG"></a>
-<a class="pin-spot" href="#conn-22" data-conn="22" style="left:75.25%;top:50.04%" aria-label="22 PWR IN 3S-6S" title="22 PWR IN 3S-6S"></a>
+<a class="pin-spot" href="#conn-18" data-conn="18" style="left:52.50%;top:69.00%" aria-label="18 CM ETH" title="18 CM ETH"></a>
+<a class="pin-spot" href="#conn-19" data-conn="19" style="left:60.75%;top:65.70%" aria-label="19 PX4 ETH" title="19 PX4 ETH"></a>
+<a class="pin-spot" href="#conn-20" data-conn="20" style="left:71.80%;top:60.84%" aria-label="20 PWR I2C" title="20 PWR I2C"></a>
+<a class="pin-spot" href="#conn-21" data-conn="21" style="left:81.75%;top:55.47%" aria-label="21 FMU DEBUG" title="21 FMU DEBUG"></a>
+<a class="pin-spot" href="#conn-22" data-conn="22" style="left:88.50%;top:52.75%" aria-label="22 I/O DEBUG" title="22 I/O DEBUG"></a>
+<a class="pin-spot" href="#conn-23" data-conn="23" style="left:65.00%;top:56.50%" aria-label="23 USB TYPE-C" title="23 USB TYPE-C"></a>
+<a class="pin-spot" href="#conn-24" data-conn="24" style="left:71.80%;top:54.89%" aria-label="24 PWR IN 3S-6S" title="24 PWR IN 3S-6S"></a>
 </div>
 
 </div>
 
-<figcaption>Back · connectors 17-22</figcaption>
+<figcaption>Back · connectors 18-24</figcaption>
 </figure>
 
 </div>
@@ -89,25 +91,27 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 <a href="#conn-02" data-conn="02"><b>02</b> TELEM2</a>
 <a href="#conn-03" data-conn="03"><b>03</b> UART/I2C</a>
 <a href="#conn-04" data-conn="04"><b>04</b> GPS2</a>
-<a href="#conn-05" data-conn="05"><b>05</b> I2C</a>
-<a href="#conn-06" data-conn="06"><b>06</b> CAN</a>
+<a href="#conn-05" data-conn="05"><b>05</b> I2C2</a>
+<a href="#conn-06" data-conn="06"><b>06</b> CAN 1</a>
 <a href="#conn-07" data-conn="07"><b>07</b> GPS1</a>
 <a href="#conn-08" data-conn="08"><b>08</b> PPM/SBUS RC</a>
 <a href="#conn-09" data-conn="09"><b>09</b> SPI</a>
 <a href="#conn-10" data-conn="10"><b>10</b> I/O PWM OUT</a>
 <a href="#conn-11" data-conn="11"><b>11</b> FMU PWM OUT</a>
-<a href="#conn-12" data-conn="12"><b>12</b> CM CAN</a>
-<a href="#conn-13" data-conn="13"><b>13</b> CM SPI / PWM</a>
-<a href="#conn-14" data-conn="14"><b>14</b> CM GPIO / UART</a>
-<a href="#conn-15" data-conn="15"><b>15</b> FAN</a>
-<a href="#conn-16" data-conn="16"><b>16</b> CM I2C</a>
-<a href="#conn-17" data-conn="17"><b>17</b> CM ETH</a>
-<a href="#conn-18" data-conn="18"><b>18</b> PX4 ETH</a>
-<a href="#conn-19" data-conn="19"><b>19</b> PWR I2C</a>
-<a href="#conn-20" data-conn="20"><b>20</b> FMU DEBUG</a>
-<a href="#conn-21" data-conn="21"><b>21</b> I/O DEBUG</a>
-<a href="#conn-22" data-conn="22"><b>22</b> PWR IN 3S-6S</a>
-<a href="#conn-23" data-conn="23"><b>23</b> CM SWITCH</a>
+<a href="#conn-12" data-conn="12"><b>12</b> CAN 2</a>
+<a href="#conn-13" data-conn="13"><b>13</b> CM CAN</a>
+<a href="#conn-14" data-conn="14"><b>14</b> CM SPI / PWM</a>
+<a href="#conn-15" data-conn="15"><b>15</b> CM GPIO / UART</a>
+<a href="#conn-16" data-conn="16"><b>16</b> CM FAN</a>
+<a href="#conn-17" data-conn="17"><b>17</b> CM I2C</a>
+<a href="#conn-18" data-conn="18"><b>18</b> CM ETH</a>
+<a href="#conn-19" data-conn="19"><b>19</b> PX4 ETH</a>
+<a href="#conn-20" data-conn="20"><b>20</b> PWR I2C</a>
+<a href="#conn-21" data-conn="21"><b>21</b> FMU DEBUG</a>
+<a href="#conn-22" data-conn="22"><b>22</b> I/O DEBUG</a>
+<a href="#conn-23" data-conn="23"><b>23</b> USB TYPE-C</a>
+<a href="#conn-24" data-conn="24"><b>24</b> PWR IN 3S-6S</a>
+<a href="#conn-25" data-conn="25"><b>25</b> CM SWITCH</a>
 </nav>
 
 <div class="pin-legend"><span><i class="pin-dot pin-dot--power"></i>Power</span><span><i class="pin-dot pin-dot--gnd"></i>Ground</span><span><i class="pin-dot pin-dot--uart"></i>UART</span><span><i class="pin-dot pin-dot--i2c"></i>I2C</span><span><i class="pin-dot pin-dot--can"></i>CAN</span><span><i class="pin-dot pin-dot--spi"></i>SPI</span><span><i class="pin-dot pin-dot--pwm"></i>PWM</span><span><i class="pin-dot pin-dot--rc"></i>RC</span><span><i class="pin-dot pin-dot--gpio"></i>GPIO</span><span><i class="pin-dot pin-dot--debug"></i>Debug</span><span><i class="pin-dot pin-dot--eth"></i>Ethernet</span><span><i class="pin-dot pin-dot--one pin-dot--nc"></i>Pin 1</span></div>
@@ -199,7 +203,7 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </section>
 <section class="pin-sheet" id="conn-05" data-conn="05">
 <p class="pin-sheet__eyebrow">05 · Front view · 4 pin</p>
-<p class="pin-sheet__title">I2C</p>
+<p class="pin-sheet__title">I2C2</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>I2C2</b></div>
@@ -218,7 +222,7 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </section>
 <section class="pin-sheet" id="conn-06" data-conn="06">
 <p class="pin-sheet__eyebrow">06 · Front view · 4 pin</p>
-<p class="pin-sheet__title">CAN</p>
+<p class="pin-sheet__title">CAN 1</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>FMU CAN</b></div>
@@ -358,6 +362,25 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </section>
 <section class="pin-sheet" id="conn-12" data-conn="12">
 <p class="pin-sheet__eyebrow">12 · Front view · 4 pin</p>
+<p class="pin-sheet__title">CAN 2</p>
+<div class="pin-sheet__facts">
+<div><span>Connector</span><b>JST-GH · 4 pin</b></div>
+<div><span>Interface</span><b>FMU CAN2</b></div>
+<div><span>Location</span><b>Front view</b></div>
+</div>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--can" data-pin="2" title="2 · CAN-H"></span><span class="pin-dot pin-dot--can" data-pin="3" title="3 · CAN-L"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+<table class="pin-table">
+<thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
+<tbody>
+<tr data-pin="1"><td>1</td><td class="pin-sig">5V</td><td><span class="pin-type pin-type--power">Power</span></td><td class="pin-level">5 V</td><td>Peripheral 5V</td></tr>
+<tr data-pin="2"><td>2</td><td class="pin-sig">CAN-H</td><td><span class="pin-type pin-type--can">CAN</span></td><td class="pin-level">CAN</td><td>CAN2 high</td></tr>
+<tr data-pin="3"><td>3</td><td class="pin-sig">CAN-L</td><td><span class="pin-type pin-type--can">CAN</span></td><td class="pin-level">CAN</td><td>CAN2 low</td></tr>
+<tr data-pin="4"><td>4</td><td class="pin-sig">GND</td><td><span class="pin-type pin-type--gnd">Ground</span></td><td class="pin-level">0 V</td><td>Ground</td></tr>
+</tbody>
+</table>
+</section>
+<section class="pin-sheet" id="conn-13" data-conn="13">
+<p class="pin-sheet__eyebrow">13 · Front view · 4 pin</p>
 <p class="pin-sheet__title">CM CAN</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
@@ -375,8 +398,8 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-13" data-conn="13">
-<p class="pin-sheet__eyebrow">13 · Front view · 10 pin</p>
+<section class="pin-sheet" id="conn-14" data-conn="14">
+<p class="pin-sheet__eyebrow">14 · Front view · 10 pin</p>
 <p class="pin-sheet__title">CM SPI / PWM</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 10 pin</b></div>
@@ -400,8 +423,8 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-14" data-conn="14">
-<p class="pin-sheet__eyebrow">14 · Front view · 10 pin</p>
+<section class="pin-sheet" id="conn-15" data-conn="15">
+<p class="pin-sheet__eyebrow">15 · Front view · 10 pin</p>
 <p class="pin-sheet__title">CM GPIO / UART</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 10 pin</b></div>
@@ -425,9 +448,9 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-15" data-conn="15">
-<p class="pin-sheet__eyebrow">15 · Front view · 4 pin</p>
-<p class="pin-sheet__title">FAN</p>
+<section class="pin-sheet" id="conn-16" data-conn="16">
+<p class="pin-sheet__eyebrow">16 · Front view · 4 pin</p>
+<p class="pin-sheet__title">CM FAN</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 4 pin</b></div>
 <div><span>Interface</span><b>PWM fan</b></div>
@@ -444,8 +467,8 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-16" data-conn="16">
-<p class="pin-sheet__eyebrow">16 · Front view · 6 pin</p>
+<section class="pin-sheet" id="conn-17" data-conn="17">
+<p class="pin-sheet__eyebrow">17 · Front view · 6 pin</p>
 <p class="pin-sheet__title">CM I2C</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
@@ -465,31 +488,31 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-17" data-conn="17">
-<p class="pin-sheet__eyebrow">17 · Back view · 8 pin</p>
+<section class="pin-sheet" id="conn-18" data-conn="18">
+<p class="pin-sheet__eyebrow">18 · Back view · 8 pin</p>
 <p class="pin-sheet__title">CM ETH</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 8 pin</b></div>
-<div><span>Interface</span><b>CM5 Ethernet</b></div>
+<div><span>Interface</span><b>CM5 1 Gbps Ethernet</b></div>
 <div><span>Location</span><b>Back view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · TX-N(1)"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · TX-P(1)"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · RX-N(1)"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · RX-P(1)"></span><span class="pin-dot pin-dot--eth" data-pin="5" title="5 · TX-N(2)"></span><span class="pin-dot pin-dot--eth" data-pin="6" title="6 · TX-P(2)"></span><span class="pin-dot pin-dot--eth" data-pin="7" title="7 · RX-N(2)"></span><span class="pin-dot pin-dot--eth" data-pin="8" title="8 · RX-P(2)"></span></div>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · BI_DA+"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · BI_DA-"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · BI_DB+"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · BI_DC+"></span><span class="pin-dot pin-dot--eth" data-pin="5" title="5 · BI_DC-"></span><span class="pin-dot pin-dot--eth" data-pin="6" title="6 · BI_DB-"></span><span class="pin-dot pin-dot--eth" data-pin="7" title="7 · BI_DD+"></span><span class="pin-dot pin-dot--eth" data-pin="8" title="8 · BI_DD-"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
-<tr data-pin="1"><td>1</td><td class="pin-sig">TX-N(1)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 1 TX-</td></tr>
-<tr data-pin="2"><td>2</td><td class="pin-sig">TX-P(1)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 1 TX+</td></tr>
-<tr data-pin="3"><td>3</td><td class="pin-sig">RX-N(1)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 1 RX-</td></tr>
-<tr data-pin="4"><td>4</td><td class="pin-sig">RX-P(1)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 1 RX+</td></tr>
-<tr data-pin="5"><td>5</td><td class="pin-sig">TX-N(2)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 2 TX-</td></tr>
-<tr data-pin="6"><td>6</td><td class="pin-sig">TX-P(2)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 2 TX+</td></tr>
-<tr data-pin="7"><td>7</td><td class="pin-sig">RX-N(2)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 2 RX-</td></tr>
-<tr data-pin="8"><td>8</td><td class="pin-sig">RX-P(2)</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>Port 2 RX+</td></tr>
+<tr data-pin="1"><td>1</td><td class="pin-sig">BI_DA+</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair A +</td></tr>
+<tr data-pin="2"><td>2</td><td class="pin-sig">BI_DA-</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair A −</td></tr>
+<tr data-pin="3"><td>3</td><td class="pin-sig">BI_DB+</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair B +</td></tr>
+<tr data-pin="4"><td>4</td><td class="pin-sig">BI_DC+</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair C +</td></tr>
+<tr data-pin="5"><td>5</td><td class="pin-sig">BI_DC-</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair C −</td></tr>
+<tr data-pin="6"><td>6</td><td class="pin-sig">BI_DB-</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair B −</td></tr>
+<tr data-pin="7"><td>7</td><td class="pin-sig">BI_DD+</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair D +</td></tr>
+<tr data-pin="8"><td>8</td><td class="pin-sig">BI_DD-</td><td><span class="pin-type pin-type--eth">Ethernet</span></td><td class="pin-level">—</td><td>1000BASE-T Pair D −</td></tr>
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-18" data-conn="18">
-<p class="pin-sheet__eyebrow">18 · Back view · 4 pin</p>
+<section class="pin-sheet" id="conn-19" data-conn="19">
+<p class="pin-sheet__eyebrow">19 · Back view · 4 pin</p>
 <p class="pin-sheet__title">PX4 ETH</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
@@ -507,8 +530,8 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-19" data-conn="19">
-<p class="pin-sheet__eyebrow">19 · Back view · 4 pin</p>
+<section class="pin-sheet" id="conn-20" data-conn="20">
+<p class="pin-sheet__eyebrow">20 · Back view · 4 pin</p>
 <p class="pin-sheet__title">PWR I2C</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
@@ -526,8 +549,8 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-20" data-conn="20">
-<p class="pin-sheet__eyebrow">20 · Back view · 10 pin</p>
+<section class="pin-sheet" id="conn-21" data-conn="21">
+<p class="pin-sheet__eyebrow">21 · Back view · 10 pin</p>
 <p class="pin-sheet__title">FMU DEBUG</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 10 pin</b></div>
@@ -551,8 +574,8 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-21" data-conn="21">
-<p class="pin-sheet__eyebrow">21 · Back view · 10 pin</p>
+<section class="pin-sheet" id="conn-22" data-conn="22">
+<p class="pin-sheet__eyebrow">22 · Back view · 10 pin</p>
 <p class="pin-sheet__title">I/O DEBUG</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 10 pin</b></div>
@@ -576,8 +599,28 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-22" data-conn="22">
-<p class="pin-sheet__eyebrow">22 · Back view · 2 pin</p>
+<section class="pin-sheet" id="conn-23" data-conn="23">
+<p class="pin-sheet__eyebrow">23 · Back view · 4 pin</p>
+<p class="pin-sheet__title">USB TYPE-C</p>
+<div class="pin-sheet__facts">
+<div><span>Connector</span><b>USB Type-C</b></div>
+<div><span>Interface</span><b>FMU USB 2.0 (OTG1) · SERIAL0</b></div>
+<div><span>Location</span><b>Back view</b></div>
+</div>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · VBUS"></span><span class="pin-dot pin-dot--gpio" data-pin="2" title="2 · D+"></span><span class="pin-dot pin-dot--gpio" data-pin="3" title="3 · D-"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+<table class="pin-table">
+<thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
+<tbody>
+<tr data-pin="1"><td>1</td><td class="pin-sig">VBUS</td><td><span class="pin-type pin-type--power">Power</span></td><td class="pin-level">5 V</td><td>5 V from the host</td></tr>
+<tr data-pin="2"><td>2</td><td class="pin-sig">D+</td><td><span class="pin-type pin-type--gpio">GPIO</span></td><td class="pin-level">USB</td><td>USB data +</td></tr>
+<tr data-pin="3"><td>3</td><td class="pin-sig">D-</td><td><span class="pin-type pin-type--gpio">GPIO</span></td><td class="pin-level">USB</td><td>USB data −</td></tr>
+<tr data-pin="4"><td>4</td><td class="pin-sig">GND</td><td><span class="pin-type pin-type--gnd">Ground</span></td><td class="pin-level">0 V</td><td>Ground</td></tr>
+</tbody>
+</table>
+<p class="pin-sheet__note">Standard USB Type-C receptacle; only the USB 2.0 signals are used. Labelled PX USB on the case.</p>
+</section>
+<section class="pin-sheet" id="conn-24" data-conn="24">
+<p class="pin-sheet__eyebrow">24 · Back view · 2 pin</p>
 <p class="pin-sheet__title">PWR IN 3S-6S</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>XT30</b></div>
@@ -593,8 +636,8 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 </tbody>
 </table>
 </section>
-<section class="pin-sheet" id="conn-23" data-conn="23">
-<p class="pin-sheet__eyebrow">23 · Front view · 8 positions</p>
+<section class="pin-sheet" id="conn-25" data-conn="25">
+<p class="pin-sheet__eyebrow">25 · Front view · 8 positions</p>
 <p class="pin-sheet__title">CM SWITCH</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>8-position DIP switch</b></div>
@@ -624,13 +667,13 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
     **08 PPM/SBUS RC** does not support DSM receivers.
 
 !!! note "Onboard Power Monitoring"
-    The board includes an onboard voltage-sensing module (**INA238**). To also measure current draw or monitor an external battery, connect a compatible I2C power module to **19 PWR I2C**.
+    The board includes an onboard voltage-sensing module (**INA238**). To also measure current draw or monitor an external battery, connect a compatible I2C power module to **20 PWR I2C**.
 
 !!! note "CM Switch State"
-    When the **23 CM SWITCH** levers are toggled toward the **"CM SWITCH"** text, they are in the **PASSIVE/DEFAULT** state. Wifi Disable, Bluetooth Disable and EEProm WP are active low; Rpi Boot disables eMMC boot.
+    When the **25 CM SWITCH** levers are toggled toward the **"CM SWITCH"** text, they are in the **PASSIVE/DEFAULT** state. Wifi Disable, Bluetooth Disable and EEProm WP are active low; Rpi Boot disables eMMC boot.
 
 !!! danger "Power Input"
-    Observe correct polarity on **22 PWR IN**. Input voltage must stay within **+9V to +26V**; reverse polarity or over-voltage may permanently damage the board. Power the board exclusively through the **XT30 cable supplied by Lectron**: it compensates for voltage ripples caused by the motors, and a third-party or incorrectly wired cable may damage the onboard regulator stage.
+    Observe correct polarity on **24 PWR IN**. Input voltage must stay within **+9V to +26V**; reverse polarity or over-voltage may permanently damage the board. Power the board exclusively through the **XT30 cable supplied by Lectron**: it compensates for voltage ripples caused by the motors, and a third-party or incorrectly wired cable may damage the onboard regulator stage.
 
 ## **Other Interfaces**
 
@@ -638,7 +681,6 @@ Unnumbered ports, labelled directly on the case.
 
 | Interface | Connector | Notes |
 | :-------- | :-------- | :---- |
-| PX USB | USB 2.0 Type-C | FMU firmware flashing and MAVLink over USB |
 | CM USB0 / CM USB1 | USB 3.0 Type-C | CM5 host ports |
 | CM USB2 | USB 2.0 Micro | CM5 USB 2.0 port |
 | HDMI | Micro HDMI | CM5 video output |

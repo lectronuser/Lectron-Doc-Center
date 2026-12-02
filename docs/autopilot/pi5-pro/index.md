@@ -44,14 +44,16 @@ Bringing both onto one integrated board simplifies system integration, reduces c
 | FMU Status LEDs          | 3x LEDs (Red, Green, Blue) |
 | IO Status LEDs          | 3x LEDs (Blue, Amber, Green) |
 | Cooling              | No active cooling |
+| Operating Temperature | -40 °C to +70 °C |
+| Weight               | 162.4 g (with IMU-01, CM5 Lite and SD cards, without Hailo) |
 | TELEM                | TELEM1 (UART7) |
 |                      | TELEM2 (UART5) |
 | GPS                  | Full 10-pin JST-GH (UART1, I2C1, 5V Out) |
 |                      | Basic 6-pin JST-GH (UART8, I2C2, 5V Out) |
 | USB                  | USB Type-C 5V |
 | SD Card              | MicroSD SDMMC interface |
-| CAN                  | 1 |
-| I2C                  | I2C2 / I2C3 |
+| CAN                  | 2 |
+| I2C                  | I2C1 (GPS1) / I2C2 (GPS2, I2C, PWR I2C) / I2C3 (UART/I2C) |
 | UART                 |  UART4 |
 | External SPI         | 11-pin JST-GH (SPI6, 2x CS, 2x DRDY, RESET) |
 | RC / SBUS            | PPM, S.BUS (5-pin JST-GH) |
@@ -59,7 +61,7 @@ Bringing both onto one integrated board simplifies system integration, reduces c
 | Ethernet             | 4-pin JST-GH (LAN8742AI PHY) |
 | FMU/IO Debug Interface | SWD (10-pin JST-SH)  |
 | CM5 Link          | UART or Ethernet |
-| FMU Onboard Sensors  | IMU: ICM-42670-P (SPI), Barometer: BMP390 (I2C), FRAM: FM25V02A, EEPROM: AT24C02D |
-| Sensor Board         | IMU1: BMI270 (SPI), IMU2: ICM-42670-P (SPI), Barometer: BMP390 (I2C), Magnetometer: BMM350 (I2C), EEPROM: 24LC64T |
+| FMU Onboard Sensors  | IMU: ICM-42688-P (SPI1), Barometer: MS5611 (I2C2), FRAM: FM25V02A (SPI5), EEPROM: AT24C02D (I2C3), Power monitor: INA238 (I2C1) |
+| Sensor Board (Lectron IMU-01) | IMU1: ICM-45686 (SPI2), IMU2: BMI088 (SPI3), Barometer: BMP581 (I2C4), Magnetometer: BMM350 (I2C4), EEPROM: 24LC64T, 1 W heater |
 
 ![CM5 Custom Board](../../images/autopilot/pi5-pro/board_2.png)

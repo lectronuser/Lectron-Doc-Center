@@ -68,10 +68,10 @@
   <text class="bd-title" x="104.0" y="655.5" text-anchor="middle">ETHERNET</text>
   <text class="bd-sub" x="104.0" y="670.5" text-anchor="middle">100 Mbps · 4 Pin · JST-GH</text>
   <rect class="bd-box bd-box--chip" x="868" y="150" width="176" height="44" rx="8"/>
-  <text class="bd-title" x="956.0" y="169.5" text-anchor="middle">ICM-42670</text>
+  <text class="bd-title" x="956.0" y="169.5" text-anchor="middle">ICM-42688-P</text>
   <text class="bd-sub" x="956.0" y="184.5" text-anchor="middle">SPI · onboard</text>
   <rect class="bd-box bd-box--chip" x="868" y="204" width="176" height="44" rx="8"/>
-  <text class="bd-title" x="956.0" y="223.5" text-anchor="middle">BMP390</text>
+  <text class="bd-title" x="956.0" y="223.5" text-anchor="middle">MS5611</text>
   <text class="bd-sub" x="956.0" y="238.5" text-anchor="middle">I2C · onboard</text>
   <rect class="bd-box bd-box--chip" x="868" y="258" width="176" height="44" rx="8"/>
   <text class="bd-title" x="956.0" y="277.5" text-anchor="middle">SE050</text>
@@ -146,13 +146,13 @@
   <text class="bd-tag" x="882" y="510">EXTERNAL IMU</text>
   <text class="bd-title bd-title--hub" x="882" y="530">SENSOR BOARD</text>
   <rect class="bd-chip" x="880" y="546" width="152" height="20" rx="5"/>
-  <text class="bd-chip-text" x="888" y="560">BMI270</text>
+  <text class="bd-chip-text" x="888" y="560">ICM-45686</text>
   <text class="bd-chip-bus" x="1024" y="560" text-anchor="end">SPI</text>
   <rect class="bd-chip" x="880" y="572" width="152" height="20" rx="5"/>
-  <text class="bd-chip-text" x="888" y="586">ICM-42670</text>
+  <text class="bd-chip-text" x="888" y="586">BMI088</text>
   <text class="bd-chip-bus" x="1024" y="586" text-anchor="end">SPI</text>
   <rect class="bd-chip" x="880" y="598" width="152" height="20" rx="5"/>
-  <text class="bd-chip-text" x="888" y="612">BMP390</text>
+  <text class="bd-chip-text" x="888" y="612">BMP581</text>
   <text class="bd-chip-bus" x="1024" y="612" text-anchor="end">I2C</text>
   <rect class="bd-chip" x="880" y="624" width="152" height="20" rx="5"/>
   <text class="bd-chip-text" x="888" y="638">BMM350</text>
