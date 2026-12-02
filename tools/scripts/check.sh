@@ -20,8 +20,14 @@ run() {
   fi
 }
 
-# Tracked files matching the given pathspecs, NUL-separated.
-tracked() { git ls-files -z -- "$@"; }
+# Tracked files matching the given pathspecs, NUL-separated. Files deleted in
+# the working tree but not yet committed are skipped.
+tracked() {
+  local file
+  while IFS= read -r -d '' file; do
+    [[ -e "$file" ]] && printf '%s\0' "$file"
+  done < <(git ls-files -z -- "$@")
+}
 
 whitespace() {
   local rc=0 file
