@@ -22,10 +22,10 @@ Lectron Pi5 Autopilot is a lightweight, cost-optimized member of the Lectron Pi5
 | **Storage** | CM5 eMMC & microSD<br>FMU microSD & FRAM |
 | **Software Support** | PX4<br>ArduPilot |
 | **PWM Outputs** | 9 × FMU |
-| **Ports** | CM5 GPIO Ports<br>RC IN(SBUS)<br>GPS1, GPS2<br>2 × Telem<br>2 × I2C |
-| **Operating Temperature** | -25°C to +85°C |
+| **Ports** | RC IN<br>GPS1, GPS2<br>2 × Telem<br>UART4 & I2C3, I2C2<br>M.2 Key-M<br>2 × CSI, 2 × Ethernet (CM5) |
+| **Operating Temperature** | -20°C to +80°C |
 | **USB** | FMU Type-C USB2.0 |
 | **CAN** | 1 × FMU |
-| **Dimensions** | 59.97 × 57.97 × 10.82 mm |
-| **Weight** | 20 g (without CM5 and Hailo) |
+| **Dimensions** | 59.97 × 57.97 × 10.95 mm |
+| **Weight** | 38 g |
 | **Ethernet** | CM5 2 × 100 Mbps (no FMU Ethernet) |

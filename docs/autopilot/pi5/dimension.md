@@ -119,7 +119,7 @@
 <path class="dim-line" d="M68.0 117.1V24.0"/>
 <path class="dim-arrow" d="M68.0 117.1L65.4 110.1L70.6 110.1Z"/>
 <path class="dim-arrow" d="M68.0 24.0L70.6 31.0L65.4 31.0Z"/>
-<text class="dim-label" x="63.0" y="70.5" text-anchor="middle" transform="rotate(-90 63.0 70.5)">10.82</text>
+<text class="dim-label" x="63.0" y="70.5" text-anchor="middle" transform="rotate(-90 63.0 70.5)">10.95</text>
 <text class="dim-note" x="369.9" y="163.1" text-anchor="middle">SIDE VIEW · mm</text>
 </svg>
 
@@ -132,13 +132,13 @@
 | | |
 | --- | --- |
 | Board size | 59.97 × 57.97 mm |
-| Overall height | 10.82 mm |
+| Overall height | 10.95 mm |
 | Mounting holes | 4 × Ø2.7 mm |
 | Mounting hole spacing | 54.40 × 52.50 mm |
 | M.2 standoff holes | 12.00 mm apart · 30.17 mm from the M.2 slot |
 | USB-C centre | 10.93 mm from the right edge |
 | POWER IN (XT30) centre | 15.24 mm from the right edge |
-| Weight | 20 g (without CM5 and Hailo) |
+| Weight | 38 g |
 
 All dimensions in mm. Hole spacing is centre to centre. Component outlines are approximate and shown for orientation.
 
