@@ -125,7 +125,7 @@ All dimensions in mm. Hole spacing is centre to centre. Component outlines are a
 | Overall height | 27.85 mm |
 | Carrier board height | 12.85 mm |
 | FMU module | 38.5 × 31.5 mm |
-| Weight | To be confirmed |
+| Weight | 110 g |
 | Operating temperature | -40 °C to +70 °C |
 
 All dimensions in mm.

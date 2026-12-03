@@ -77,18 +77,17 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 <a href="#conn-19" data-conn="19"><b>19</b> PWM OUTPUTS</a>
 </nav>
 
-<div class="pin-legend"><span><i class="pin-dot pin-dot--power"></i>Power</span><span><i class="pin-dot pin-dot--gnd"></i>Ground</span><span><i class="pin-dot pin-dot--uart"></i>UART</span><span><i class="pin-dot pin-dot--i2c"></i>I2C</span><span><i class="pin-dot pin-dot--can"></i>CAN</span><span><i class="pin-dot pin-dot--pwm"></i>PWM</span><span><i class="pin-dot pin-dot--rc"></i>RC</span><span><i class="pin-dot pin-dot--gpio"></i>GPIO</span><span><i class="pin-dot pin-dot--spi"></i>SPI</span><span><i class="pin-dot pin-dot--debug"></i>Debug</span><span><i class="pin-dot pin-dot--eth"></i>Ethernet</span><span><i class="pin-dot pin-dot--adc"></i>Analog</span><span><i class="pin-dot pin-dot--one pin-dot--nc"></i>Pin 1</span></div>
-
 <div class="pin-sheets">
 <section class="pin-sheet" id="conn-01" data-conn="01">
 <p class="pin-sheet__eyebrow">01 · Front view · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">TELEM1</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>UART7 · SERIAL1</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -103,13 +102,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-02" data-conn="02">
 <p class="pin-sheet__eyebrow">02 · Front view · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">TELEM2</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>UART5 · SERIAL2</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -124,13 +124,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-03" data-conn="03">
 <p class="pin-sheet__eyebrow">03 · Front view · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">CAN1</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--can" data-pin="2" title="2 · CAN-H"></span><span class="pin-dot pin-dot--can" data-pin="3" title="3 · CAN-L"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>CAN1</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--can" data-pin="2" title="2 · CAN-H"></span><span class="pin-dot pin-dot--can" data-pin="3" title="3 · CAN-L"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -143,13 +144,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-04" data-conn="04">
 <p class="pin-sheet__eyebrow">04 · Front view · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">CAN2</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--can" data-pin="2" title="2 · CAN-H"></span><span class="pin-dot pin-dot--can" data-pin="3" title="3 · CAN-L"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>CAN2</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--can" data-pin="2" title="2 · CAN-H"></span><span class="pin-dot pin-dot--can" data-pin="3" title="3 · CAN-L"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -162,13 +164,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-05" data-conn="05">
 <p class="pin-sheet__eyebrow">05 · Front view · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">TELEM3</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>USART2 · SERIAL5</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -183,13 +186,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-06" data-conn="06">
 <p class="pin-sheet__eyebrow">06 · Front view · 10 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">GPS1</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gpio" data-pin="6" title="6 · SAFETY SW IN"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · SAFETY LED"></span><span class="pin-dot pin-dot--power" data-pin="8" title="8 · 3V3"></span><span class="pin-dot pin-dot--gpio" data-pin="9" title="9 · BUZZER(-)"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 10 pin</b></div>
 <div><span>Interface</span><b>USART1 · I2C1 · SERIAL3</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gpio" data-pin="6" title="6 · SAFETY SW IN"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · SAFETY LED"></span><span class="pin-dot pin-dot--power" data-pin="8" title="8 · 3V3"></span><span class="pin-dot pin-dot--gpio" data-pin="9" title="9 · BUZZER(-)"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -208,13 +212,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-07" data-conn="07">
 <p class="pin-sheet__eyebrow">07 · Front view · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">GPS2</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>UART8 · I2C2 · SERIAL4</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -229,13 +234,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-08" data-conn="08">
 <p class="pin-sheet__eyebrow">08 · Front view · 10 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">FMU DEBUG</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · FMU 3V3"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX(3)"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX(3)"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--nc" data-pin="6" title="6 · NC"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · NFC GPIO"></span><span class="pin-dot pin-dot--gpio" data-pin="8" title="8 · PH11"></span><span class="pin-dot pin-dot--debug" data-pin="9" title="9 · FMU NRST"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 10 pin</b></div>
 <div><span>Interface</span><b>USART3 · SWD · SERIAL7</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · FMU 3V3"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX(3)"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX(3)"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--nc" data-pin="6" title="6 · NC"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · NFC GPIO"></span><span class="pin-dot pin-dot--gpio" data-pin="8" title="8 · PH11"></span><span class="pin-dot pin-dot--debug" data-pin="9" title="9 · FMU NRST"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -254,13 +260,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-09" data-conn="09">
 <p class="pin-sheet__eyebrow">09 · Front view · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">USB</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--gpio" data-pin="2" title="2 · USB+"></span><span class="pin-dot pin-dot--gpio" data-pin="3" title="3 · USB-"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>USB 2.0 (OTG1)</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--gpio" data-pin="2" title="2 · USB+"></span><span class="pin-dot pin-dot--gpio" data-pin="3" title="3 · USB-"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -274,13 +281,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-10" data-conn="10">
 <p class="pin-sheet__eyebrow">10 · Front view · 10 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">IO DEBUG</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · IO 3V3"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · IO TX(1)"></span><span class="pin-dot pin-dot--nc" data-pin="3" title="3 · NC"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--debug" data-pin="6" title="6 · IO_SWO"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · GPIO1"></span><span class="pin-dot pin-dot--gpio" data-pin="8" title="8 · GPIO2"></span><span class="pin-dot pin-dot--debug" data-pin="9" title="9 · IO NRST"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 10 pin</b></div>
 <div><span>Interface</span><b>IOMCU SWD</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · IO 3V3"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · IO TX(1)"></span><span class="pin-dot pin-dot--nc" data-pin="3" title="3 · NC"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--debug" data-pin="6" title="6 · IO_SWO"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · GPIO1"></span><span class="pin-dot pin-dot--gpio" data-pin="8" title="8 · GPIO2"></span><span class="pin-dot pin-dot--debug" data-pin="9" title="9 · IO NRST"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -299,13 +307,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-11" data-conn="11">
 <p class="pin-sheet__eyebrow">11 · Front view · 11 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">SPI6</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--spi" data-pin="2" title="2 · SCK"></span><span class="pin-dot pin-dot--spi" data-pin="3" title="3 · MISO"></span><span class="pin-dot pin-dot--spi" data-pin="4" title="4 · MOSI"></span><span class="pin-dot pin-dot--spi" data-pin="5" title="5 · NCS-1"></span><span class="pin-dot pin-dot--spi" data-pin="6" title="6 · NCS-2"></span><span class="pin-dot pin-dot--spi" data-pin="7" title="7 · SPI SYNC"></span><span class="pin-dot pin-dot--spi" data-pin="8" title="8 · DRDY-1"></span><span class="pin-dot pin-dot--spi" data-pin="9" title="9 · DRDY-2"></span><span class="pin-dot pin-dot--spi" data-pin="10" title="10 · SPI NRST"></span><span class="pin-dot pin-dot--gnd" data-pin="11" title="11 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 11 pin</b></div>
 <div><span>Interface</span><b>SPI6 (external0, external1)</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--spi" data-pin="2" title="2 · SCK"></span><span class="pin-dot pin-dot--spi" data-pin="3" title="3 · MISO"></span><span class="pin-dot pin-dot--spi" data-pin="4" title="4 · MOSI"></span><span class="pin-dot pin-dot--spi" data-pin="5" title="5 · NCS-1"></span><span class="pin-dot pin-dot--spi" data-pin="6" title="6 · NCS-2"></span><span class="pin-dot pin-dot--spi" data-pin="7" title="7 · SPI SYNC"></span><span class="pin-dot pin-dot--spi" data-pin="8" title="8 · DRDY-1"></span><span class="pin-dot pin-dot--spi" data-pin="9" title="9 · DRDY-2"></span><span class="pin-dot pin-dot--spi" data-pin="10" title="10 · SPI NRST"></span><span class="pin-dot pin-dot--gnd" data-pin="11" title="11 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -325,13 +334,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-12" data-conn="12">
 <p class="pin-sheet__eyebrow">12 · Front view · 7 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">UART4</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · TX (4)"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · RX (4)"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL (3)"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA (3)"></span><span class="pin-dot pin-dot--gpio" data-pin="6" title="6 · NFC_GPIO"></span><span class="pin-dot pin-dot--gnd" data-pin="7" title="7 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 7 pin</b></div>
 <div><span>Interface</span><b>UART4 · I2C3 · SERIAL6</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · TX (4)"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · RX (4)"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL (3)"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA (3)"></span><span class="pin-dot pin-dot--gpio" data-pin="6" title="6 · NFC_GPIO"></span><span class="pin-dot pin-dot--gnd" data-pin="7" title="7 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -347,13 +357,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-13" data-conn="13">
 <p class="pin-sheet__eyebrow">13 · Front view · 5 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">DSM/SBUS RC</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--rc" data-pin="2" title="2 · RC IN"></span><span class="pin-dot pin-dot--rc" data-pin="3" title="3 · RC OUT"></span><span class="pin-dot pin-dot--power" data-pin="4" title="4 · 3V3"></span><span class="pin-dot pin-dot--gnd" data-pin="5" title="5 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 5 pin</b></div>
 <div><span>Interface</span><b>IOMCU RC</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--rc" data-pin="2" title="2 · RC IN"></span><span class="pin-dot pin-dot--rc" data-pin="3" title="3 · RC OUT"></span><span class="pin-dot pin-dot--power" data-pin="4" title="4 · 3V3"></span><span class="pin-dot pin-dot--gnd" data-pin="5" title="5 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -367,13 +378,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-14" data-conn="14">
 <p class="pin-sheet__eyebrow">14 · Front view · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">I2C3</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="2" title="2 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>I2C3</b></div>
-<div><span>Location</span><b>Front view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="2" title="2 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -386,13 +398,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-15" data-conn="15">
 <p class="pin-sheet__eyebrow">15 · Rear view · 8 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">AD&amp;IO</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--gpio" data-pin="2" title="2 · FMU_CAP1"></span><span class="pin-dot pin-dot--gpio" data-pin="3" title="3 · FMU_BOOTLOADER"></span><span class="pin-dot pin-dot--gpio" data-pin="4" title="4 · FMU_RST_REQ"></span><span class="pin-dot pin-dot--gpio" data-pin="5" title="5 · NARMED"></span><span class="pin-dot pin-dot--adc" data-pin="6" title="6 · ADC1_3V3"></span><span class="pin-dot pin-dot--adc" data-pin="7" title="7 · ADC1_6V6"></span><span class="pin-dot pin-dot--gnd" data-pin="8" title="8 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 8 pin</b></div>
 <div><span>Interface</span><b>ADC · FMU_CAP1 · nARMED</b></div>
-<div><span>Location</span><b>Rear view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--gpio" data-pin="2" title="2 · FMU_CAP1"></span><span class="pin-dot pin-dot--gpio" data-pin="3" title="3 · FMU_BOOTLOADER"></span><span class="pin-dot pin-dot--gpio" data-pin="4" title="4 · FMU_RST_REQ"></span><span class="pin-dot pin-dot--gpio" data-pin="5" title="5 · NARMED"></span><span class="pin-dot pin-dot--adc" data-pin="6" title="6 · ADC1_3V3"></span><span class="pin-dot pin-dot--adc" data-pin="7" title="7 · ADC1_6V6"></span><span class="pin-dot pin-dot--gnd" data-pin="8" title="8 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -409,13 +422,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-16" data-conn="16">
 <p class="pin-sheet__eyebrow">16 · Rear view · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">ETH</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · TX_N"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · TX_P"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · RX_N"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · RX_P"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>10/100 Ethernet (LAN8742A)</b></div>
-<div><span>Location</span><b>Rear view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · TX_N"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · TX_P"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · RX_N"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · RX_P"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -428,13 +442,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-17" data-conn="17">
 <p class="pin-sheet__eyebrow">17 · Rear view · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">POWER A</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--power" data-pin="2" title="2 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SCL (1)"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SDA (1)"></span><span class="pin-dot pin-dot--gnd" data-pin="5" title="5 · GND"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>Molex CLIK-Mate · 6 pin</b></div>
 <div><span>Interface</span><b>I2C1 power module</b></div>
-<div><span>Location</span><b>Rear view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--power" data-pin="2" title="2 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SCL (1)"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SDA (1)"></span><span class="pin-dot pin-dot--gnd" data-pin="5" title="5 · GND"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -449,13 +464,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-18" data-conn="18">
 <p class="pin-sheet__eyebrow">18 · Rear view · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">POWER B</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--power" data-pin="2" title="2 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SCL (2)"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SDA (2)"></span><span class="pin-dot pin-dot--gnd" data-pin="5" title="5 · GND"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>Molex CLIK-Mate · 6 pin</b></div>
 <div><span>Interface</span><b>I2C2 power module</b></div>
-<div><span>Location</span><b>Rear view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--power" data-pin="2" title="2 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SCL (2)"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SDA (2)"></span><span class="pin-dot pin-dot--gnd" data-pin="5" title="5 · GND"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -470,13 +486,14 @@ Click a numbered connector or one of the buttons. Pin 1 is the first row of each
 </section>
 <section class="pin-sheet" id="conn-19" data-conn="19">
 <p class="pin-sheet__eyebrow">19 · Rear view · 16 outputs</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">PWM OUTPUTS</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--pwm pin-dot--one" data-pin="1" title="1 · A1"></span><span class="pin-dot pin-dot--pwm" data-pin="2" title="2 · A2"></span><span class="pin-dot pin-dot--pwm" data-pin="3" title="3 · A3"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · A4"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · A5"></span><span class="pin-dot pin-dot--pwm" data-pin="6" title="6 · A6"></span><span class="pin-dot pin-dot--pwm" data-pin="7" title="7 · A7"></span><span class="pin-dot pin-dot--pwm" data-pin="8" title="8 · A8"></span><span class="pin-dot pin-dot--pwm" data-pin="9" title="9 · M1"></span><span class="pin-dot pin-dot--pwm" data-pin="10" title="10 · M2"></span><span class="pin-dot pin-dot--pwm" data-pin="11" title="11 · M3"></span><span class="pin-dot pin-dot--pwm" data-pin="12" title="12 · M4"></span><span class="pin-dot pin-dot--pwm" data-pin="13" title="13 · M5"></span><span class="pin-dot pin-dot--pwm" data-pin="14" title="14 · M6"></span><span class="pin-dot pin-dot--pwm" data-pin="15" title="15 · M7"></span><span class="pin-dot pin-dot--pwm" data-pin="16" title="16 · M8"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>2.54 mm header · 3 × 16</b></div>
 <div><span>Interface</span><b>A1-A8 FMU · M1-M8 IOMCU</b></div>
-<div><span>Location</span><b>Rear view</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--pwm pin-dot--one" data-pin="1" title="1 · A1"></span><span class="pin-dot pin-dot--pwm" data-pin="2" title="2 · A2"></span><span class="pin-dot pin-dot--pwm" data-pin="3" title="3 · A3"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · A4"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · A5"></span><span class="pin-dot pin-dot--pwm" data-pin="6" title="6 · A6"></span><span class="pin-dot pin-dot--pwm" data-pin="7" title="7 · A7"></span><span class="pin-dot pin-dot--pwm" data-pin="8" title="8 · A8"></span><span class="pin-dot pin-dot--pwm" data-pin="9" title="9 · M1"></span><span class="pin-dot pin-dot--pwm" data-pin="10" title="10 · M2"></span><span class="pin-dot pin-dot--pwm" data-pin="11" title="11 · M3"></span><span class="pin-dot pin-dot--pwm" data-pin="12" title="12 · M4"></span><span class="pin-dot pin-dot--pwm" data-pin="13" title="13 · M5"></span><span class="pin-dot pin-dot--pwm" data-pin="14" title="14 · M6"></span><span class="pin-dot pin-dot--pwm" data-pin="15" title="15 · M7"></span><span class="pin-dot pin-dot--pwm" data-pin="16" title="16 · M8"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>

@@ -32,7 +32,7 @@ The **Lectron H7 Core** is a flight controller that follows the Pixhawk FMUv6X s
 | **Operating Temperature** | -40 °C to +70 °C |
 | **Dimensions** | 83.1 × 44.6 × 27.85 mm |
 | **Mounting** | 4 × M2, 54.0 × 26.0 mm |
-| **Weight** | To be confirmed |
+| **Weight** | 110 g |
 
 ## **UART Mapping**
 
