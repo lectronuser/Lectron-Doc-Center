@@ -5,9 +5,13 @@ This page describes every port on the **Lectron Pi5 Autopilot**: where it is, it
 Click a numbered connector on the board views or one of the buttons below. Pin 1 is drawn as a square; hover a table row to highlight that pin on the connector.
 
 !!! note "Pin 1 Identification"
-    On every connector, **Pin 1** is the first row of the table and the square in the connector strip. Use the image below to locate Pin 1 on the physical JST GH connector before wiring.
+    <div class="pin-id" markdown>
+
+    On every connector, **Pin 1** is the first row of the table and the square in the connector strip. Use the image to locate Pin 1 on the physical JST GH connector before wiring.
 
     ![JST GH Connector Pin Identification](../../images/autopilot/common/jst_gh_pin1.png){ width="420" }
+
+    </div>
 
 <div class="pin-explorer" markdown>
 
@@ -15,6 +19,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <figure>
 <svg class="bp-svg" viewBox="0 0 735 730" role="img" aria-label="Pi5 Autopilot, top side" xmlns="http://www.w3.org/2000/svg">
 <rect class="bp-pcb" x="10" y="18" width="713" height="696" rx="34"/>
+<g class="bp-m2" aria-label="M.2 standoffs: a for 2230, b for 2242">
+<rect class="bp-m2-zone" x="18" y="222" width="258" height="296"/>
+<rect class="bp-m2-zone" x="18" y="518" width="258" height="143"/>
+<circle class="bp-hole" cx="147" cy="518" r="15"/><circle class="bp-hole-in" cx="147" cy="518" r="7"/>
+<circle class="bp-hole" cx="147" cy="661" r="15"/><circle class="bp-hole-in" cx="147" cy="661" r="7"/>
+<g class="bp-m2-tag"><circle cx="147" cy="470" r="17"/><text x="147" y="477" text-anchor="middle">a</text></g>
+<g class="bp-m2-tag"><circle cx="147" cy="613" r="17"/><text x="147" y="620" text-anchor="middle">b</text></g>
+</g>
 <circle class="bp-hole" cx="56" cy="56" r="27"/><circle class="bp-hole-in" cx="56" cy="56" r="15"/>
 <circle class="bp-hole" cx="688" cy="58" r="27"/><circle class="bp-hole-in" cx="688" cy="58" r="15"/>
 <circle class="bp-hole" cx="52" cy="670" r="27"/><circle class="bp-hole-in" cx="52" cy="670" r="15"/>
@@ -32,7 +44,7 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <a class="pin-conn" href="#light-08" data-conn="08" aria-label="08 FMU DEBUG"><title>08 · FMU DEBUG</title><rect class="bp-housing" x="668" y="308" width="56" height="98" rx="5"/><rect class="bp-pin bp-pin--power" data-pin="1" x="690.4" y="390.4" width="11.2" height="11.2" rx="1"><title>08 · pin 1 · FMU 3.3V</title></rect><circle class="bp-pin bp-pin--uart" data-pin="2" cx="696.0" cy="380.4" r="5.6"><title>08 · pin 2 · TX(3)</title></circle><circle class="bp-pin bp-pin--uart" data-pin="3" cx="696.0" cy="364.8" r="5.6"><title>08 · pin 3 · RX(3)</title></circle><circle class="bp-pin bp-pin--debug" data-pin="4" cx="696.0" cy="349.2" r="5.6"><title>08 · pin 4 · SWDIO</title></circle><circle class="bp-pin bp-pin--debug" data-pin="5" cx="696.0" cy="333.6" r="5.6"><title>08 · pin 5 · SWCLK</title></circle><circle class="bp-pin bp-pin--gnd" data-pin="6" cx="696.0" cy="318.0" r="5.6"><title>08 · pin 6 · GND</title></circle><g class="bp-badge"><circle cx="642.0" cy="357.0" r="19"/><text x="642.0" y="363.0" text-anchor="middle">8</text></g></a>
 <a class="pin-conn" href="#light-10" data-conn="10" aria-label="10 TELEM2"><title>10 · TELEM2</title><rect class="bp-housing" x="668" y="428" width="56" height="124" rx="5"/><rect class="bp-pin bp-pin--power" data-pin="1" x="689.0" y="535.0" width="14.0" height="14.0" rx="1"><title>10 · pin 1 · 5V</title></rect><circle class="bp-pin bp-pin--uart" data-pin="2" cx="696.0" cy="521.2" r="7.0"><title>10 · pin 2 · TX</title></circle><circle class="bp-pin bp-pin--uart" data-pin="3" cx="696.0" cy="500.4" r="7.0"><title>10 · pin 3 · RX</title></circle><circle class="bp-pin bp-pin--uart" data-pin="4" cx="696.0" cy="479.6" r="7.0"><title>10 · pin 4 · CTS</title></circle><circle class="bp-pin bp-pin--uart" data-pin="5" cx="696.0" cy="458.8" r="7.0"><title>10 · pin 5 · RTS</title></circle><circle class="bp-pin bp-pin--gnd" data-pin="6" cx="696.0" cy="438.0" r="7.0"><title>10 · pin 6 · GND</title></circle><g class="bp-badge"><circle cx="642.0" cy="490.0" r="19"/><text x="642.0" y="496.0" text-anchor="middle">10</text></g></a>
 <a class="pin-conn" href="#light-11" data-conn="11" aria-label="11 PWM2"><title>11 · PWM2</title><rect class="bp-housing" x="392" y="474" width="128" height="50" rx="5"/><rect class="bp-pin bp-pin--pwm" data-pin="1" x="395.0" y="492.0" width="14.0" height="14.0" rx="1"><title>11 · pin 1 · FMU CH-5</title></rect><circle class="bp-pin bp-pin--pwm" data-pin="2" cx="423.6" cy="499.0" r="7.0"><title>11 · pin 2 · FMU CH-6</title></circle><circle class="bp-pin bp-pin--pwm" data-pin="3" cx="445.2" cy="499.0" r="7.0"><title>11 · pin 3 · FMU CH-7</title></circle><circle class="bp-pin bp-pin--pwm" data-pin="4" cx="466.8" cy="499.0" r="7.0"><title>11 · pin 4 · FMU CH-8</title></circle><circle class="bp-pin bp-pin--pwm" data-pin="5" cx="488.4" cy="499.0" r="7.0"><title>11 · pin 5 · FMU CH-9</title></circle><circle class="bp-pin bp-pin--gnd" data-pin="6" cx="510.0" cy="499.0" r="7.0"><title>11 · pin 6 · GND</title></circle><g class="bp-badge"><circle cx="456.0" cy="448.0" r="19"/><text x="456.0" y="454.0" text-anchor="middle">11</text></g></a>
-<a class="pin-conn" href="#light-12" data-conn="12" aria-label="12 POWER IN"><title>12 · POWER IN</title><rect class="bp-xt30" x="472" y="608" width="156" height="102" rx="10"/><rect class="bp-gold" x="508" y="560" width="16" height="62" rx="8"/><rect class="bp-gold" x="576" y="560" width="16" height="62" rx="8"/><g class="bp-badge"><circle cx="550.0" cy="635.0" r="19"/><text x="550.0" y="641.0" text-anchor="middle">12</text></g></a>
+<a class="pin-conn" href="#light-12" data-conn="12" aria-label="12 POWER IN"><title>12 · POWER IN</title><rect class="bp-xt30" x="472" y="608" width="156" height="102" rx="10"/><rect class="bp-gold" x="508" y="560" width="16" height="62" rx="8"/><rect class="bp-gold" x="576" y="560" width="16" height="62" rx="8"/><text class="bp-xt30-sign" x="516" y="694" text-anchor="middle">−</text><text class="bp-xt30-sign" x="584" y="694" text-anchor="middle">+</text><g class="bp-badge"><circle cx="550.0" cy="635.0" r="19"/><text x="550.0" y="641.0" text-anchor="middle">12</text></g></a>
 </svg>
 <figcaption>Top side · ports 1-13</figcaption>
 </figure>
@@ -82,18 +94,17 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <a href="#light-22" data-conn="22"><b>22</b> FMU SD CARD</a>
 </nav>
 
-<div class="pin-legend"><span><i class="pin-dot pin-dot--power"></i>Power</span><span><i class="pin-dot pin-dot--gnd"></i>Ground</span><span><i class="pin-dot pin-dot--uart"></i>UART</span><span><i class="pin-dot pin-dot--i2c"></i>I2C</span><span><i class="pin-dot pin-dot--can"></i>CAN</span><span><i class="pin-dot pin-dot--pwm"></i>PWM</span><span><i class="pin-dot pin-dot--rc"></i>RC</span><span><i class="pin-dot pin-dot--gpio"></i>GPIO</span><span><i class="pin-dot pin-dot--debug"></i>Debug</span><span><i class="pin-dot pin-dot--eth"></i>Ethernet</span><span><i class="pin-dot pin-dot--adc"></i>Analog</span><span><i class="pin-dot pin-dot--one pin-dot--nc"></i>Pin 1</span></div>
-
 <div class="pin-sheets">
 <section class="pin-sheet" id="light-01" data-conn="01">
 <p class="pin-sheet__eyebrow">01 · Top side · 3 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">RC IN</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--rc" data-pin="2" title="2 · RC IN"></span><span class="pin-dot pin-dot--gnd" data-pin="3" title="3 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 3 pin</b></div>
 <div><span>Interface</span><b>PPM / SBUS input</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--rc" data-pin="2" title="2 · RC IN"></span><span class="pin-dot pin-dot--gnd" data-pin="3" title="3 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -105,13 +116,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-02" data-conn="02">
 <p class="pin-sheet__eyebrow">02 · Top side · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">UART4 &amp; I2C</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>UART4 / I2C3</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -126,13 +138,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-03" data-conn="03">
 <p class="pin-sheet__eyebrow">03 · Top side · 10 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">GPS1</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gpio" data-pin="6" title="6 · SAFETY SW IN"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · SAFETY LED"></span><span class="pin-dot pin-dot--power" data-pin="8" title="8 · FC 3.3V"></span><span class="pin-dot pin-dot--gpio" data-pin="9" title="9 · BUZZER(-)"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 10 pin</b></div>
 <div><span>Interface</span><b>USART1 / I2C1</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gpio" data-pin="6" title="6 · SAFETY SW IN"></span><span class="pin-dot pin-dot--gpio" data-pin="7" title="7 · SAFETY LED"></span><span class="pin-dot pin-dot--power" data-pin="8" title="8 · FC 3.3V"></span><span class="pin-dot pin-dot--gpio" data-pin="9" title="9 · BUZZER(-)"></span><span class="pin-dot pin-dot--gnd" data-pin="10" title="10 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -155,19 +168,19 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>USB Type-C</b></div>
 <div><span>Interface</span><b>FMU USB 2.0</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
 <p class="pin-sheet__note">Standard interface; no user wiring.</p>
 </section>
 <section class="pin-sheet" id="light-05" data-conn="05">
 <p class="pin-sheet__eyebrow">05 · Top side · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">CANBUS</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--can" data-pin="2" title="2 · CAN-H"></span><span class="pin-dot pin-dot--can" data-pin="3" title="3 · CAN-L"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>FMU CAN1 (TJA1051)</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--can" data-pin="2" title="2 · CAN-H"></span><span class="pin-dot pin-dot--can" data-pin="3" title="3 · CAN-L"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -180,13 +193,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-06" data-conn="06">
 <p class="pin-sheet__eyebrow">06 · Top side · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">TELEM1</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>UART7</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -201,13 +215,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-07" data-conn="07">
 <p class="pin-sheet__eyebrow">07 · Top side · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">GPS2</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>UART8 / I2C2</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--i2c" data-pin="4" title="4 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="5" title="5 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -222,13 +237,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-08" data-conn="08">
 <p class="pin-sheet__eyebrow">08 · Top side · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">FMU DEBUG</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · FMU 3.3V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX(3)"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX(3)"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 6 pin</b></div>
 <div><span>Interface</span><b>SWD + USART3</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · FMU 3.3V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX(3)"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX(3)"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -243,13 +259,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-09" data-conn="09">
 <p class="pin-sheet__eyebrow">09 · Top side · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">I2C2</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="2" title="2 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>I2C2</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--i2c" data-pin="2" title="2 · SCL"></span><span class="pin-dot pin-dot--i2c" data-pin="3" title="3 · SDA"></span><span class="pin-dot pin-dot--gnd" data-pin="4" title="4 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -262,13 +279,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-10" data-conn="10">
 <p class="pin-sheet__eyebrow">10 · Top side · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">TELEM2</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>UART5</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--uart" data-pin="4" title="4 · CTS"></span><span class="pin-dot pin-dot--uart" data-pin="5" title="5 · RTS"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -283,13 +301,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-11" data-conn="11">
 <p class="pin-sheet__eyebrow">11 · Top side · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">PWM2</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--pwm pin-dot--one" data-pin="1" title="1 · FMU CH-5"></span><span class="pin-dot pin-dot--pwm" data-pin="2" title="2 · FMU CH-6"></span><span class="pin-dot pin-dot--pwm" data-pin="3" title="3 · FMU CH-7"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · FMU CH-8"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · FMU CH-9"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 6 pin</b></div>
 <div><span>Interface</span><b>FMU PWM CH5-CH9</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--pwm pin-dot--one" data-pin="1" title="1 · FMU CH-5"></span><span class="pin-dot pin-dot--pwm" data-pin="2" title="2 · FMU CH-6"></span><span class="pin-dot pin-dot--pwm" data-pin="3" title="3 · FMU CH-7"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · FMU CH-8"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · FMU CH-9"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -307,10 +326,20 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <p class="pin-sheet__title">POWER IN</p>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>XT30</b></div>
-<div><span>Interface</span><b>Main power · 3S-12S (9-54 V)</b></div>
-<div><span>Location</span><b>Top side</b></div>
+<div><span>Interface</span><b>Main power · 4S-8S LiPo</b></div>
 </div>
-<p class="pin-sheet__note">Standard XT30 pinout.</p>
+<figure class="pin-xt30">
+<svg viewBox="0 0 300 150" role="img" aria-label="XT30 face as mounted on the board: chamfered side negative on the left, flat side positive on the right, next to the mounting hole" xmlns="http://www.w3.org/2000/svg">
+<path class="pin-xt30__body" d="M64 25 H270 V115 H64 L30 85 V55 Z"/>
+<circle class="pin-xt30__pin pin-xt30__pin--neg" cx="100" cy="70" r="24"/>
+<circle class="pin-xt30__pin pin-xt30__pin--pos" cx="205" cy="70" r="24"/>
+<text class="pin-xt30__sign" x="100" y="80" text-anchor="middle">−</text>
+<text class="pin-xt30__sign" x="205" y="80" text-anchor="middle">+</text>
+<text class="pin-xt30__cap" x="30" y="140" text-anchor="start">CHAMFERED · −</text>
+<text class="pin-xt30__cap" x="270" y="140" text-anchor="end">FLAT · +</text>
+</svg>
+<figcaption>XT30 face as on the board: the flat side, next to the mounting hole, is <b>+ (4S-8S)</b>; the chamfered side is <b>− (GND)</b>.</figcaption>
+</figure>
 </section>
 <section class="pin-sheet" id="light-13" data-conn="13">
 <p class="pin-sheet__eyebrow">13 · Top side</p>
@@ -318,19 +347,19 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>M.2 M-Key</b></div>
 <div><span>Interface</span><b>PCIe (Hailo, SSD, DX-M1M)</b></div>
-<div><span>Location</span><b>Top side</b></div>
 </div>
-<p class="pin-sheet__note">Standard interface; no user wiring.</p>
+<p class="pin-sheet__note">Standard interface; no user wiring. Standoff <b>a</b> holds an M.2 2230 module, standoff <b>b</b> an M.2 2242 module.</p>
 </section>
 <section class="pin-sheet" id="light-14" data-conn="14">
 <p class="pin-sheet__eyebrow">14 · Bottom side · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">CM5 FAN</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--pwm" data-pin="2" title="2 · PWM"></span><span class="pin-dot pin-dot--gnd" data-pin="3" title="3 · GND"></span><span class="pin-dot pin-dot--gpio" data-pin="4" title="4 · TACHO"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 4 pin</b></div>
 <div><span>Interface</span><b>PWM fan</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · 5V"></span><span class="pin-dot pin-dot--pwm" data-pin="2" title="2 · PWM"></span><span class="pin-dot pin-dot--gnd" data-pin="3" title="3 · GND"></span><span class="pin-dot pin-dot--gpio" data-pin="4" title="4 · TACHO"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -343,17 +372,18 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-15" data-conn="15">
 <p class="pin-sheet__eyebrow">15 · Bottom side · 8 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">PWM1 (ESC)</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · VIN"></span><span class="pin-dot pin-dot--adc" data-pin="2" title="2 · ADC 3.3V"></span><span class="pin-dot pin-dot--nc" data-pin="3" title="3 · NC"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · FMU CH-1"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · FMU CH-2"></span><span class="pin-dot pin-dot--pwm" data-pin="6" title="6 · FMU CH-3"></span><span class="pin-dot pin-dot--pwm" data-pin="7" title="7 · FMU CH-4"></span><span class="pin-dot pin-dot--gnd" data-pin="8" title="8 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-SH · 8 pin</b></div>
 <div><span>Interface</span><b>FMU PWM CH1-CH4 · ESC</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · VIN"></span><span class="pin-dot pin-dot--adc" data-pin="2" title="2 · ADC 3.3V"></span><span class="pin-dot pin-dot--nc" data-pin="3" title="3 · NC"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · FMU CH-1"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · FMU CH-2"></span><span class="pin-dot pin-dot--pwm" data-pin="6" title="6 · FMU CH-3"></span><span class="pin-dot pin-dot--pwm" data-pin="7" title="7 · FMU CH-4"></span><span class="pin-dot pin-dot--gnd" data-pin="8" title="8 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
-<tr data-pin="1"><td>1</td><td class="pin-sig">VIN</td><td><span class="pin-type pin-type--power">Power</span></td><td class="pin-level">9-54 V</td><td>Battery voltage, shared with POWER IN</td></tr>
+<tr data-pin="1"><td>1</td><td class="pin-sig">VIN</td><td><span class="pin-type pin-type--power">Power</span></td><td class="pin-level">4S-8S</td><td>Battery voltage, shared with POWER IN</td></tr>
 <tr data-pin="2"><td>2</td><td class="pin-sig">ADC 3.3V</td><td><span class="pin-type pin-type--adc">Analog</span></td><td class="pin-level">3.3 V</td><td>ADC3 input, 3.3 V max (ESC current sense)</td></tr>
 <tr data-pin="3"><td>3</td><td class="pin-sig">NC</td><td><span class="pin-type pin-type--nc">NC</span></td><td class="pin-level">—</td><td>Not connected</td></tr>
 <tr data-pin="4"><td>4</td><td class="pin-sig">FMU CH-1</td><td><span class="pin-type pin-type--pwm">PWM</span></td><td class="pin-level">3.3 V</td><td>FMU PWM channel 1</td></tr>
@@ -366,13 +396,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-16" data-conn="16">
 <p class="pin-sheet__eyebrow">16 · Bottom side · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">ETH1 (CM5)</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · RX-N"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · RX-P"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · TX-N"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · TX-P"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>CM5 Ethernet · via KSZ8795</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · RX-N"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · RX-P"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · TX-N"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · TX-P"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -385,13 +416,14 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </section>
 <section class="pin-sheet" id="light-17" data-conn="17">
 <p class="pin-sheet__eyebrow">17 · Bottom side · 4 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">ETH2 (CM5)</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · RX-N"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · RX-P"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · TX-N"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · TX-P"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>JST-GH · 4 pin</b></div>
 <div><span>Interface</span><b>CM5 Ethernet · via KSZ8795</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--eth pin-dot--one" data-pin="1" title="1 · RX-N"></span><span class="pin-dot pin-dot--eth" data-pin="2" title="2 · RX-P"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · TX-N"></span><span class="pin-dot pin-dot--eth" data-pin="4" title="4 · TX-P"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -408,7 +440,6 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>22-pin FFC · 0.5 mm</b></div>
 <div><span>Interface</span><b>MIPI CSI camera / display</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
 <p class="pin-sheet__note">Standard interface; no user wiring.</p>
 </section>
@@ -418,7 +449,6 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>22-pin FFC · 0.5 mm</b></div>
 <div><span>Interface</span><b>MIPI CSI camera / display</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
 <p class="pin-sheet__note">Standard interface; no user wiring.</p>
 </section>
@@ -428,7 +458,6 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>2 × 100-pin board-to-board</b></div>
 <div><span>Interface</span><b>Raspberry Pi Compute Module 5</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
 <p class="pin-sheet__note">Standard interface; no user wiring.</p>
 </section>
@@ -438,7 +467,6 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>microSD</b></div>
 <div><span>Interface</span><b>CM5 storage (CM5 Lite)</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
 <p class="pin-sheet__note">Standard interface; no user wiring.</p>
 </section>
@@ -448,7 +476,6 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>microSD</b></div>
 <div><span>Interface</span><b>FMU logging</b></div>
-<div><span>Location</span><b>Bottom side</b></div>
 </div>
 <p class="pin-sheet__note">Standard interface; no user wiring.</p>
 </section>
@@ -457,7 +484,7 @@ Click a numbered connector on the board views or one of the buttons below. Pin 1
 </div>
 
 !!! danger "Power Input"
-    **12 POWER IN** accepts **3S-12S (9 V to 54 V)**. Observe correct polarity on the XT30 input; reverse polarity or over-voltage may permanently damage the board. **15 PWM1 (ESC)** pin 1 is the same battery rail (VIN).
+    **12 POWER IN** accepts **4S-8S LiPo**. Observe correct polarity on the XT30 input; reverse polarity or over-voltage may permanently damage the board. **15 PWM1 (ESC)** pin 1 is the same battery rail (VIN).
 
 !!! warning "Logic Levels"
     All signal pins are **3.3 V** only. Do not apply 5 V logic levels, and never source servo or motor power from the peripheral 5 V rail.

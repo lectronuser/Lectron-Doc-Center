@@ -6,7 +6,7 @@
 <svg class="bd-svg" viewBox="0 0 1060 300" role="img" aria-label="Pi5 Autopilot power block diagram" xmlns="http://www.w3.org/2000/svg">
   <rect class="bd-box bd-box--power-port" x="30" y="120" width="176" height="56" rx="8"/>
   <text class="bd-title" x="118.0" y="145.5" text-anchor="middle">POWER IN</text>
-  <text class="bd-sub" x="118.0" y="160.5" text-anchor="middle">XT30 · 3S-12S (9-54 VDC)</text>
+  <text class="bd-sub" x="118.0" y="160.5" text-anchor="middle">XT30 · 4S-8S LiPo</text>
   <rect class="bd-box bd-box--power" x="320" y="112" width="200" height="72" rx="8"/>
   <text class="bd-title" x="420.0" y="145.5" text-anchor="middle">POWER UNIT</text>
   <text class="bd-sub" x="420.0" y="160.5" text-anchor="middle">5 V system rail</text>
@@ -68,16 +68,16 @@
   <rect class="bd-box bd-box--port" x="16" y="636" width="176" height="44" rx="8"/>
   <text class="bd-title" x="104.0" y="655.5" text-anchor="middle">PWM2</text>
   <text class="bd-sub" x="104.0" y="670.5" text-anchor="middle">6 Pin · JST-GH · CH5-9</text>
-  <rect class="bd-box bd-box--chip" x="868" y="150" width="176" height="44" rx="8"/>
+  <rect class="bd-box bd-box--sensor" x="868" y="150" width="176" height="44" rx="8"/>
   <text class="bd-title" x="956.0" y="169.5" text-anchor="middle">ICM-42688-P</text>
   <text class="bd-sub" x="956.0" y="184.5" text-anchor="middle">SPI1 · onboard</text>
-  <rect class="bd-box bd-box--chip" x="868" y="204" width="176" height="44" rx="8"/>
+  <rect class="bd-box bd-box--sensor" x="868" y="204" width="176" height="44" rx="8"/>
   <text class="bd-title" x="956.0" y="223.5" text-anchor="middle">ICM-45686</text>
   <text class="bd-sub" x="956.0" y="238.5" text-anchor="middle">SPI2 · onboard</text>
-  <rect class="bd-box bd-box--chip" x="868" y="258" width="176" height="44" rx="8"/>
+  <rect class="bd-box bd-box--sensor" x="868" y="258" width="176" height="44" rx="8"/>
   <text class="bd-title" x="956.0" y="277.5" text-anchor="middle">BMP581</text>
   <text class="bd-sub" x="956.0" y="292.5" text-anchor="middle">I2C · onboard</text>
-  <rect class="bd-box bd-box--chip" x="868" y="312" width="176" height="44" rx="8"/>
+  <rect class="bd-box bd-box--sensor" x="868" y="312" width="176" height="44" rx="8"/>
   <text class="bd-title" x="956.0" y="331.5" text-anchor="middle">IST8310</text>
   <text class="bd-sub" x="956.0" y="346.5" text-anchor="middle">I2C4 · onboard</text>
   <rect class="bd-box bd-box--chip" x="868" y="366" width="176" height="44" rx="8"/>
@@ -140,13 +140,15 @@
   <path class="bd-arrow bd-arrow--data" d="M660.0 330.0L668.0 326.5L668.0 333.5Z"/>
   <rect class="bd-box bd-box--link" x="430" y="670" width="200" height="50" rx="8"/>
   <text class="bd-title" x="530.0" y="692.5" text-anchor="middle">FMU ↔ CM5</text>
-  <text class="bd-sub" x="530.0" y="707.5" text-anchor="middle">SERIAL7 (USART2) ↔ CM5 UART3</text>
+  <text class="bd-sub" x="530.0" y="707.5" text-anchor="middle">SERIAL5 (USART2) ↔ CM5 UART3</text>
   <path class="bd-wire bd-wire--data" d="M530.0 620.0 L530.0 670.0"/>
   <path class="bd-arrow bd-arrow--data" d="M530.0 670.0L526.5 662.0L533.5 662.0Z"/>
-  <path class="bd-wire bd-wire--data" d="M300 770 H324"/>
-  <text class="bd-sub" x="332" y="774">Data / signal</text>
-  <rect class="bd-box bd-box--hub" x="450" y="763" width="24" height="14" rx="3"/>
-  <text class="bd-sub" x="482" y="774">Unit</text>
+  <path class="bd-wire bd-wire--data" d="M230 770 H254"/>
+  <text class="bd-sub" x="262" y="774">Data / signal</text>
+  <rect class="bd-box bd-box--hub" x="380" y="763" width="24" height="14" rx="3"/>
+  <text class="bd-sub" x="412" y="774">Unit</text>
+  <rect class="bd-box bd-box--sensor" x="480" y="763" width="24" height="14" rx="3"/>
+  <text class="bd-sub" x="512" y="774">Sensor</text>
   <rect class="bd-box bd-box--chip" x="600" y="763" width="24" height="14" rx="3"/>
   <text class="bd-sub" x="632" y="774">Onboard IC</text>
   <rect class="bd-box bd-box--link" x="750" y="763" width="24" height="14" rx="3"/>
@@ -206,7 +208,7 @@
   <path class="bd-wire bd-wire--data" d="M848.0 310.0 L848.0 400.0"/>
   <rect class="bd-box bd-box--link" x="430" y="510" width="200" height="50" rx="8"/>
   <text class="bd-title" x="530.0" y="532.5" text-anchor="middle">CM5 ↔ FMU</text>
-  <text class="bd-sub" x="530.0" y="547.5" text-anchor="middle">UART3 ↔ FMU SERIAL7 (USART2)</text>
+  <text class="bd-sub" x="530.0" y="547.5" text-anchor="middle">UART3 ↔ FMU SERIAL5 (USART2)</text>
   <path class="bd-wire bd-wire--data" d="M530.0 450.0 L530.0 510.0"/>
   <path class="bd-arrow bd-arrow--data" d="M530.0 510.0L526.5 502.0L533.5 502.0Z"/>
   <path class="bd-wire bd-wire--data" d="M300 610 H324"/>
