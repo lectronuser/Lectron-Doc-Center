@@ -1,67 +1,99 @@
 # Lectron Pi5 Pro Autopilot
 
-![CM5 Board](../../images/autopilot/pi5-pro/board_1.png)
+![Lectron Pi5 Pro Autopilot](../../images/autopilot/pi5-pro/pi5-pro-duo.jpg)
 
 ## **Product Description**
 
-Lectron Pi5 Pro Autopilot is a Pixhawk V6X compatible autopilot that combines a real-time flight management unit with a Raspberry Pi Compute Module 5 on a single board. Deterministic flight control and high-level computing run side by side, so autonomy software and flight control logic share one platform.
+Lectron Pi5 Pro Autopilot brings a mission computer and a flight controller together in one system. A Raspberry Pi Compute Module 5 runs high-level software such as perception, planning and companion applications, while an STM32H753 flight management unit with an STM32F103 IO co-processor runs deterministic flight control on PX4 or ArduPilot. An M.2 Key-M slot adds an AI accelerator such as Hailo or DX-M1M for onboard edge AI.
 
-Bringing both onto one integrated board simplifies system integration, reduces cabling and improves overall reliability, making the platform well suited to prototyping, testing and deploying autonomous aerial systems.
+Because computing, AI acceleration and flight control share one integrated platform, integration is simpler, cabling is reduced and reliability improves. The platform is not limited to aircraft: it suits any autonomous vehicle, on land, in the air or on water, from prototyping and testing through to deployment.
 
-![CM5 Autopilot Components Overview](../../images/autopilot/pi5-pro/components_overview.png)
+| Feature | Lectron Pi5 Pro Autopilot |
+| --- | --- |
+| **Power Input** | 4S - 8S LiPo & XT30 Connector |
+| **Overcurrent Protection** | 5 A maximum |
+| **Power Monitor** | Internal voltage & external I2C current monitor |
+| **Operating Temperature** | -40°C to +70°C<br>-20°C to +70°C with CM5 installed |
+| **Dimensions** | 118.9 × 67.1 × 30.1 mm (case) |
+| **Weight** | 162.4 g (with IMU-01, CM5 Lite and SD cards, without Hailo) |
 
-## **CM5 & System Support**
+## **Mission Computer**
 
-| Feature | Description |
-|-------|---------------|
-| Power Input                 | 9V - 26V (3S-6S LiPo), XT30 Connector |
-| Overcurrent Protection      | 5A Maximum |
-| Power Monitor               | Internal Voltage & external I2C Current Monitor |
-| Supported Raspberry Modules | Compute Module 5 |
-| Camera Interface            | 2 × 22-Pin, 0.5 mm pitch CSI |
-| PCIe                        | M.2 Key-M 2230 & 2242 slot (PCIe Gen2 x1) |
-| USB                         | 2 × USB 3.0 Type-C, Micro USB 2.0 (host) |
-| Ethernet                    | 1 × 8-Pin, 1 Gbps |
-| GPIO                        | 6-Pin |
-| HDMI Output                 | Mini HDMI |
-| I2C                         | 2 -> I2C1 / I2C3 |
-| UART                        | 1 -> UART2 |
-| SPI                         | CAN      -> SPI1_CS0 |
-|                             | External -> SPI1_CS1 |
-|                             | BMI270   -> (SPI1_CS2) |
-| FMU ↔ CM5 Communication     | FMU USART2 (TELEM3) ↔ UART3 (CM5) |
-| Cooling                     | Active and Passive |
+| Feature | Lectron Pi5 Pro Autopilot |
+| --- | --- |
+| **Mission Computer** | Raspberry Pi Compute Module 5 |
+| **Storage** | eMMC & microSD |
+| **PCIe** | M.2 Key-M 2230 & 2242, PCIe Gen2 x1 (Hailo, SSD, DX-M1M) |
+| **USB** | 2 × USB 3.0 Type-C<br>Micro USB 2.0 (host) |
+| **Display Output** | Mini HDMI |
+| **Cooling** | Active and passive |
+| **FMU Link** | CM5 UART3 ↔ FMU USART2 (TELEM3) |
+| **Interface** | CM CAN<br>CM SPI / PWM<br>CM GPIO / UART<br>CM I2C<br>CM FAN<br>CM ETH (1 Gbps)<br>2 × CSI CAM |
 
-## **FMU System Support**
+## **Flight Management Unit**
 
-| Feature | Description |
-|-------|---------------|
-| Supported Firmware   | ArduPilot, PX4 |
-| Power Regulation     | 5V rail, shared 5V bus with CM5 (no separate regulation) |
-| Power Distribution   | Onboard regulated |
-| FMU Processor        | STM32H753IIK6 (32-bit Arm® Cortex®-M7, 480MHz, 2MB flash memory, 1MB RAM) |
-| IO Processor         | STM32F103 (32 Bit Arm® Cortex®-M3, 72MHz, 64KB SRAM) |
-| FMU Status LEDs          | 3x LEDs (Red, Green, Blue) |
-| IO Status LEDs          | 3x LEDs (Blue, Amber, Green) |
-| Cooling              | No active cooling |
-| Operating Temperature | -40 °C to +70 °C |
-| Weight               | 162.4 g (with IMU-01, CM5 Lite and SD cards, without Hailo) |
-| TELEM                | TELEM1 (UART7) |
-|                      | TELEM2 (UART5) |
-| GPS                  | Full 10-pin JST-GH (UART1, I2C1, 5V Out) |
-|                      | Basic 6-pin JST-GH (UART8, I2C2, 5V Out) |
-| USB                  | USB Type-C 5V |
-| SD Card              | MicroSD SDMMC interface |
-| CAN                  | 2 |
-| I2C                  | I2C1 (GPS1) / I2C2 (GPS2, I2C, PWR I2C) / I2C3 (UART/I2C) |
-| UART                 |  UART4 |
-| External SPI         | 11-pin JST-GH (SPI6, 2x CS, 2x DRDY, RESET) |
-| RC / SBUS            | PPM, S.BUS (5-pin JST-GH) |
-| PWM Outputs          | 8 Channels FMU + 8 Channels IO (10-pin JST-GH) |
-| Ethernet             | 4-pin JST-GH (LAN8742AI PHY) |
-| FMU/IO Debug Interface | SWD (10-pin JST-SH)  |
-| CM5 Link          | UART or Ethernet |
-| FMU Onboard Sensors  | IMU: ICM-42688-P (SPI1), Barometer: MS5611 (I2C2), FRAM: FM25V02A (SPI5), EEPROM: AT24C02D (I2C3), Power monitor: INA238 (I2C1) |
-| Sensor Board (Lectron IMU-01) | IMU1: ICM-45686 (SPI2), IMU2: BMI088 (SPI3), Barometer: BMP581 (I2C4), Magnetometer: BMM350 (I2C4), EEPROM: 24LC64T, 1 W heater |
+| Feature | Lectron Pi5 Pro Autopilot |
+| --- | --- |
+| **FMU Processor** | STM32H753IIK6 (Arm Cortex-M7, 480 MHz, 2 MB flash, 1 MB RAM) |
+| **IO Processor** | STM32F103 (Arm Cortex-M3, 72 MHz, 64 KB SRAM) |
+| **Software Support** | PX4<br>ArduPilot |
+| **IMU** | ICM-42688-P<br>ICM-45686 (IMU-01)<br>Bosch BMI088 (IMU-01) |
+| **Barometer** | TE MS5611<br>Bosch BMP581 (IMU-01) |
+| **Magnetometer** | Bosch BMM350 (IMU-01) |
+| **Storage** | microSD & FRAM |
+| **PWM Outputs** | 8 × FMU<br>8 × IO |
+| **USB** | Type-C USB2.0 |
+| **Interface** | PPM/SBUS RC<br>TELEM1, TELEM2<br>GPS1, GPS2<br>CAN 1, CAN 2<br>UART/I2C, I2C2, PWR I2C<br>SPI<br>PX4 ETH (100 Mbps)<br>FMU DEBUG, I/O DEBUG<br>FMU PWM OUT, I/O PWM OUT |
 
-![CM5 Custom Board](../../images/autopilot/pi5-pro/board_2.png)
+### **RC Input**
+
+The PPM/SBUS RC connector (5V / RC IN / NC / RC OUT / GND) is wired directly to the STM32F103 IO co-processor. RC IN can be used for all ArduPilot supported unidirectional receiver protocols (PPM, S.BUS, DSM, iBUS, SUMD, SRXL, ST24), and the protocol is auto-detected. FPort connected to RC IN provides RC only, without telemetry, and requires S.BUS output to be disabled (`BRD_SBUS_OUT` = 0). RC OUT provides an S.BUS servo output.
+
+### **PWM Output**
+
+| Output | Timer | DShot | Bi-Directional DShot |
+| --- | --- | --- | --- |
+| IO_CH 1 | TIM2 | No | No |
+| IO_CH 2 | TIM2 | No | No |
+| IO_CH 3 | TIM4 | No | No |
+| IO_CH 4 | TIM4 | No | No |
+| IO_CH 5 | TIM3 | No | No |
+| IO_CH 6 | TIM3 | No | No |
+| IO_CH 7 | TIM3 | No | No |
+| IO_CH 8 | TIM3 | No | No |
+| FMU_CH 1 | TIM5 | Yes | Yes |
+| FMU_CH 2 | TIM5 | Yes | Yes |
+| FMU_CH 3 | TIM5 | Yes | Yes |
+| FMU_CH 4 | TIM5 | Yes | Yes |
+| FMU_CH 5 | TIM4 | Yes | No |
+| FMU_CH 6 | TIM4 | Yes | No |
+| FMU_CH 7 | TIM12 | No | No |
+| FMU_CH 8 | TIM12 | No | No |
+
+### **Battery Monitoring**
+
+The board defaults to an onboard INA238 I2C voltage sensor on I2C1, which measures the PWR IN (4S-8S) supply. It provides voltage sensing only; it has no shunt for current sensing. There is no analog voltage or current sensing input.
+
+An external I2C-compatible power module providing both voltage and current sensing can be connected via the PWR I2C port (I2C2).
+
+### **I2C Bus Mapping**
+
+| ArduPilot Bus | I2C | Connected to | Type |
+| --- | --- | --- | --- |
+| 0 | I2C4 | BMP581, BMM350 (IMU-01 sensor board), 24LC64T EEPROM | Internal |
+| 1 | I2C1 | INA238 (onboard), GPS1 connector | External |
+| 2 | I2C2 | MS5611 (onboard), PWR I2C connector, GPS2 connector, I2C connector | External |
+| 3 | I2C3 | AT24C02D EEPROM, UART/I2C connector (shared) | External |
+
+### **UART Mapping**
+
+| Serial # | UART | Protocol | Port | Function | Notes |
+| --- | --- | --- | --- | --- | --- |
+| SERIAL0 | OTG1 | MAVLink2 | USB | OTG | USB Type-C 2.0 |
+| SERIAL1 | UART7 | MAVLink2 | TELEM1 | Telemetry port | Hardware flow control |
+| SERIAL2 | UART5 | MAVLink2 | TELEM2 | Telemetry port | Hardware flow control |
+| SERIAL3 | USART1 | GPS | GPS1 | GPS, Mag, Buzzer, Safety Switch, LED | Full GPS port |
+| SERIAL4 | UART8 | GPS | GPS2 | GPS, Mag | GPS2 |
+| SERIAL5 | USART2 | MAVLink2 | TELEM3 | Hardwired to CM5 UART3 | Hardware flow control; no external connector |
+| SERIAL6 | UART4 | None | UART/I2C | External / I2C3 shared | Shared with I2C3 |
+| SERIAL7 | USART3 | None | FMU DEBUG | FMU Debug Console | FMU (H753) debug port |
