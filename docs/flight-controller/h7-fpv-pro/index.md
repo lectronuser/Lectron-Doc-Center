@@ -9,19 +9,21 @@ The **Lectron H7 FPV Pro** is an STM32H743 FPV flight controller with an onboard
 | Feature | Value |
 | --- | --- |
 | **FMU Processor** | STM32H743 · Arm Cortex-M7, 480 MHz, 2 MB flash, 1 MB RAM |
-| **IMU** | ICM-42688-P (SPI1)<br>LSM6DSV16BX (SPI2, not yet supported by ArduPilot) |
+| **IMU** | ICM-42688-P (SPI1) |
 | **Barometer** | BMP581 (I2C2) |
-| **Magnetometer** | IST8310 (I2C1) |
+| **Magnetometer** | IST8310 (I2C4) |
 | **Storage** | microSD |
 | **OSD** | AT7456E analog OSD |
+| **Power Input** | 4S - 12S LiPo on VIN |
 | **Power** | Analog battery sensing on PWM1; 12 V on POWER and VIDEO IN, 5 V on the other connectors |
-| **UARTs** | 4 (TELEM1 with RTS/CTS, GPS, DEBUG, ESC telemetry RX) + RC input |
+| **UARTs** | 4 (TELEM1 with RTS/CTS, GPS, DEBUG, ESC telemetry RX) |
+| **RC Input** | Timer input on SBUS IN (PPM, S.BUS, DSM, iBUS, SUMD, SRXL) |
 | **PWM Outputs** | 9 (6 DShot, 4 bi-directional DShot) |
-| **I2C** | Internal only |
+| **I2C** | 1 external bus (GPS connector) |
 | **CAN** | 1 |
 | **USB** | Type-C |
 | **Firmware** | ArduPilot, PX4, INAV, Betaflight |
-| **Operating Temperature** | -20 °C to +80 °C |
+| **Operating Temperature** | -25 °C to +85 °C |
 | **Dimensions** | 35.97 × 35.97 × 8.94 mm |
 | **Mounting** | 30.5 × 30.5 mm |
 | **Weight** | 9 g |
@@ -32,14 +34,13 @@ The **Lectron H7 FPV Pro** is an STM32H743 FPV flight controller with an onboard
 | --- | --- | --- | --- | --- |
 | SERIAL0 | OTG1 | MAVLink2 | USB |  |
 | SERIAL1 | UART7 | MAVLink2 | TELEM1 | RTS/CTS |
-| SERIAL2 | UART5 | RCIN | SBUS IN | RX only |
-| SERIAL3 | USART1 | GPS | GPS |  |
-| SERIAL4 | USART3 | None | DEBUG |  |
-| SERIAL5 | USART2 | ESC Telemetry | PWM1 | RX only |
+| SERIAL2 | USART1 | GPS | GPS |  |
+| SERIAL3 | USART3 | None | DEBUG |  |
+| SERIAL4 | USART2 | ESC Telemetry | PWM1 | RX only |
 
 ## **RC Input**
 
-RC input is on **03 SBUS IN** (UART5 RX). It supports unidirectional serial protocols (S.BUS, DSM, iBUS, SUMD, SRXL); PPM is not supported. For CRSF/ELRS use a full UART such as TELEM1 and set `SERIAL2_PROTOCOL` to something other than RCIN. To use CRSF/ELRS, SRXL2 or FPort with telemetry, connect the receiver to a full UART and set `SERIALn_PROTOCOL` = `23` (RCIN). FPort needs `SERIALn_OPTIONS` = `15`, CRSF `0`, SRXL2 `4` (TX pin only). See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html).
+RC input is the RC IN pin of **03 SBUS IN**, a timer input (not a UART). It supports all unidirectional protocols: PPM, S.BUS, DSM, iBUS, SUMD and SRXL. FPort on this pin gives RC only, without telemetry; CRSF/ELRS and SRXL2 need a full UART such as TELEM1. To use CRSF/ELRS, SRXL2 or FPort with telemetry, connect the receiver to a full UART and set `SERIALn_PROTOCOL` = `23` (RCIN). FPort needs `SERIALn_OPTIONS` = `15`, CRSF `0`, SRXL2 `4` (TX pin only). See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html).
 
 ## **OSD**
 
@@ -60,7 +61,7 @@ FMU_CH1-4 are on **07 PWM1**, FMU_CH5-9 on **02 PWM2 OUT**. For bi-directional D
 
 Analog battery sensing is on the VIN and I_BAT pins of **PWM1**: `BATT_MONITOR` = 4, `BATT_VOLT_PIN` = 8, `BATT_CURR_PIN` = 4, `BATT_VOLT_MULT` = 16.4, `BATT_AMP_PERVLT` = 40.0. Adjust the values to the ESC or power module used.
 
-Both I2C buses are internal (IST8310, BMP581); the GPS connector's SCL/SDA pins are not connected. Use a DroneCAN GPS, compass or power monitor on **01 CAN**.
+The onboard IST8310 compass (I2C4) and BMP581 barometer (I2C2) are on internal buses. The SCL/SDA pins of **05 GPS** are an external I2C bus (I2C1) for a GPS/compass module; external compasses are probed there. DroneCAN GPS, compass and power monitors go on **01 CAN** (`CAN_P1_DRIVER` = 1).
 
 ## **Firmware**
 

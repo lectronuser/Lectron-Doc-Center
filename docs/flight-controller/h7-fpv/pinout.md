@@ -24,18 +24,17 @@ Signals are on 2.54 mm solder pads; DEBUG and PWM1 are connectors. The red pad o
 <a href="#conn-02" data-conn="02"><b>02</b> PWM1 (ESC)</a>
 </nav>
 
-<div class="pin-legend"><span><i class="pin-dot pin-dot--power"></i>Power</span><span><i class="pin-dot pin-dot--gnd"></i>Ground</span><span><i class="pin-dot pin-dot--uart"></i>UART</span><span><i class="pin-dot pin-dot--i2c"></i>I2C</span><span><i class="pin-dot pin-dot--can"></i>CAN</span><span><i class="pin-dot pin-dot--pwm"></i>PWM</span><span><i class="pin-dot pin-dot--rc"></i>RC</span><span><i class="pin-dot pin-dot--gpio"></i>GPIO</span><span><i class="pin-dot pin-dot--spi"></i>SPI</span><span><i class="pin-dot pin-dot--debug"></i>Debug</span><span><i class="pin-dot pin-dot--eth"></i>Ethernet</span><span><i class="pin-dot pin-dot--adc"></i>Analog</span><span><i class="pin-dot pin-dot--one pin-dot--nc"></i>Pin 1</span></div>
-
 <div class="pin-sheets">
 <section class="pin-sheet" id="conn-01" data-conn="01">
 <p class="pin-sheet__eyebrow">01 · Board · 6 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">DEBUG</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · FMU 3V3"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>6 pin</b></div>
-<div><span>Interface</span><b>USART3 · SWD · SERIAL4</b></div>
-<div><span>Location</span><b>Board</b></div>
+<div><span>Interface</span><b>USART3 · SWD · SERIAL3</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · FMU 3V3"></span><span class="pin-dot pin-dot--uart" data-pin="2" title="2 · TX"></span><span class="pin-dot pin-dot--uart" data-pin="3" title="3 · RX"></span><span class="pin-dot pin-dot--debug" data-pin="4" title="4 · SWDIO"></span><span class="pin-dot pin-dot--debug" data-pin="5" title="5 · SWCLK"></span><span class="pin-dot pin-dot--gnd" data-pin="6" title="6 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>
@@ -50,13 +49,14 @@ Signals are on 2.54 mm solder pads; DEBUG and PWM1 are connectors. The red pad o
 </section>
 <section class="pin-sheet" id="conn-02" data-conn="02">
 <p class="pin-sheet__eyebrow">02 · Board · 8 pin</p>
+<div class="pin-sheet__head">
 <p class="pin-sheet__title">PWM1 (ESC)</p>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · VIN"></span><span class="pin-dot pin-dot--adc" data-pin="2" title="2 · I_BAT"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · RX (2)"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · FMU_CH1"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · FMU_CH2"></span><span class="pin-dot pin-dot--pwm" data-pin="6" title="6 · FMU_CH3"></span><span class="pin-dot pin-dot--pwm" data-pin="7" title="7 · FMU_CH4"></span><span class="pin-dot pin-dot--gnd" data-pin="8" title="8 · GND"></span></div>
+</div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>8 pin</b></div>
-<div><span>Interface</span><b>4in1 ESC · USART2 RX · SERIAL5</b></div>
-<div><span>Location</span><b>Board</b></div>
+<div><span>Interface</span><b>4in1 ESC · USART2 RX · SERIAL4</b></div>
 </div>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--power pin-dot--one" data-pin="1" title="1 · VIN"></span><span class="pin-dot pin-dot--adc" data-pin="2" title="2 · I_BAT"></span><span class="pin-dot pin-dot--eth" data-pin="3" title="3 · RX (2)"></span><span class="pin-dot pin-dot--pwm" data-pin="4" title="4 · FMU_CH1"></span><span class="pin-dot pin-dot--pwm" data-pin="5" title="5 · FMU_CH2"></span><span class="pin-dot pin-dot--pwm" data-pin="6" title="6 · FMU_CH3"></span><span class="pin-dot pin-dot--pwm" data-pin="7" title="7 · FMU_CH4"></span><span class="pin-dot pin-dot--gnd" data-pin="8" title="8 · GND"></span></div>
 <table class="pin-table">
 <thead><tr><th>Pin</th><th>Signal</th><th>Type</th><th>Level</th><th>Description</th></tr></thead>
 <tbody>

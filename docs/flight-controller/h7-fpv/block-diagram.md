@@ -6,7 +6,7 @@
 <svg class="bd-svg" viewBox="0 0 1060 246" role="img" aria-label="H7 FPV power block diagram" xmlns="http://www.w3.org/2000/svg">
   <rect class="bd-box bd-box--power-port" x="30" y="67.0" width="176" height="44" rx="8"/>
   <text class="bd-title" x="118.0" y="86.5" text-anchor="middle">VIN</text>
-  <text class="bd-sub" x="118.0" y="101.5" text-anchor="middle">Battery · PWM1 / pad</text>
+  <text class="bd-sub" x="118.0" y="101.5" text-anchor="middle">4S - 12S · PWM1 / pad</text>
   <path class="bd-wire bd-wire--power" d="M206.0 89.0 L250.0 89.0 L250.0 116.0 L280.0 116.0"/>
   <path class="bd-arrow bd-arrow--power" d="M280.0 116.0L272.0 119.5L272.0 112.5Z"/>
   <rect class="bd-box bd-box--power-port" x="30" y="121.0" width="176" height="44" rx="8"/>
@@ -62,7 +62,7 @@
   <circle class="bd-dot bd-dot--data" cx="300.0" cy="116.0" r="3"/>
   <rect class="bd-box bd-box--port" x="16" y="148" width="176" height="44" rx="8"/>
   <text class="bd-title" x="104.0" y="167.5" text-anchor="middle">RX5</text>
-  <text class="bd-sub" x="104.0" y="182.5" text-anchor="middle">Pad · UART5 RX · RC</text>
+  <text class="bd-sub" x="104.0" y="182.5" text-anchor="middle">Pad · RC timer input</text>
   <path class="bd-wire bd-wire--data" d="M192.0 170.0 L300.0 170.0"/>
   <circle class="bd-dot bd-dot--data" cx="300.0" cy="170.0" r="3"/>
   <rect class="bd-box bd-box--port" x="16" y="202" width="176" height="44" rx="8"/>
@@ -114,26 +114,21 @@
   <path class="bd-wire bd-wire--data" d="M868.0 62.0 L760.0 62.0"/>
   <circle class="bd-dot bd-dot--data" cx="760.0" cy="62.0" r="3"/>
   <rect class="bd-box bd-box--chip" x="868" y="94" width="176" height="44" rx="8"/>
-  <text class="bd-title" x="956.0" y="113.5" text-anchor="middle">IST8310</text>
-  <text class="bd-sub" x="956.0" y="128.5" text-anchor="middle">Magnetometer · I2C1</text>
+  <text class="bd-title" x="956.0" y="113.5" text-anchor="middle">AT7456E</text>
+  <text class="bd-sub" x="956.0" y="128.5" text-anchor="middle">Analog OSD · SPI2</text>
   <path class="bd-wire bd-wire--data" d="M868.0 116.0 L760.0 116.0"/>
   <circle class="bd-dot bd-dot--data" cx="760.0" cy="116.0" r="3"/>
   <rect class="bd-box bd-box--chip" x="868" y="148" width="176" height="44" rx="8"/>
-  <text class="bd-title" x="956.0" y="167.5" text-anchor="middle">AT7456E</text>
-  <text class="bd-sub" x="956.0" y="182.5" text-anchor="middle">Analog OSD · SPI2</text>
+  <text class="bd-title" x="956.0" y="167.5" text-anchor="middle">W25Q128JV</text>
+  <text class="bd-sub" x="956.0" y="182.5" text-anchor="middle">16 MB dataflash · SPI2</text>
   <path class="bd-wire bd-wire--data" d="M868.0 170.0 L760.0 170.0"/>
   <circle class="bd-dot bd-dot--data" cx="760.0" cy="170.0" r="3"/>
   <rect class="bd-box bd-box--chip" x="868" y="202" width="176" height="44" rx="8"/>
-  <text class="bd-title" x="956.0" y="221.5" text-anchor="middle">W25Q128JV</text>
-  <text class="bd-sub" x="956.0" y="236.5" text-anchor="middle">16 MB dataflash · SPI2</text>
+  <text class="bd-title" x="956.0" y="221.5" text-anchor="middle">microSD</text>
+  <text class="bd-sub" x="956.0" y="236.5" text-anchor="middle">SDMMC · logging</text>
   <path class="bd-wire bd-wire--data" d="M868.0 224.0 L760.0 224.0"/>
   <circle class="bd-dot bd-dot--data" cx="760.0" cy="224.0" r="3"/>
-  <rect class="bd-box bd-box--chip" x="868" y="256" width="176" height="44" rx="8"/>
-  <text class="bd-title" x="956.0" y="275.5" text-anchor="middle">microSD</text>
-  <text class="bd-sub" x="956.0" y="290.5" text-anchor="middle">SDMMC · logging</text>
-  <path class="bd-wire bd-wire--data" d="M868.0 278.0 L760.0 278.0"/>
-  <circle class="bd-dot bd-dot--data" cx="760.0" cy="278.0" r="3"/>
-  <path class="bd-wire bd-wire--data" d="M760.0 62.0 L760.0 278.0"/>
+  <path class="bd-wire bd-wire--data" d="M760.0 62.0 L760.0 224.0"/>
   <path class="bd-wire bd-wire--data" d="M760.0 332.0 L660.0 332.0"/>
   <path class="bd-arrow bd-arrow--data" d="M660.0 332.0L668.0 335.5L668.0 328.5Z"/>
   <path class="bd-wire bd-wire--data" d="M300 664 H324"/>
