@@ -249,17 +249,17 @@ function lectronInitPinout(explorer) {
   explorer.classList.add("is-ready");
 }
 
-/* Home hero: glowing light trails drawn on a canvas behind the content.
-   Each trail head follows a slowly drifting Lissajous curve. The path is a
-   pure function of time, so every frame clears the canvas and redraws each
-   tail from the last TAIL_MS of that curve, fading with age. This is
-   frame-rate independent and leaves no residue. The loop pauses when the
-   hero is off screen or the tab is hidden, and is skipped entirely for
-   users who prefer reduced motion. */
+/* Home hero: bundles of thin curved streaks drawn on a canvas behind the
+   content, with short bright pulses travelling along them. Two bundles of
+   elliptical arcs sweep in from the right and cross each other; their shape
+   breathes slowly over time. Every frame is a pure function of time, so the
+   canvas is cleared and fully redrawn (no residue, frame-rate independent).
+   The loop pauses when the hero is off screen or the tab is hidden; users
+   who prefer reduced motion get one still frame. */
 function lectronInitHeroGlow() {
   const hero = document.querySelector(".section--hero");
   if (!hero || hero.querySelector(".hero__glow")) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const canvas = document.createElement("canvas");
   canvas.className = "hero__glow";
@@ -267,22 +267,30 @@ function lectronInitHeroGlow() {
   hero.prepend(canvas);
   const ctx = canvas.getContext("2d");
 
-  const TAIL_MS = 2600;   // length of a trail in time
-  const SAMPLES = 96;     // points per trail
-  const BUCKETS = 12;     // alpha steps along a trail
+  const LINES = 58;     // streaks in total, split over two bundles
+  const SAMPLES = 64;   // points per streak
+  const PULSE_SAMPLES = 18;
 
-  const trails = Array.from({ length: 6 }, (_, i) => ({
-    a: 1 + (i % 3) * 0.5,          // x frequency
-    b: 2 + (i % 2),                // y frequency
-    phase: i * 1.3,
-    speed: 0.00022 + i * 0.00004,  // radians per millisecond
-    width: 1.2 + (i % 3) * 0.6,
-    accent: i === 2,               // one red trail for contrast
+  // Deterministic pseudo-random numbers, so the layout is the same each load
+  const rand = (n) => {
+    const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+    return x - Math.floor(x);
+  };
+
+  const lines = Array.from({ length: LINES }, (_, i) => ({
+    bundle: i % 2,
+    k: Math.floor(i / 2) / (LINES / 2 - 1),   // position inside the bundle
+    red: i % 11 === 5,                        // a few red streaks for contrast
+    speed: 0.00005 + rand(i) * 0.00009,       // curve lengths per millisecond
+    phase: rand(i + 100),
+    pulse: 0.1 + rand(i + 200) * 0.18,        // pulse length along the curve
+    width: 0.5 + rand(i + 300) * 0.9,
+    bright: 0.4 + rand(i + 400) * 0.6,
   }));
 
   let width = 0;
   let height = 0;
-  let color = "143, 211, 255";
+  let blue = "143, 211, 255";
   let red = "255, 92, 92";
   let additive = true;
   let running = false;
@@ -290,65 +298,84 @@ function lectronInitHeroGlow() {
 
   function readTheme() {
     const dark = document.body.getAttribute("data-md-color-scheme") !== "default";
-    color = dark ? "143, 211, 255" : "0, 143, 198";
+    blue = dark ? "143, 211, 255" : "0, 143, 198";
     red = dark ? "255, 92, 92" : "220, 38, 38";
     additive = dark;  // "lighter" blending only glows on a dark background
   }
 
   function resize() {
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
-    width = hero.clientWidth;
-    height = hero.clientHeight;
+    width = canvas.clientWidth;
+    height = canvas.clientHeight;
     canvas.width = Math.round(width * ratio);
     canvas.height = Math.round(height * ratio);
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
   }
 
-  function point(trail, time) {
-    const t = time * trail.speed + trail.phase;
-    const drift = time * 0.00003;
-    return [
-      width * (0.68 + 0.3 * Math.sin(trail.a * t + drift)),
-      height * (0.5 + 0.42 * Math.sin(trail.b * t + trail.phase)),
-    ];
+  // Point at position s (0..1) along a streak at a given time
+  function point(line, s, time) {
+    const k = line.k;
+    const breathe = Math.sin(time * 0.00018 + k * 4 + line.bundle * 2);
+    if (line.bundle === 0) {
+      // arcs around a centre below the right edge: sweep up and to the right
+      const r = height * (0.45 + 0.8 * k) * (1 + 0.06 * Math.sin(s * 5 + k * 7 + time * 0.0003));
+      const ang = Math.PI * (0.95 + 0.62 * s) + 0.06 * breathe;
+      return [width * 0.9 + 1.7 * r * Math.cos(ang), height * 1.05 + r * Math.sin(ang)];
+    }
+    // arcs around a centre above the right edge: sweep down, crossing bundle 0
+    const r = height * (0.4 + 0.75 * k) * (1 + 0.06 * Math.sin(s * 4 + k * 6 - time * 0.00025));
+    const ang = Math.PI * (0.4 + 0.62 * s) + 0.06 * breathe;
+    return [width * 1.0 + 1.8 * r * Math.cos(ang), -height * 0.1 + r * Math.sin(ang)];
   }
 
-  function draw(time) {
-    if (!running) return;
+  function stroke(pts, rgb, alpha, lineWidth) {
+    ctx.strokeStyle = `rgba(${rgb}, ${alpha})`;
+    ctx.lineWidth = lineWidth;
+    ctx.beginPath();
+    ctx.moveTo(pts[0][0], pts[0][1]);
+    for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
+    ctx.stroke();
+  }
+
+  function render(time) {
     ctx.clearRect(0, 0, width, height);
     ctx.globalCompositeOperation = additive ? "lighter" : "source-over";
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
-    const scale = additive ? 1 : 0.6;
+    const scale = additive ? 1 : 0.75;
 
-    for (const trail of trails) {
-      const rgb = trail.accent ? red : color;
+    for (const line of lines) {
+      const rgb = line.red ? red : blue;
+
+      // the faint streak itself
       const pts = [];
-      for (let i = 0; i <= SAMPLES; i++) {
-        pts.push(point(trail, time - (TAIL_MS * i) / SAMPLES));
+      for (let i = 0; i <= SAMPLES; i++) pts.push(point(line, i / SAMPLES, time));
+      stroke(pts, rgb, 0.1 * line.bright * scale + (line.red ? 0.05 : 0), line.width);
+
+      // a bright pulse running along it, fading towards its tail
+      const head = ((time * line.speed + line.phase) % 1) * (1 + line.pulse);
+      const tail = head - line.pulse;
+      const from = Math.max(0, tail);
+      const to = Math.min(1, head);
+      if (to <= from) continue;
+      const seg = [];
+      for (let i = 0; i <= PULSE_SAMPLES; i++) {
+        seg.push(point(line, from + ((to - from) * i) / PULSE_SAMPLES, time));
       }
-      const per = SAMPLES / BUCKETS;
-      for (let bkt = BUCKETS - 1; bkt >= 0; bkt--) {
-        const fade = (1 - bkt / BUCKETS) ** 2;
-        const from = Math.floor(bkt * per);
-        const to = Math.min(SAMPLES, Math.ceil((bkt + 1) * per));
-        for (const [w, alpha] of [[8, 0.05], [2.5, 0.14], [1, 0.8]]) {
-          ctx.strokeStyle = `rgba(${rgb}, ${alpha * fade * scale})`;
-          ctx.lineWidth = trail.width * w * (0.4 + 0.6 * fade);
-          ctx.beginPath();
-          ctx.moveTo(pts[from][0], pts[from][1]);
-          for (let i = from + 1; i <= to; i++) ctx.lineTo(pts[i][0], pts[i][1]);
-          ctx.stroke();
-        }
+      const steps = 6;
+      const per = PULSE_SAMPLES / steps;
+      for (let b = 0; b < steps; b++) {
+        const part = seg.slice(Math.floor(b * per), Math.ceil((b + 1) * per) + 1);
+        const fade = ((b + 1) / steps) ** 2 * line.bright * scale;
+        stroke(part, rgb, 0.08 * fade, line.width * 6);
+        stroke(part, rgb, 0.85 * fade, line.width * 1.3);
       }
-      // soft glow around the head of the trail
-      const [hx, hy] = pts[0];
-      const glow = ctx.createRadialGradient(hx, hy, 0, hx, hy, trail.width * 14);
-      glow.addColorStop(0, `rgba(${rgb}, ${0.5 * scale})`);
-      glow.addColorStop(1, `rgba(${rgb}, 0)`);
-      ctx.fillStyle = glow;
-      ctx.fillRect(hx - trail.width * 14, hy - trail.width * 14, trail.width * 28, trail.width * 28);
     }
+  }
+
+  function draw(time) {
+    if (!running) return;
+    render(time);
     frame = requestAnimationFrame(draw);
   }
 
@@ -364,11 +391,22 @@ function lectronInitHeroGlow() {
 
   readTheme();
   resize();
-  new ResizeObserver(resize).observe(hero);
-  new MutationObserver(readTheme).observe(document.body, {
+  new ResizeObserver(() => {
+    resize();
+    if (still) render(4000);
+  }).observe(canvas);
+  new MutationObserver(() => {
+    readTheme();
+    if (still) render(4000);
+  }).observe(document.body, {
     attributes: true,
     attributeFilter: ["data-md-color-scheme"],
   });
+
+  if (still) {
+    render(4000);
+    return;
+  }
 
   let visible = true;
   new IntersectionObserver(([entry]) => {
