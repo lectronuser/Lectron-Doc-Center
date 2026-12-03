@@ -26,6 +26,10 @@ nav = [
       { "Dimension" = "autopilot/pi5/dimension.md" },
       { "Block Diagram" = "autopilot/pi5/block-diagram.md" },
       { "Pinout" = "autopilot/pi5/pinout.md" },
+      { "Initial Installation" = "autopilot/pi5/setup.md" },
+      { "Camera Setup" = "autopilot/pi5/cam1-setup.md" },
+      { "Hailo-8 Integration" = "autopilot/pi5/hailo-setup.md" },
+      { "FMU ↔ CM5 Communication" = "autopilot/pi5/fmu-cm5-comm.md" },
     ] },
     { "Pi5 Pro Autopilot" = [
       "autopilot/pi5-pro/index.md",
@@ -209,6 +213,10 @@ md_in_html = {}
 toc = {}
 pymdownx.details = {}
 pymdownx.superfences = {}
+# Pages shared by the Pi5 and Pi5 Pro live once in includes/ and are pulled
+# into both boards with --8<-- "cm5/<page>.md"
+pymdownx.snippets.base_path = ["includes"]
+pymdownx.snippets.check_paths = true
 pymdownx.inlinehilite = {}
 pymdownx.highlight.anchor_linenums = true
 pymdownx.highlight.line_spans = "__span"
