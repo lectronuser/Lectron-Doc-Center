@@ -15,6 +15,7 @@ not_in_nav = """
 /autopilot/pi5-pro/cm5-pwm.md
 /autopilot/pi5-pro/gpio.md
 /autopilot/pi5-pro/network.md
+/flight-controller/index.md
 """
 
 nav = [
@@ -52,9 +53,6 @@ nav = [
       { "Mavlink UART" = "autopilot/jetson/mavlink-uart.md" },
       { "Fan Control" = "autopilot/jetson/fan-control.md" },
     ] },
-  ] },
-  { "Flight Controller" = [
-    "flight-controller/index.md",
     { "H7 Core" = [
       "flight-controller/h7-core/index.md",
       { "Dimension" = "flight-controller/h7-core/dimension.md" },
