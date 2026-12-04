@@ -1,6 +1,6 @@
 # Lectron H7 Matrix
 
-![Lectron H7 Matrix](../../images/flight-controller/h7-matrix/h7-matrix.png)
+![Lectron H7 Matrix](../../images/flight-controller/h7-matrix/h7-matrix.webp)
 
 The **Lectron H7 Matrix** is a compact standalone flight controller for platforms that need many outputs: 14 PWM outputs, two CAN buses and 100 Mbps Ethernet on an STM32H753 processor.
 

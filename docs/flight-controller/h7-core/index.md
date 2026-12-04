@@ -1,6 +1,6 @@
 # Lectron H7 Core
 
-![Lectron H7 Core](../../images/flight-controller/h7-core/h7-core.png)
+![Lectron H7 Core](../../images/flight-controller/h7-core/h7-core.webp)
 
 The **Lectron H7 Core** is a flight controller that follows the Pixhawk FMUv6X standard: an STM32H753 FMU module plugs into a carrier board through the Pixhawk Autopilot Bus (PAB) connector.
 

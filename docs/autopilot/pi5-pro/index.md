@@ -1,6 +1,6 @@
 # Lectron Pi5 Pro Autopilot
 
-![Lectron Pi5 Pro Autopilot](../../images/autopilot/pi5-pro/pi5-pro-duo.jpg)
+![Lectron Pi5 Pro Autopilot](../../images/autopilot/pi5-pro/pi5-pro.webp)
 
 ## **Product Description**
 
