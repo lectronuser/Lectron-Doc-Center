@@ -27,15 +27,14 @@ The board is organized into two functional domains:
 
 ---
 
-## **Pin 1 Identification**
+!!! note "Pin 1 Identification"
+    <div class="pin-id" markdown>
 
-<div class="pin-id" markdown>
+    On every connector, **Pin 1** is the first row of the table and the square in the connector strip. Use the image to locate Pin 1 on the physical JST GH connector before wiring.
 
-In every pinout table below, **Pin 1** is the first row. Use the image to locate Pin 1 on the physical JST GH connector before wiring.
+    ![JST GH Connector Pin Identification](../../images/autopilot/common/jst_gh_pin1.png){ width="420" }
 
-![JST GH Connector Pin Identification](../../images/autopilot/common/jst_gh_pin1.png){ width="420" }
-
-</div>
+    </div>
 
 ---
 
