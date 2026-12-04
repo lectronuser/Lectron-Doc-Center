@@ -3,7 +3,7 @@
 SCRIPTS := tools/scripts
 
 .DEFAULT_GOAL := help
-.PHONY: help bootstrap hooks serve build check clean distclean
+.PHONY: help bootstrap hooks serve serve-lan build check clean distclean
 
 help: ## Show available targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  %-10s %s\n", $$1, $$2}'
@@ -16,6 +16,9 @@ hooks: ## Enable the git hooks in tools/hooks/ (once per clone)
 
 serve: ## Start the live-reload server on http://localhost:8000
 	@$(SCRIPTS)/serve.sh
+
+serve-lan: ## Same as serve, reachable from other computers on the network
+	@$(SCRIPTS)/serve.sh --lan
 
 build: ## Build the site into site/ (fails on broken links)
 	@$(SCRIPTS)/build.sh
