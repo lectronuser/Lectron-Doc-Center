@@ -4,8 +4,6 @@
 
 The **Lectron H7 Core** is a flight controller that follows the Pixhawk FMUv6X standard: an STM32H753 FMU module plugs into a carrier board through the Pixhawk Autopilot Bus (PAB) connector. The FMU module carries triple redundant IMUs, two barometers, a magnetometer, IMU heating, FRAM and the Ethernet PHY. An STM32F103 IO co-processor on the carrier board handles RC input and the M1-M8 PWM outputs.
 
-![H7 Core FMU module and PAB connector](../../images/flight-controller/h7-core/h7-core-module.png)
-
 ## **Specifications**
 
 | Feature | Value |
@@ -51,7 +49,7 @@ USART6 is the internal FMU ↔ IOMCU link and is not available as a serial port.
 
 ## **RC Input**
 
-**13 DSM/SBUS RC** is connected to the IO co-processor and accepts all unidirectional protocols (PPM, S.BUS, DSM). The 3V3 pin powers Spektrum DSM satellites; RC OUT is an S.BUS output enabled with `BRD_SBUS_OUT`. To use CRSF/ELRS, SRXL2 or FPort with telemetry, connect the receiver to a full UART and set `SERIALn_PROTOCOL` = `23` (RCIN). FPort needs `SERIALn_OPTIONS` = `15`, CRSF `0`, SRXL2 `4` (TX pin only). See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html).
+**18 DSM/SBUS RC** is connected to the IO co-processor and accepts all unidirectional protocols (PPM, S.BUS, DSM). The 3V3 pin powers Spektrum DSM satellites; RC OUT is an S.BUS output enabled with `BRD_SBUS_OUT`. To use CRSF/ELRS, SRXL2 or FPort with telemetry, connect the receiver to a full UART and set `SERIALn_PROTOCOL` = `23` (RCIN). FPort needs `SERIALn_OPTIONS` = `15`, CRSF `0`, SRXL2 `4` (TX pin only). See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html).
 
 ## **PWM Outputs**
 
@@ -66,10 +64,6 @@ USART6 is the internal FMU ↔ IOMCU link and is not available as a serial port.
 
 Outputs in the same timer group must use the same rate and protocol. For bi-directional DShot on A1-A4 set `SERVO_BLH_MASK` and `SERVO_BLH_BDMASK` to `3840`.
 
-## **Power and Battery Monitoring**
-
-There is no onboard voltage or current sensor. Connect I2C digital power modules to **17 POWER A** (I2C1) and **18 POWER B** (I2C2). For an INA2xx module on POWER A: `BATT_MONITOR` = 21, `BATT_I2C_BUS` = 1, `BATT_I2C_ADDR` = 0; on POWER B use `BATT2_*` with bus 2.
-
 ## **I2C Buses**
 
 | Bus | I2C | Connected to | Type |
@@ -78,15 +72,3 @@ There is no onboard voltage or current sensor. Connect I2C digital power modules
 | 1 | I2C1 | GPS1, POWER A | External |
 | 2 | I2C2 | MS5611, GPS2, POWER B | External |
 | 3 | I2C3 | I2C3, UART4, 24LC64 (carrier) | External |
-
-## **Ethernet**
-
-**16 ETH** is a 10/100 Mbps port (LAN8742A PHY). Networking is disabled by default. Set `NET_ENABLE` = 1 and reboot; DHCP is on by default (`NET_DHCP` = 0 for a static address with `NET_IPADDR0-3`, `NET_NETMASK`, `NET_GWADDR0-3`). For MAVLink over UDP: `NET_P1_TYPE` = 1, `NET_P1_PROTOCOL` = 2, `NET_P1_IP0-3` = GCS address, `NET_P1_PORT` = 14550. See [Ethernet/Networking](https://ardupilot.org/copter/docs/common-network.html).
-
-## **GPIOs and Analog Inputs**
-
-GPIO numbers: A1-A8 = 50-57, FMU_CAP1 = 58, NFC_GPIO = 60, M1-M8 = 101-108. nARMED is driven low while armed. Analog inputs on **15 AD&IO**: ADC pin 12 (up to 6.6 V) and ADC pin 13 (up to 3.3 V).
-
-## **Firmware**
-
-ArduPilot firmware is published on the [ArduPilot firmware server](https://firmware.ardupilot.org) in sub-folders labelled **Lectron-H7-Core**. The board ships with an ArduPilot compatible bootloader, so `*.apj` files can be loaded from any ArduPilot ground station. Lectron builds are also available on the [Releases](https://github.com/lectronuser/Lectron-Doc-Center/releases) page.
