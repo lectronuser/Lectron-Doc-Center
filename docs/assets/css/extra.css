@@ -117,6 +117,71 @@ html {
 
 /* ---- Header & tabs: frosted dark bar with a hairline border ---- */
 
+/* More room above and below the logo */
+.md-header__button.md-logo {
+  padding-top: .65rem;
+  padding-bottom: .65rem;
+}
+
+/* "Ask the community" button: right end of the tab row (tabs.html),
+   lined up with the tabs; on small screens, where the tabs are hidden,
+   an icon-only copy sits in the header (header.html) */
+.md-tabs .md-grid {
+  display: flex;
+  align-items: center;
+}
+
+.md-tabs .md-tabs__list {
+  flex: 1 1 auto;
+}
+
+.lc-community {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: .35rem;
+  margin-left: .8rem;
+  padding: .25rem .7rem;
+  border: 1px solid #2c3f5a;
+  border-radius: 999px;
+  color: #e6edf5;
+  font-family: var(--lc-font-mono);
+  font-size: .62rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: border-color .15s var(--lc-ease), color .15s var(--lc-ease);
+}
+
+.lc-community:hover,
+.lc-community:focus-visible {
+  border-color: var(--lc-accent);
+  color: var(--lc-accent);
+}
+
+.lc-community svg {
+  width: .8rem;
+  height: .8rem;
+  fill: currentColor;
+}
+
+.md-header__button.lc-community--header {
+  display: none;
+  margin: 0 0 0 .4rem;
+  padding: .3rem .45rem;
+}
+
+.lc-community--header span {
+  display: none;
+}
+
+@media screen and (max-width: 59.984375em) {
+  .md-header__button.lc-community--header {
+    display: inline-flex;
+  }
+}
+
+
 .md-header {
   background: #0d1623 !important;
   backdrop-filter: saturate(160%) blur(12px);

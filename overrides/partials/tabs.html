@@ -4,6 +4,7 @@
   THIRD_PARTY_NOTICES.md); each tab still links to the first
   page of its section, and hovering/focusing it opens a list of the
   section's products (the products' own pages live in the left menu).
+  The "Ask the community" button sits at the right end of the row.
 -#}
 
 {#- URL of the first leaf page below a nav item -#}
@@ -42,5 +43,11 @@
         </li>
       {%- endfor %}
     </ul>
+    {%- if config.extra.community %}
+      <a href="{{ config.extra.community.link }}" class="lc-community" title="{{ config.extra.community.title | e }}" target="_blank" rel="noopener">
+        {% include ".icons/octicons/comment-discussion-16.svg" %}
+        <span>{{ config.extra.community.name }}</span>
+      </a>
+    {%- endif %}
   </div>
 </nav>

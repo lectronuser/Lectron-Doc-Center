@@ -207,6 +207,12 @@ accent = "custom"
 toggle.icon = "material/weather-night"
 toggle.name = "Switch to dark mode"
 
+# "Ask the community" button in the header (overrides/partials/header.html)
+[project.extra.community]
+name = "Ask the community"
+title = "Ask a question on GitHub Issues"
+link = "https://github.com/lectronuser/Lectron-Doc-Center/issues"
+
 [project.markdown_extensions]
 admonition = {}
 attr_list = {}
