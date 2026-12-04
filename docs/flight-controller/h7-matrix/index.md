@@ -23,7 +23,7 @@ The **Lectron H7 Matrix** is a compact standalone flight controller for platform
 | **Ethernet** | 10/100 Mbps (LAN8742A) |
 | **USB** | Type-C |
 | **Firmware** | ArduPilot, PX4 |
-| **Operating Temperature** | -25 °C to +85 °C |
+| **Operating Temperature** | -40 °C to +80 °C |
 | **Dimensions** | 40.1 × 39.5 × 18.0 mm |
 | **Mounting** | 4 × M2, 25.78 × 33.90 mm |
 | **Weight** | 35 g |

@@ -106,7 +106,7 @@
 | Mounting holes | 4 × Ø3.5 mm |
 | Mounting hole spacing | 30.5 × 30.5 mm |
 | Weight | 9 g |
-| Operating temperature | -20 °C to +80 °C |
+| Operating temperature | -40 °C to +80 °C |
 
 All dimensions in mm. Hole spacing is centre to centre. Component outlines are approximate and shown for orientation; the full drawing below is the reference.
 

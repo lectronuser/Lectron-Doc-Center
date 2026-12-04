@@ -30,6 +30,6 @@ Lectron standalone flight controllers are built around the STM32H7 family and ru
 | **CAN** | 2 × FMU | 2 × FMU (3 connectors) | 1 × FMU | - |
 | **Ethernet** | FMU 100 Mbps | FMU 100 Mbps | - | - |
 | **USB** | Type-C & JST-GH | Type-C | Type-C | Type-C |
-| **Operating Temperature** | -40°C to +70°C | -25°C to +85°C | -25°C to +85°C | -20°C to +80°C |
+| **Operating Temperature** | -40°C to +80°C | -40°C to +80°C | -40°C to +80°C | -40°C to +80°C |
 | **Dimensions** | 83.1 × 44.6 × 27.85 mm | 40.1 × 39.5 × 18.0 mm | 35.97 × 35.97 × 8.94 mm | 35.97 × 35.97 × 7.79 mm |
 | **Weight** | 110 g | 35 g | 9 g | 9 g |

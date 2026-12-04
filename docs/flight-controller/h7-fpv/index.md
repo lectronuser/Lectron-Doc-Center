@@ -23,7 +23,7 @@ The **Lectron H7 FPV** is a compact FPV flight controller built around the STM32
 | **CAN** | - |
 | **USB** | Type-C |
 | **Firmware** | ArduPilot, PX4, INAV, Betaflight |
-| **Operating Temperature** | -20 °C to +80 °C |
+| **Operating Temperature** | -40 °C to +80 °C |
 | **Dimensions** | 35.97 × 35.97 × 7.79 mm |
 | **Mounting** | 30.5 × 30.5 mm |
 | **Weight** | 9 g |

@@ -23,7 +23,7 @@ The **Lectron H7 FPV Pro** is an STM32H743 FPV flight controller with an onboard
 | **CAN** | 1 |
 | **USB** | Type-C |
 | **Firmware** | ArduPilot, PX4, INAV, Betaflight |
-| **Operating Temperature** | -25 °C to +85 °C |
+| **Operating Temperature** | -40 °C to +80 °C |
 | **Dimensions** | 35.97 × 35.97 × 8.94 mm |
 | **Mounting** | 30.5 × 30.5 mm |
 | **Weight** | 9 g |

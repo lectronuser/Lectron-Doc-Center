@@ -9,7 +9,7 @@ Lectron Pi5 Autopilot is a lightweight, cost-optimized member of the Lectron Pi5
 | Feature | Lectron Pi5 Autopilot |
 | --- | --- |
 | **Power Input** | 4S - 8S LiPo & XT30 Connector |
-| **Operating Temperature** | -20°C to +80°C |
+| **Operating Temperature** | -40°C to +80°C (without CM5) |
 | **Dimensions** | 59.97 × 57.97 × 10.95 mm |
 | **Weight** | 27 g (without CM5 and M.2 module) |
 

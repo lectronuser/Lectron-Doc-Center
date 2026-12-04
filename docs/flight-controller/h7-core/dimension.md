@@ -110,7 +110,7 @@
 | Mounting holes | 4 × M2 (Ø3.5 mm) |
 | Mounting hole spacing | 54.00 × 26.00 mm |
 | Weight | 110 g |
-| Operating temperature | -40 °C to +70 °C |
+| Operating temperature | -40 °C to +80 °C |
 
 All dimensions in mm. Hole spacing is centre to centre. Connector and pad outlines are approximate and shown for orientation.
 

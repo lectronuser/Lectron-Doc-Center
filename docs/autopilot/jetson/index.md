@@ -76,6 +76,7 @@ Safety-critical control stays clearly separated from high-level computation, whi
 | 12 V Rail          | 12 V - 2 A (sensors/actuators) |
 | Protection         | Over-current & short-circuit sensing |
 | Battery Monitoring | Input voltage sensing |
+| Operating Temperature | -40°C to +80°C (without Jetson) |
 
 ## **Ethernet Switch**
 

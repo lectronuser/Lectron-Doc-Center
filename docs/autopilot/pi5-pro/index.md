@@ -13,7 +13,7 @@ Because computing, AI acceleration and flight control share one integrated platf
 | **Power Input** | 4S - 8S LiPo & XT30 Connector |
 | **Overcurrent Protection** | 5 A maximum |
 | **Power Monitor** | Internal voltage & external I2C current monitor |
-| **Operating Temperature** | -40°C to +70°C<br>-20°C to +70°C with CM5 installed |
+| **Operating Temperature** | -40°C to +80°C (without CM5) |
 | **Dimensions** | 118.9 × 67.1 × 30.1 mm (case) |
 | **Weight** | 162.4 g (with IMU-01, CM5 Lite and SD cards, without Hailo) |
 
