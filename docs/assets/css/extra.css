@@ -1276,6 +1276,14 @@ details[open] summary::before {
 .bp-svg .bp-screw-x { stroke: #c9d6e6; stroke-width: 1.4; }
 .bp-svg .bp-step { stroke: #5b6673; stroke-width: 2; }
 .md-typeset .pin-views--case figure.is-wide .bp-svg { max-width: 760px; margin: 0 auto; }
+/* Pad header labels drawn beside the board (H7 FPV); follow the page theme */
+.bp-svg .bp-legend-box { fill: none; stroke: var(--lc-text); stroke-width: 2; stroke-dasharray: 6 4; }
+.bp-svg .bp-legend-text { fill: var(--lc-text); font-size: 19px; }
+.bp-svg .bp-legend-text--one { fill: #e0332f; }
+.bp-svg .bp-leader { fill: none; stroke: var(--lc-text); stroke-width: 2.5; stroke-dasharray: 10 6; }
+.bp-svg .bp-pad { fill: #c9a24a; stroke: #8a6d2a; stroke-width: 1.5; }
+.bp-svg .bp-pad--one { fill: #e0332f; stroke: #8a1d1b; }
+.bp-svg .bp-pad-frame { fill: none; stroke: #c9d6e6; stroke-width: 2; stroke-dasharray: 2 4; }
 @media (max-width: 700px) {
   .md-typeset .pin-views--case { grid-template-columns: 1fr; }
 }

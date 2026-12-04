@@ -1,5 +1,7 @@
 # Lectron H7 FPV
 
+![Lectron H7 FPV](../../images/flight-controller/h7-fpv/h7-fpv.png)
+
 The **Lectron H7 FPV** is a compact FPV flight controller built around the STM32H743, with an onboard analog OSD and 16 MB dataflash. It is the entry point of Lectron's FPV line; the [H7 FPV Pro](../h7-fpv-pro/index.md) adds an onboard barometer and compass, CAN and connector-only wiring.
 
 ## **Specifications**
@@ -15,7 +17,7 @@ The **Lectron H7 FPV** is a compact FPV flight controller built around the STM32
 | **Power Input** | 4S - 12S LiPo on VIN |
 | **Power** | Analog battery sensing on PWM1; 5 V, 12 V and 3.3 V outputs |
 | **UARTs** | 4 (UART7, USART1, DEBUG, ESC telemetry RX) |
-| **RC Input** | Timer input on the RX5 pad (PPM, S.BUS, DSM, iBUS, SUMD, SRXL) |
+| **RC** | Timer input on the RX5 pad (PPM, S.BUS, DSM, iBUS, SUMD, SRXL) |
 | **PWM Outputs** | 9 (6 DShot, 4 bi-directional DShot) |
 | **I2C** | 2 external buses (SCL1/SDA1, SCL4/SDA4) |
 | **CAN** | - |
@@ -28,7 +30,7 @@ The **Lectron H7 FPV** is a compact FPV flight controller built around the STM32
 
 ## **UART Mapping**
 
-| Serial | UART | Default protocol | Pads | Notes |
+| Serial | UART | Default protocol | Port | Notes |
 | --- | --- | --- | --- | --- |
 | SERIAL0 | OTG1 | MAVLink2 | USB |  |
 | SERIAL1 | UART7 | MAVLink2 | TX7 / RX7 | Telemetry |
@@ -39,10 +41,6 @@ The **Lectron H7 FPV** is a compact FPV flight controller built around the STM32
 ## **RC Input**
 
 RC input is on the **RX5** pad, which is a timer input (not a UART). It supports all unidirectional protocols: PPM, S.BUS, DSM, iBUS, SUMD and SRXL. FPort on this pad gives RC only, without telemetry; CRSF/ELRS and SRXL2 need a full UART such as TX7/RX7. To use CRSF/ELRS, SRXL2 or FPort with telemetry, connect the receiver to a full UART and set `SERIALn_PROTOCOL` = `23` (RCIN). FPort needs `SERIALn_OPTIONS` = `15`, CRSF `0`, SRXL2 `4` (TX pin only). See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html).
-
-## **OSD**
-
-The onboard AT7456E analog OSD is enabled with `OSD_TYPE` = 1. DisplayPort OSD can run at the same time on a spare UART (`SERIALn_PROTOCOL` = 42, `OSD_TYPE2` = 5). Connect the camera video to **CAM IN** and the VTX video input to **CAM TX**.
 
 ## **PWM Outputs**
 
@@ -55,12 +53,9 @@ The onboard AT7456E analog OSD is enabled with `OSD_TYPE` = 1. DisplayPort OSD c
 
 Outputs 1-4 are on the PWM1 (ESC) connector, outputs 5-9 on the PWM5-PWM9 pads. For bi-directional DShot on outputs 1-4 set `SERVO_BLH_MASK` and `SERVO_BLH_BDMASK` to `15`.
 
-## **Battery, Barometer, Compass and Logging**
+## **I2C Buses**
 
-Analog battery sensing is on the VIN and I_BAT pins of **PWM1**: `BATT_MONITOR` = 4, `BATT_VOLT_PIN` = 8, `BATT_CURR_PIN` = 4, `BATT_VOLT_MULT` = 16.4, `BATT_AMP_PERVLT` = 40.0. Adjust the values to the ESC or power module used.
-
-There is no onboard barometer. Connect an external I2C barometer to **SCL1/SDA1** or **SCL4/SDA4** and enable its type in `BARO_PROBE_EXT` (for example 8192 for BMP581). Without one, set `EK3_SRC1_POSZ` = 3 to use GPS altitude; altitude-holding modes are not reliable then. There is no onboard compass either: use a GPS/compass module on **TX1/RX1** and **SCL1/SDA1**. Logs go to the microSD card by default; `LOG_BACKEND_TYPE` = 4 uses the dataflash, 5 both.
-
-## **Firmware**
-
-ArduPilot firmware is published on the [ArduPilot firmware server](https://firmware.ardupilot.org) in sub-folders labelled **Lectron-H7-FPV**. The board ships with an ArduPilot compatible bootloader, so `*.apj` files can be loaded from any ArduPilot ground station. Lectron builds are also available on the [Releases](https://github.com/lectronuser/Lectron-Doc-Center/releases) page.
+| I2C | Connected to | Type |
+| --- | --- | --- |
+| I2C1 | SCL1/SDA1 pads (GPS/compass module, external barometer) | External |
+| I2C4 | SCL4/SDA4 pads (external barometer) | External |
