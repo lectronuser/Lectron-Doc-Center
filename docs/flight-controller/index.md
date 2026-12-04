@@ -24,12 +24,9 @@ Lectron standalone flight controllers are built around the STM32H7 family and ru
 | **Storage** | microSD & FRAM | microSD & FRAM | microSD | microSD & 16 MB dataflash |
 | **OSD** | - | - | AT7456E analog | AT7456E analog |
 | **Software Support** | PX4<br>ArduPilot | PX4<br>ArduPilot | PX4<br>ArduPilot<br>INAV<br>Betaflight | PX4<br>ArduPilot<br>INAV<br>Betaflight |
-| **PWM Outputs** | 8 × FMU & 8 × IO | 14 × FMU | 9 × FMU | 9 × FMU |
-| **UARTs** | 7 | 6 | 4 + RC | 4 + RC |
-| **Ports** | RC IN (DSM/SBUS)<br>GPS1, GPS2<br>3 × Telem<br>SPI6<br>3 × I2C<br>AD&IO | RC IN (SBUS)<br>GPS1, GPS2<br>2 × Telem<br>2 × I2C | RC IN (SBUS)<br>GPS + I2C<br>Telem<br>Video in/out | RC IN<br>GPS<br>Telem<br>2 × I2C<br>Video in/out |
-| **CAN** | 2 × FMU | 2 × FMU (3 connectors) | 1 × FMU | - |
-| **Ethernet** | FMU 100 Mbps | FMU 100 Mbps | - | - |
+| **PWM Outputs** | 8 × Main<br>8 × FMU | 14 × FMU | 9 × FMU | 9 × FMU |
+| **Interface** | DSM/SBUS RC<br>TELEM1, TELEM2, TELEM3<br>GPS1, GPS2<br>CAN1, CAN2<br>UART4, I2C3<br>SPI6<br>ETH (100 Mbps)<br>POWER A, POWER B<br>AD&IO<br>FMU DEBUG, IO DEBUG<br>PWM OUTPUTS | SBUS RC<br>TELEM1, TELEM2<br>GPS1, GPS2<br>CAN 1A, CAN 1B, CAN 2<br>UART4, I2C2<br>ETH (100 Mbps)<br>POWER IN<br>DEBUG<br>PWM OUTPUTS | SBUS IN<br>TELEM1<br>GPS<br>CAN<br>POWER<br>VIDEO IN, VIDEO OUT<br>DEBUG<br>PWM1 (ESC), PWM2 OUT | RX5 (RC)<br>TX7 / RX7 (telemetry)<br>TX1 / RX1 (GPS)<br>SCL1 / SDA1, SCL4 / SDA4<br>CAM IN, CAM TX<br>DEBUG<br>PWM1 (ESC), PWM5-PWM9 pads |
 | **USB** | Type-C & JST-GH | Type-C | Type-C | Type-C |
-| **Operating Temperature** | -40°C to +80°C | -40°C to +80°C | -40°C to +80°C | -40°C to +80°C |
+| **Operating Temperature** | -25°C to +75°C (estimated) | -25°C to +75°C (estimated) | -25°C to +75°C (estimated) | -25°C to +75°C (estimated) |
 | **Dimensions** | 83.1 × 44.6 × 27.85 mm | 40.1 × 39.5 × 18.0 mm | 35.97 × 35.97 × 8.94 mm | 35.97 × 35.97 × 7.79 mm |
 | **Weight** | 110 g | 35 g | 9 g | 9 g |

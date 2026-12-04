@@ -169,8 +169,8 @@
   <path class="bd-wire bd-wire--data" d="M868.0 386.0 L760.0 386.0"/>
   <circle class="bd-dot bd-dot--data" cx="760.0" cy="386.0" r="3"/>
   <rect class="bd-box bd-box--chip" x="868" y="418" width="176" height="44" rx="8"/>
-  <text class="bd-title" x="956.0" y="437.5" text-anchor="middle">24LC64 × 2</text>
-  <text class="bd-sub" x="956.0" y="452.5" text-anchor="middle">EEPROM · I2C4 / I2C3</text>
+  <text class="bd-title" x="956.0" y="437.5" text-anchor="middle">24LC64</text>
+  <text class="bd-sub" x="956.0" y="452.5" text-anchor="middle">EEPROM · I2C4</text>
   <path class="bd-wire bd-wire--data" d="M868.0 440.0 L760.0 440.0"/>
   <circle class="bd-dot bd-dot--data" cx="760.0" cy="440.0" r="3"/>
   <rect class="bd-box bd-box--chip" x="868" y="472" width="176" height="44" rx="8"/>

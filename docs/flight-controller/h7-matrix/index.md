@@ -15,34 +15,23 @@ The **Lectron H7 Matrix** is a compact standalone flight controller for platform
 | **Magnetometer** | IST8310 (I2C4) |
 | **Storage** | FM25V02A FRAM · AT24C02D EEPROM · microSD |
 | **Power Input** | 5 V - 5.5 V on POWER IN (INA238 I2C power module by default) |
-| **UARTs** | 6 (TELEM1, TELEM2, GPS1, GPS2, UART4, DEBUG) |
-| **PWM Outputs** | 14 (9 DShot, M1-M4 bi-directional DShot) |
-| **RC** | SBUS RC input |
-| **I2C** | 2 external buses (I2C2, I2C3 on UART4) |
-| **CAN** | 2 buses on 3 connectors (CAN 1A, CAN 1B, CAN 2) |
-| **Ethernet** | 10/100 Mbps (LAN8742A) |
+| **PWM Outputs** | 14 × FMU |
+| **Interface** | SBUS RC<br>TELEM1, TELEM2<br>GPS1, GPS2<br>CAN 1A, CAN 1B, CAN 2<br>UART4, I2C2<br>ETH (100 Mbps)<br>POWER IN<br>DEBUG<br>PWM OUTPUTS |
 | **USB** | Type-C |
 | **Firmware** | ArduPilot, PX4 |
-| **Operating Temperature** | -40 °C to +80 °C |
-| **Dimensions** | 40.1 × 39.5 × 18.0 mm |
-| **Mounting** | 4 × M2, 25.78 × 33.90 mm |
-| **Weight** | 35 g |
+| **Operating Temperature** | -25 °C to +75 °C (estimated) |
 
 ## **UART Mapping**
 
-| Serial | UART | Default protocol | Port | Notes |
-| --- | --- | --- | --- | --- |
-| SERIAL0 | OTG1 | MAVLink2 | USB | Type-C |
-| SERIAL1 | UART7 | MAVLink2 | TELEM1 | RTS/CTS |
-| SERIAL2 | UART5 | MAVLink2 | TELEM2 | RTS/CTS |
-| SERIAL3 | USART1 | GPS | GPS1 | Safety switch, LED, buzzer |
-| SERIAL4 | UART8 | GPS | GPS2 |  |
-| SERIAL5 | USART3 | None | DEBUG | Also carries SWD; no DMA |
-| SERIAL6 | UART4 | None | UART4 | Shares the connector with I2C3 |
-
-## **RC Input**
-
-RC IN is on **12 SBUS RC** and on the SBUS RC row of the output header. It accepts all unidirectional protocols (PPM, S.BUS, DSM, iBUS, SUMD, SRXL). To use CRSF/ELRS, SRXL2 or FPort with telemetry, connect the receiver to a full UART and set `SERIALn_PROTOCOL` = `23` (RCIN). FPort needs `SERIALn_OPTIONS` = `15`, CRSF `0`, SRXL2 `4` (TX pin only). See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html).
+| Serial | UART | Default protocol | Port |
+| --- | --- | --- | --- |
+| SERIAL0 | OTG1 | MAVLink2 | USB |
+| SERIAL1 | UART7 | MAVLink2 | TELEM1 |
+| SERIAL2 | UART5 | MAVLink2 | TELEM2 |
+| SERIAL3 | USART1 | GPS | GPS1 |
+| SERIAL4 | UART8 | GPS | GPS2 |
+| SERIAL5 | USART3 | None | DEBUG |
+| SERIAL6 | UART4 | None | UART4 |
 
 ## **PWM Outputs**
 

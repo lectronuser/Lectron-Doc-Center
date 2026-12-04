@@ -58,7 +58,7 @@ Safety-critical control stays clearly separated from high-level computation, whi
 | UART                   | UART4 |
 | FMU USB                | USB Type-C |
 | RC / SBUS              | PPM, S.BUS (5-Pin JST-GH) |
-| PWM Outputs            | 8 Channels FMU + 8 Channels IO (10-Pin JST-GH) |
+| PWM Outputs            | 8 × Main<br>8 × FMU |
 | FMU/IO Debug Interface | SWD (10-Pin JST-SH) |
 | Jetson Link            | UART or Ethernet |
 | FMU Onboard Sensor (Lectron V6X)    | IMU: ICM-42670-P (SPI), Barometer: BMP390 (I2C), FRAM: FM25V02A, EEPROM: AT24C02D |
@@ -76,7 +76,7 @@ Safety-critical control stays clearly separated from high-level computation, whi
 | 12 V Rail          | 12 V - 2 A (sensors/actuators) |
 | Protection         | Over-current & short-circuit sensing |
 | Battery Monitoring | Input voltage sensing |
-| Operating Temperature | -40°C to +80°C (without Jetson) |
+| Operating Temperature | -25°C to +75°C (estimated) |
 
 ## **Ethernet Switch**
 

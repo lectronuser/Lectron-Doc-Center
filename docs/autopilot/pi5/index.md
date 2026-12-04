@@ -9,9 +9,7 @@ Lectron Pi5 Autopilot is a lightweight, cost-optimized member of the Lectron Pi5
 | Feature | Lectron Pi5 Autopilot |
 | --- | --- |
 | **Power Input** | 4S - 8S LiPo & XT30 Connector |
-| **Operating Temperature** | -40°C to +80°C (without CM5) |
-| **Dimensions** | 59.97 × 57.97 × 10.95 mm |
-| **Weight** | 27 g (without CM5 and M.2 module) |
+| **Operating Temperature** | -25°C to +75°C (estimated) |
 
 ## **Mission Computer**
 
@@ -32,15 +30,9 @@ Lectron Pi5 Autopilot is a lightweight, cost-optimized member of the Lectron Pi5
 | **Barometer** | Bosch BMP581 |
 | **Magnetometer** | IST8310 |
 | **Storage** | microSD & FRAM |
-| **PWM Outputs** | 9 |
+| **PWM Outputs** | 9 × FMU |
 | **USB** | Type-C USB2.0 |
 | **Interface** | RC IN<br>UART4 & I2C3, I2C2<br>GPS1, GPS2<br>CANBUS<br>TELEM1, TELEM2<br>FMU DEBUG<br>PWM1 (ESC), PWM2 |
-
-### **RC Input**
-
-The RC IN pin is mapped to a timer input and can be used for all ArduPilot supported unidirectional receiver protocols, such as PPM, S.BUS, DSM, iBUS, SUMD and SRXL. FPort connected to RC IN provides RC only, without telemetry. CRSF/ELRS and SRXL2 need a true bi-directional UART and cannot be used on RC IN.
-
-See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html) for details.
 
 ### **PWM Output**
 
@@ -69,13 +61,13 @@ The Lectron Pi5 Autopilot has 9 PWM outputs, which are SERVO1-9 in ArduPilot.
 
 ### **UART Mapping**
 
-| Serial # | UART | Protocol | Port | Function | Notes |
-| --- | --- | --- | --- | --- | --- |
-| SERIAL0 | OTG1 | MAVLink2 | USB | OTG | USB Type-C |
-| SERIAL1 | UART7 | MAVLink2 | TELEM1 | Telemetry port | Hardware flow control |
-| SERIAL2 | UART5 | MAVLink2 | TELEM2 | Telemetry port | Hardware flow control |
-| SERIAL3 | USART1 | GPS | GPS1 | GPS, Mag, Buzzer, Safety Switch, LED | Full GPS port |
-| SERIAL4 | UART8 | GPS | GPS2 | GPS, Mag | GPS2 |
-| SERIAL5 | USART2 | MAVLink2 | TELEM3 | Hardwired to the CM5 | Hardware flow control; no external connector |
-| SERIAL6 | UART4 | None | UART4/I2C | External / I2C3 shared | Shared with I2C3 |
-| SERIAL7 | USART3 | None | FMU DEBUG | FMU Debug Console | No DMA |
+| Serial # | UART | Protocol | Port | Function |
+| --- | --- | --- | --- | --- |
+| SERIAL0 | OTG1 | MAVLink2 | USB | OTG |
+| SERIAL1 | UART7 | MAVLink2 | TELEM1 | Telemetry port |
+| SERIAL2 | UART5 | MAVLink2 | TELEM2 | Telemetry port |
+| SERIAL3 | USART1 | GPS | GPS1 | GPS, Mag, Buzzer, Safety Switch, LED |
+| SERIAL4 | UART8 | GPS | GPS2 | GPS, Mag |
+| SERIAL5 | USART2 | MAVLink2 | TELEM3 | Hardwired to the CM5 |
+| SERIAL6 | UART4 | None | UART4/I2C | External / I2C3 shared |
+| SERIAL7 | USART3 | None | FMU DEBUG | FMU Debug Console |

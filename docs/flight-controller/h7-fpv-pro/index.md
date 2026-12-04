@@ -16,31 +16,21 @@ The **Lectron H7 FPV Pro** is an STM32H743 FPV flight controller with an onboard
 | **OSD** | AT7456E analog OSD |
 | **Power Input** | 4S - 12S LiPo on VIN |
 | **Power** | Analog battery sensing on PWM1; 12 V on POWER and VIDEO IN, 5 V on the other connectors |
-| **UARTs** | 4 (TELEM1 with RTS/CTS, GPS, DEBUG, ESC telemetry RX) |
-| **RC** | Timer input on SBUS IN (PPM, S.BUS, DSM, iBUS, SUMD, SRXL) |
-| **PWM Outputs** | 9 (6 DShot, 4 bi-directional DShot) |
-| **I2C** | 1 external bus (GPS connector) |
-| **CAN** | 1 |
+| **PWM Outputs** | 9 × FMU |
+| **Interface** | SBUS IN<br>TELEM1<br>GPS<br>CAN<br>POWER<br>VIDEO IN, VIDEO OUT<br>DEBUG<br>PWM1 (ESC), PWM2 OUT |
 | **USB** | Type-C |
 | **Firmware** | ArduPilot, PX4, INAV, Betaflight |
-| **Operating Temperature** | -40 °C to +80 °C |
-| **Dimensions** | 35.97 × 35.97 × 8.94 mm |
-| **Mounting** | 30.5 × 30.5 mm |
-| **Weight** | 9 g |
+| **Operating Temperature** | -25 °C to +75 °C (estimated) |
 
 ## **UART Mapping**
 
-| Serial | UART | Default protocol | Port | Notes |
-| --- | --- | --- | --- | --- |
-| SERIAL0 | OTG1 | MAVLink2 | USB |  |
-| SERIAL1 | UART7 | MAVLink2 | TELEM1 | RTS/CTS |
-| SERIAL2 | USART1 | GPS | GPS |  |
-| SERIAL3 | USART3 | None | DEBUG |  |
-| SERIAL4 | USART2 | ESC Telemetry | PWM1 | RX only |
-
-## **RC Input**
-
-RC input is the RC IN pin of **01 SBUS IN**, a timer input (not a UART). It supports all unidirectional protocols: PPM, S.BUS, DSM, iBUS, SUMD and SRXL. FPort on this pin gives RC only, without telemetry; CRSF/ELRS and SRXL2 need a full UART such as TELEM1. To use CRSF/ELRS, SRXL2 or FPort with telemetry, connect the receiver to a full UART and set `SERIALn_PROTOCOL` = `23` (RCIN). FPort needs `SERIALn_OPTIONS` = `15`, CRSF `0`, SRXL2 `4` (TX pin only). See [Radio Control Systems](https://ardupilot.org/copter/docs/common-rc-systems.html).
+| Serial | UART | Default protocol | Port |
+| --- | --- | --- | --- |
+| SERIAL0 | OTG1 | MAVLink2 | USB |
+| SERIAL1 | UART7 | MAVLink2 | TELEM1 |
+| SERIAL2 | USART1 | GPS | GPS |
+| SERIAL3 | USART3 | None | DEBUG |
+| SERIAL4 | USART2 | ESC Telemetry | PWM1 |
 
 ## **PWM Outputs**
 

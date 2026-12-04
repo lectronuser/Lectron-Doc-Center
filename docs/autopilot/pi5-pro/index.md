@@ -13,9 +13,7 @@ Because computing, AI acceleration and flight control share one integrated platf
 | **Power Input** | 4S - 8S LiPo & XT30 Connector |
 | **Overcurrent Protection** | 5 A maximum |
 | **Power Monitor** | Internal voltage & external I2C current monitor |
-| **Operating Temperature** | -40°C to +80°C (without CM5) |
-| **Dimensions** | 118.9 × 67.1 × 30.1 mm (case) |
-| **Weight** | 162.4 g (with IMU-01, CM5 Lite and SD cards, without Hailo) |
+| **Operating Temperature** | -25°C to +75°C (estimated) |
 
 ## **Mission Computer**
 
@@ -41,13 +39,9 @@ Because computing, AI acceleration and flight control share one integrated platf
 | **Barometer** | TE MS5611<br>Bosch BMP581 (IMU-01) |
 | **Magnetometer** | Bosch BMM350 (IMU-01) |
 | **Storage** | microSD & FRAM |
-| **PWM Outputs** | 8 × FMU<br>8 × IO |
+| **PWM Outputs** | 8 × Main<br>8 × FMU |
 | **USB** | Type-C USB2.0 |
 | **Interface** | PPM/SBUS RC<br>TELEM1, TELEM2<br>GPS1, GPS2<br>CAN 1, CAN 2<br>UART/I2C, I2C2, PWR I2C<br>SPI<br>PX4 ETH (100 Mbps)<br>FMU DEBUG, I/O DEBUG<br>FMU PWM OUT, I/O PWM OUT |
-
-### **RC Input**
-
-The PPM/SBUS RC connector (5V / RC IN / NC / RC OUT / GND) is wired directly to the STM32F103 IO co-processor. RC IN can be used for all ArduPilot supported unidirectional receiver protocols (PPM, S.BUS, DSM, iBUS, SUMD, SRXL, ST24), and the protocol is auto-detected. FPort connected to RC IN provides RC only, without telemetry, and requires S.BUS output to be disabled (`BRD_SBUS_OUT` = 0). RC OUT provides an S.BUS servo output.
 
 ### **PWM Output**
 
@@ -87,13 +81,13 @@ An external I2C-compatible power module providing both voltage and current sensi
 
 ### **UART Mapping**
 
-| Serial # | UART | Protocol | Port | Function | Notes |
-| --- | --- | --- | --- | --- | --- |
-| SERIAL0 | OTG1 | MAVLink2 | USB | OTG | USB Type-C 2.0 |
-| SERIAL1 | UART7 | MAVLink2 | TELEM1 | Telemetry port | Hardware flow control |
-| SERIAL2 | UART5 | MAVLink2 | TELEM2 | Telemetry port | Hardware flow control |
-| SERIAL3 | USART1 | GPS | GPS1 | GPS, Mag, Buzzer, Safety Switch, LED | Full GPS port |
-| SERIAL4 | UART8 | GPS | GPS2 | GPS, Mag | GPS2 |
-| SERIAL5 | USART2 | MAVLink2 | TELEM3 | Hardwired to CM5 UART3 | Hardware flow control; no external connector |
-| SERIAL6 | UART4 | None | UART/I2C | External / I2C3 shared | Shared with I2C3 |
-| SERIAL7 | USART3 | None | FMU DEBUG | FMU Debug Console | FMU (H753) debug port |
+| Serial # | UART | Protocol | Port | Function |
+| --- | --- | --- | --- | --- |
+| SERIAL0 | OTG1 | MAVLink2 | USB | OTG |
+| SERIAL1 | UART7 | MAVLink2 | TELEM1 | Telemetry port |
+| SERIAL2 | UART5 | MAVLink2 | TELEM2 | Telemetry port |
+| SERIAL3 | USART1 | GPS | GPS1 | GPS, Mag, Buzzer, Safety Switch, LED |
+| SERIAL4 | UART8 | GPS | GPS2 | GPS, Mag |
+| SERIAL5 | USART2 | MAVLink2 | TELEM3 | Hardwired to CM5 UART3 |
+| SERIAL6 | UART4 | None | UART/I2C | External / I2C3 shared |
+| SERIAL7 | USART3 | None | FMU DEBUG | FMU Debug Console |
