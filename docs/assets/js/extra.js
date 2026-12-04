@@ -418,25 +418,6 @@ function lectronInitHeroGlow() {
   });
 }
 
-/* Dark theme only for now (see the palette note in zensical.toml). A visitor
-   who picked the light theme earlier still has it saved in localStorage, and
-   Material re-applies it on load; switch back to dark and drop the saved
-   choice. Remove this function to bring the light theme back. */
-function lectronForceDarkTheme() {
-  if (document.body.getAttribute("data-md-color-scheme") !== "slate") {
-    document.body.setAttribute("data-md-color-scheme", "slate");
-  }
-  try {
-    if (typeof __md_get === "function" && __md_get("__palette")) {
-      __md_set("__palette", null);
-    }
-  } catch (error) {
-    // Storage can be blocked (private mode); the attribute above is enough
-  }
-}
-
-lectronForceDarkTheme();
-
 function lectronInit() {
   lectronInitHeroGlow();
   lectronInitSectionReveal();
