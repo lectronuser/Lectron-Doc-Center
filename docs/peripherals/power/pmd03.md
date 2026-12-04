@@ -2,6 +2,9 @@
 
 ## **Dual Output BEC with Telemetry**
 
+!!! note "In design"
+    This product is currently in the design phase. Specifications may change before release.
+
 Dual output BEC with 5.2V and selectable 5V / 8V / 12V rails.
 
 ## **Specification**
@@ -17,7 +20,7 @@ Dual output BEC with 5.2V and selectable 5V / 8V / 12V rails.
 | **Telemetry Interface** | I2C |
 | **Connector (IN)** | Solder PAD |
 | **Connector (OUT)** | 2 × 6 Pin (JST GH & Molex) & Solder PAD |
-| **Protocol Support (PWM)** | MultiShot/OneShot/Proshot/PWM |
+| **Protocol Support (PWM)** | MultiShot/OneShot/ProShot/PWM |
 | **Status Indicator** | 2 × Led |
 | **Weight** | ~ 6 g |
 | **Dimensions** | 28 × 46 × 12 mm |

@@ -2,6 +2,9 @@
 
 ## **Selectable Output BEC**
 
+!!! note "In design"
+    This product is currently in the design phase. Specifications may change before release.
+
 Compact BEC with solder-selectable 5V / 8V / 12V output.
 
 ## **Specification**
@@ -17,7 +20,7 @@ Compact BEC with solder-selectable 5V / 8V / 12V output.
 | **Telemetry Interface** | - |
 | **Connector (IN)** | Solder PAD |
 | **Connector (OUT)** | Solder PAD |
-| **Protocol Support (PWM)** | MultiShot/OneShot/Proshot/PWM |
+| **Protocol Support (PWM)** | MultiShot/OneShot/ProShot/PWM |
 | **Status Indicator** | Led |
 | **Weight** | ~ 9 g |
 | **Dimensions** | 23 × 30 × 4.5 mm |

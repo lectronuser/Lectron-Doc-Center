@@ -406,7 +406,7 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 <p class="pin-sheet__eyebrow">15 · Top · 8 positions</p>
 <div class="pin-sheet__head">
 <p class="pin-sheet__title">CM SWITCH</p>
-<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--switch pin-dot--one" data-pin="1" title="1 · Wifi Disable"></span><span class="pin-dot pin-dot--switch" data-pin="2" title="2 · Bluetooth Disable"></span><span class="pin-dot pin-dot--switch" data-pin="3" title="3 · Rpi Boot"></span><span class="pin-dot pin-dot--switch" data-pin="4" title="4 · EEProm WP"></span><span class="pin-dot pin-dot--switch" data-pin="5" title="5 · Ethernet Sync"></span><span class="pin-dot pin-dot--switch" data-pin="6" title="6 · USB OTG"></span><span class="pin-dot pin-dot--switch" data-pin="7" title="7 · PMIC Enable"></span><span class="pin-dot pin-dot--switch" data-pin="8" title="8 · Power Button"></span></div>
+<div class="pin-strip" aria-hidden="true"><span class="pin-dot pin-dot--switch pin-dot--one" data-pin="1" title="1 · Wi-Fi Disable"></span><span class="pin-dot pin-dot--switch" data-pin="2" title="2 · Bluetooth Disable"></span><span class="pin-dot pin-dot--switch" data-pin="3" title="3 · RPi Boot"></span><span class="pin-dot pin-dot--switch" data-pin="4" title="4 · EEPROM WP"></span><span class="pin-dot pin-dot--switch" data-pin="5" title="5 · Ethernet Sync"></span><span class="pin-dot pin-dot--switch" data-pin="6" title="6 · USB OTG"></span><span class="pin-dot pin-dot--switch" data-pin="7" title="7 · PMIC Enable"></span><span class="pin-dot pin-dot--switch" data-pin="8" title="8 · Power Button"></span></div>
 </div>
 <div class="pin-sheet__facts">
 <div><span>Connector</span><b>8-position DIP switch</b></div>
@@ -415,10 +415,10 @@ Click a numbered port in the views or one of the buttons below. Pin 1 is drawn a
 <table class="pin-table">
 <thead><tr><th>#</th><th>Switch</th><th>Type</th><th>Level</th><th>Function</th></tr></thead>
 <tbody>
-<tr data-pin="1"><td>1</td><td class="pin-sig">Wifi Disable</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>WiFi disable (active low)</td></tr>
+<tr data-pin="1"><td>1</td><td class="pin-sig">Wi-Fi Disable</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>WiFi disable (active low)</td></tr>
 <tr data-pin="2"><td>2</td><td class="pin-sig">Bluetooth Disable</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>Bluetooth disable (active low)</td></tr>
-<tr data-pin="3"><td>3</td><td class="pin-sig">Rpi Boot</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>RPi boot (eMMC boot disable)</td></tr>
-<tr data-pin="4"><td>4</td><td class="pin-sig">EEProm WP</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>EEPROM write protect (active low)</td></tr>
+<tr data-pin="3"><td>3</td><td class="pin-sig">RPi Boot</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>RPi boot (eMMC boot disable)</td></tr>
+<tr data-pin="4"><td>4</td><td class="pin-sig">EEPROM WP</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>EEPROM write protect (active low)</td></tr>
 <tr data-pin="5"><td>5</td><td class="pin-sig">Ethernet Sync</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>Ethernet sync out</td></tr>
 <tr data-pin="6"><td>6</td><td class="pin-sig">USB OTG</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>USB OTG ID</td></tr>
 <tr data-pin="7"><td>7</td><td class="pin-sig">PMIC Enable</td><td><span class="pin-type pin-type--switch">Switch</span></td><td class="pin-level">—</td><td>PMIC enable</td></tr>

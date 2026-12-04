@@ -20,8 +20,8 @@ Single ESC for 3S - 12S systems, 100A continuous.
 | **Measurements (ADC)** | Voltage & Current |
 | **ESC Telemetry** | Yes |
 | **PWM Frequency** | 8 kHz to 48 kHz |
-| **Protocol Support (Dshot)** | 150/300/600/1200 |
-| **Protocol Support (PWM)** | MultiShot/OneShot/Proshot/PWM |
+| **Protocol Support (DShot)** | 150/300/600/1200 |
+| **Protocol Support (PWM)** | MultiShot/OneShot/ProShot/PWM |
 | **Status Indicator** | RGB Led |
 | **Weight** | ~ 9 g |
 | **Dimensions** | 24 × 55 × 6 mm |

@@ -7,7 +7,7 @@
 
 !!! tip "Info"
     Enables maximum performance mode, activating all CPU cores and full GPU capability.
-    Recommended for compute-intensive workloads such as YOLO, SLAM, image processing, and autonomous control loops
+    Recommended for compute-intensive workloads such as YOLO, SLAM, image processing and autonomous control loops.
 
 - `sudo nvpmodel -m1` Low Power Mode (**5W**)
 

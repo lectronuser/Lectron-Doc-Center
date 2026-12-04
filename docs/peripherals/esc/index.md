@@ -26,8 +26,8 @@ Lectron ESCs are built around STSPIN32 controllers with integrated gate drivers,
 | **Measurements (ADC)** | Voltage & Current | Voltage & Current | Voltage & Current | Voltage & Current | Voltage & Current | Voltage & Current |
 | **ESC Telemetry** | Yes | Yes | Yes | Yes | Yes | Yes |
 | **PWM Frequency** | 8 kHz to 48 kHz | 8 kHz to 48 kHz | 8 kHz to 96 kHz | 8 kHz to 96 kHz | 8 kHz to 96 kHz | 8 kHz to 96 kHz |
-| **Protocol Support (Dshot)** | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 |
-| **Protocol Support (PWM)** | MultiShot/OneShot/Proshot/PWM | MultiShot/OneShot/Proshot/PWM | MultiShot/OneShot/Proshot/PWM | MultiShot/OneShot/Proshot/PWM | MultiShot/OneShot/Proshot/PWM | MultiShot/OneShot/Proshot/PWM |
+| **Protocol Support (DShot)** | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 | 150/300/600/1200 |
+| **Protocol Support (PWM)** | MultiShot/OneShot/ProShot/PWM | MultiShot/OneShot/ProShot/PWM | MultiShot/OneShot/ProShot/PWM | MultiShot/OneShot/ProShot/PWM | MultiShot/OneShot/ProShot/PWM | MultiShot/OneShot/ProShot/PWM |
 | **Status Indicator** | RGB Led | RGB Led | RGB Led | RGB Led | RGB Led | RGB Led |
 | **Weight** | ~ 9 g | ~ 20 g | ~ 7 g | ~ 18 g | ~ 6 g | ~ 15 g |
 | **Dimensions** | 24 × 55 × 6 mm | 40 × 40 × 8 mm | 20 × 40 × 6 mm | 40 × 40 × 8 mm | 17 × 35 × 6 mm | 40 × 40 × 8 mm |

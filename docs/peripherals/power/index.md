@@ -6,10 +6,10 @@ Lectron power products cover BEC modules for regulated supply rails and a high-c
 
 | Product | Description | Status |
 | --- | --- | --- |
-| [Lectron PMD01](pmd01.md) | Compact BEC with solder-selectable 5V / 8V / 12V output. | Available |
-| [Lectron PMD02](pmd02.md) | 5.2V BEC with voltage and current telemetry over I2C. | Available |
-| [Lectron PMD03](pmd03.md) | Dual output BEC with 5.2V and selectable 5V / 8V / 12V rails. | Available |
-| [Lectron PDB-300](pdb-300.md) | High-current power distribution board with XT90 and XT30 outputs. | Available |
+| [Lectron PMD01](pmd01.md) | Compact BEC with solder-selectable 5V / 8V / 12V output. | In design |
+| [Lectron PMD02](pmd02.md) | 5.2V BEC with voltage and current telemetry over I2C. | In design |
+| [Lectron PMD03](pmd03.md) | Dual output BEC with 5.2V and selectable 5V / 8V / 12V rails. | In design |
+| [Lectron PDB-300](pdb-300.md) | High-current power distribution board with XT90 and XT30 outputs. | In design |
 
 ## **Comparison**
 
@@ -24,7 +24,7 @@ Lectron power products cover BEC modules for regulated supply rails and a high-c
 | **Telemetry Interface** | - | I2C | I2C | - |
 | **Connector (IN)** | Solder PAD | Solder PAD | Solder PAD | 2 × M6 Screw Terminal |
 | **Connector (OUT)** | Solder PAD | 2 × 6 Pin (JST GH & Molex) | 2 × 6 Pin (JST GH & Molex) & Solder PAD | 6 × XT90 & 2 × XT30 |
-| **Protocol Support (PWM)** | MultiShot/OneShot/Proshot/PWM | MultiShot/OneShot/Proshot/PWM | MultiShot/OneShot/Proshot/PWM | - |
+| **Protocol Support (PWM)** | MultiShot/OneShot/ProShot/PWM | MultiShot/OneShot/ProShot/PWM | MultiShot/OneShot/ProShot/PWM | - |
 | **Status Indicator** | Led | Led | 2 × Led | - |
 | **Weight** | ~ 9 g | ~ 20 g | ~ 6 g | ~ 100 g |
 | **Dimensions** | 23 × 30 × 4.5 mm | 26 × 32 × 12 mm | 28 × 46 × 12 mm | 100 × 53 × 25 mm |
