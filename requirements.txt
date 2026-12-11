@@ -1,6 +1,6 @@
 # Direct dependencies, pinned to exact versions for reproducible builds.
 # Updated through Dependabot pull requests, never by hand-editing in passing.
-zensical==0.1.4
+zensical==0.1.6
 # The theme ships as a separate package and defines the generated HTML;
 # pinning it keeps overrides/ in sync with the templates it was copied from.
-zensical-ui==0.0.44
+zensical-ui==0.0.45
